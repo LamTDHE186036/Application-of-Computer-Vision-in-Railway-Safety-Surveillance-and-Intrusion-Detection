@@ -1,0 +1,4202 @@
+[
+  {
+    "frame": 0,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5104275286757038,
+              0.3051330798479088,
+              0.5354535974973931,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5104275286757038,
+              0.3051330798479088,
+              0.5354535974973931,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 2,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5099061522419187,
+              0.3051330798479088,
+              0.5344108446298227,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.06663591893780574,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5099061522419187,
+              0.3051330798479088,
+              0.5344108446298227,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.06663591893780574,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 4,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5093847758081335,
+              0.3051330798479088,
+              0.5328467153284672,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.13327183787561148,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5093847758081335,
+              0.3051330798479088,
+              0.5328467153284672,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.13327183787561148,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 6,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5088633993743483,
+              0.3051330798479088,
+              0.5318039624608968,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.1999077568134172,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5088633993743483,
+              0.3051330798479088,
+              0.5318039624608968,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.1999077568134172,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 8,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5083420229405631,
+              0.3051330798479088,
+              0.5307612095933264,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.26654367575122295,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5083420229405631,
+              0.3051330798479088,
+              0.5307612095933264,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.26654367575122295,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 10,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5078206465067779,
+              0.3051330798479088,
+              0.529718456725756,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.33317959468902864,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5078206465067779,
+              0.3051330798479088,
+              0.529718456725756,
+              0.40399239543726234
+            ],
+            "violating": false,
+            "dwell": 0.33317959468902864,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 12,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5072992700729927,
+              0.3032319391634981,
+              0.5276329509906152,
+              0.40304182509505704
+            ],
+            "violating": false,
+            "dwell": 0.3998155136268344,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5072992700729927,
+              0.3032319391634981,
+              0.5276329509906152,
+              0.40304182509505704
+            ],
+            "violating": false,
+            "dwell": 0.3998155136268344,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 14,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5062565172054223,
+              0.30038022813688214,
+              0.5260688216892596,
+              0.40209125475285173
+            ],
+            "violating": false,
+            "dwell": 0.4664514325646401,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5062565172054223,
+              0.30038022813688214,
+              0.5260688216892596,
+              0.40209125475285173
+            ],
+            "violating": false,
+            "dwell": 0.4664514325646401,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 16,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5057351407716372,
+              0.2984790874524715,
+              0.5239833159541188,
+              0.4011406844106464
+            ],
+            "violating": true,
+            "dwell": 0.5330873515024459,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5057351407716372,
+              0.2984790874524715,
+              0.5239833159541188,
+              0.4011406844106464
+            ],
+            "violating": false,
+            "dwell": 0.5330873515024459,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 18,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5046923879040668,
+              0.2965779467680608,
+              0.5218978102189781,
+              0.40019011406844107
+            ],
+            "violating": true,
+            "dwell": 0.5997232704402515,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5046923879040668,
+              0.2965779467680608,
+              0.5218978102189781,
+              0.40019011406844107
+            ],
+            "violating": false,
+            "dwell": 0.5997232704402515,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 20,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5041710114702815,
+              0.2946768060836502,
+              0.5203336809176226,
+              0.39923954372623577
+            ],
+            "violating": true,
+            "dwell": 0.6663591893780573,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5041710114702815,
+              0.2946768060836502,
+              0.5203336809176226,
+              0.39923954372623577
+            ],
+            "violating": false,
+            "dwell": 0.6663591893780573,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 22,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.502606882168926,
+              0.2946768060836502,
+              0.5187695516162669,
+              0.3982889733840304
+            ],
+            "violating": true,
+            "dwell": 0.732995108315863,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.502606882168926,
+              0.2946768060836502,
+              0.5187695516162669,
+              0.3982889733840304
+            ],
+            "violating": false,
+            "dwell": 0.732995108315863,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 24,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5010427528675704,
+              0.2946768060836502,
+              0.5177267987486965,
+              0.3982889733840304
+            ],
+            "violating": true,
+            "dwell": 0.7996310272536687,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.5010427528675704,
+              0.2946768060836502,
+              0.5177267987486965,
+              0.3982889733840304
+            ],
+            "violating": false,
+            "dwell": 0.7996310272536687,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 26,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4994786235662148,
+              0.2946768060836502,
+              0.5166840458811262,
+              0.3973384030418251
+            ],
+            "violating": true,
+            "dwell": 0.8662669461914745,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4994786235662148,
+              0.2946768060836502,
+              0.5166840458811262,
+              0.3973384030418251
+            ],
+            "violating": false,
+            "dwell": 0.8662669461914745,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 28,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4984358706986444,
+              0.2946768060836502,
+              0.5156412930135558,
+              0.3973384030418251
+            ],
+            "violating": true,
+            "dwell": 0.9329028651292802,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4984358706986444,
+              0.2946768060836502,
+              0.5156412930135558,
+              0.3973384030418251
+            ],
+            "violating": false,
+            "dwell": 0.9329028651292802,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 30,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.49687174139728885,
+              0.2946768060836502,
+              0.5140771637122002,
+              0.39638783269961975
+            ],
+            "violating": true,
+            "dwell": 0.999538784067086,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.49687174139728885,
+              0.2946768060836502,
+              0.5140771637122002,
+              0.39638783269961975
+            ],
+            "violating": false,
+            "dwell": 0.999538784067086,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 32,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.49530761209593327,
+              0.2946768060836502,
+              0.5119916579770595,
+              0.39638783269961975
+            ],
+            "violating": true,
+            "dwell": 1.0661747030048918,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.49530761209593327,
+              0.2946768060836502,
+              0.5119916579770595,
+              0.39638783269961975
+            ],
+            "violating": false,
+            "dwell": 1.0661747030048918,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 34,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4942648592283629,
+              0.2946768060836502,
+              0.5104275286757038,
+              0.39638783269961975
+            ],
+            "violating": true,
+            "dwell": 1.1328106219426974,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4942648592283629,
+              0.2946768060836502,
+              0.5104275286757038,
+              0.39638783269961975
+            ],
+            "violating": false,
+            "dwell": 1.1328106219426974,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 36,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4927007299270073,
+              0.2946768060836502,
+              0.5083420229405631,
+              0.39638783269961975
+            ],
+            "violating": true,
+            "dwell": 1.199446540880503,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4927007299270073,
+              0.2946768060836502,
+              0.5083420229405631,
+              0.39638783269961975
+            ],
+            "violating": false,
+            "dwell": 1.199446540880503,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 38,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.49113660062565173,
+              0.2946768060836502,
+              0.5062565172054223,
+              0.39638783269961975
+            ],
+            "violating": true,
+            "dwell": 1.266082459818309,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.49113660062565173,
+              0.2946768060836502,
+              0.5062565172054223,
+              0.39638783269961975
+            ],
+            "violating": false,
+            "dwell": 1.266082459818309,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 40,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.49009384775808135,
+              0.2946768060836502,
+              0.5041710114702815,
+              0.39638783269961975
+            ],
+            "violating": true,
+            "dwell": 1.3327183787561145,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.49009384775808135,
+              0.2946768060836502,
+              0.5041710114702815,
+              0.39638783269961975
+            ],
+            "violating": false,
+            "dwell": 1.3327183787561145,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 42,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.48852971845672577,
+              0.2946768060836502,
+              0.5031282586027112,
+              0.39543726235741444
+            ],
+            "violating": true,
+            "dwell": 1.3993542976939204,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.48852971845672577,
+              0.2946768060836502,
+              0.5031282586027112,
+              0.39543726235741444
+            ],
+            "violating": false,
+            "dwell": 1.3993542976939204,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 44,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4869655891553702,
+              0.2946768060836502,
+              0.502606882168926,
+              0.3935361216730038
+            ],
+            "violating": true,
+            "dwell": 1.465990216631726,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4869655891553702,
+              0.2946768060836502,
+              0.502606882168926,
+              0.3935361216730038
+            ],
+            "violating": false,
+            "dwell": 1.465990216631726,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 46,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4854014598540146,
+              0.2946768060836502,
+              0.5015641293013556,
+              0.3925855513307985
+            ],
+            "violating": true,
+            "dwell": 1.5326261355695319,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4854014598540146,
+              0.2946768060836502,
+              0.5015641293013556,
+              0.3925855513307985
+            ],
+            "violating": false,
+            "dwell": 1.5326261355695319,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 48,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.48383733055265904,
+              0.2946768060836502,
+              0.5005213764337852,
+              0.3916349809885932
+            ],
+            "violating": true,
+            "dwell": 1.5992620545073375,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.48383733055265904,
+              0.2946768060836502,
+              0.5005213764337852,
+              0.3916349809885932
+            ],
+            "violating": false,
+            "dwell": 1.5992620545073375,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 50,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.48227320125130346,
+              0.2946768060836502,
+              0.5,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 1.6658979734451433,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.48227320125130346,
+              0.2946768060836502,
+              0.5,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 1.6658979734451433,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 52,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4812304483837331,
+              0.2946768060836502,
+              0.4984358706986444,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 1.732533892382949,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4812304483837331,
+              0.2946768060836502,
+              0.4984358706986444,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 1.732533892382949,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 54,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4807090719499479,
+              0.2946768060836502,
+              0.49739311783107404,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 1.7991698113207548,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4807090719499479,
+              0.2946768060836502,
+              0.49739311783107404,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 1.7991698113207548,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 56,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4796663190823775,
+              0.2946768060836502,
+              0.49635036496350365,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 1.8658057302585604,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4796663190823775,
+              0.2946768060836502,
+              0.49635036496350365,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 1.8658057302585604,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 58,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4791449426485923,
+              0.2946768060836502,
+              0.49530761209593327,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 1.9324416491963663,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4791449426485923,
+              0.2946768060836502,
+              0.49530761209593327,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 1.9324416491963663,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 60,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4781021897810219,
+              0.2946768060836502,
+              0.4942648592283629,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 1.999077568134172,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4781021897810219,
+              0.2946768060836502,
+              0.4942648592283629,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 1.999077568134172,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 62,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4765380604796663,
+              0.2946768060836502,
+              0.4927007299270073,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.0657134870719775,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4765380604796663,
+              0.2946768060836502,
+              0.4927007299270073,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.0657134870719775,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 64,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4754953076120959,
+              0.29372623574144485,
+              0.4916579770594369,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.1323494060097836,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4754953076120959,
+              0.29372623574144485,
+              0.4916579770594369,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.1323494060097836,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 66,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.47393117831074033,
+              0.29372623574144485,
+              0.49009384775808135,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.1989853249475892,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.47393117831074033,
+              0.29372623574144485,
+              0.49009384775808135,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.1989853249475892,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 68,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.47236704900938475,
+              0.29277566539923955,
+              0.48905109489051096,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.265621243885395,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.47236704900938475,
+              0.29277566539923955,
+              0.48905109489051096,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.265621243885395,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 70,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4708029197080292,
+              0.29182509505703425,
+              0.4880083420229406,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.3322571628232005,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4708029197080292,
+              0.29182509505703425,
+              0.4880083420229406,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.3322571628232005,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 72,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4697601668404588,
+              0.29182509505703425,
+              0.4869655891553702,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.398893081761006,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4697601668404588,
+              0.29182509505703425,
+              0.4869655891553702,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.398893081761006,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 74,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4687174139728884,
+              0.29182509505703425,
+              0.4859228362877998,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.465529000698812,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4687174139728884,
+              0.29182509505703425,
+              0.4859228362877998,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.465529000698812,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 76,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.467674661105318,
+              0.29182509505703425,
+              0.4854014598540146,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.532164919636618,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.467674661105318,
+              0.29182509505703425,
+              0.4854014598540146,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.532164919636618,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 78,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.46663190823774764,
+              0.29182509505703425,
+              0.48435870698644423,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.5988008385744235,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.46663190823774764,
+              0.29182509505703425,
+              0.48435870698644423,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.5988008385744235,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 80,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.46558915537017725,
+              0.29182509505703425,
+              0.48331595411887385,
+              0.3897338403041825
+            ],
+            "violating": true,
+            "dwell": 2.665436757512229,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.46558915537017725,
+              0.29182509505703425,
+              0.48331595411887385,
+              0.3897338403041825
+            ],
+            "violating": false,
+            "dwell": 2.665436757512229,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 82,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.46454640250260687,
+              0.29182509505703425,
+              0.48279457768508866,
+              0.3887832699619772
+            ],
+            "violating": true,
+            "dwell": 2.732072676450035,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.46454640250260687,
+              0.29182509505703425,
+              0.48279457768508866,
+              0.3887832699619772
+            ],
+            "violating": false,
+            "dwell": 2.732072676450035,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 84,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4635036496350365,
+              0.29182509505703425,
+              0.48175182481751827,
+              0.38783269961977185
+            ],
+            "violating": true,
+            "dwell": 2.798708595387841,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4635036496350365,
+              0.29182509505703425,
+              0.48175182481751827,
+              0.38783269961977185
+            ],
+            "violating": false,
+            "dwell": 2.798708595387841,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 86,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4624608967674661,
+              0.29182509505703425,
+              0.4807090719499479,
+              0.38593155893536124
+            ],
+            "violating": true,
+            "dwell": 2.8653445143256464,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4624608967674661,
+              0.29182509505703425,
+              0.4807090719499479,
+              0.38593155893536124
+            ],
+            "violating": false,
+            "dwell": 2.8653445143256464,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 88,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4614181438998957,
+              0.2908745247148289,
+              0.4801876955161627,
+              0.3849809885931559
+            ],
+            "violating": true,
+            "dwell": 2.931980433263452,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4614181438998957,
+              0.2908745247148289,
+              0.4801876955161627,
+              0.3849809885931559
+            ],
+            "violating": false,
+            "dwell": 2.931980433263452,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 90,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.46037539103232533,
+              0.2908745247148289,
+              0.4791449426485923,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 2.998616352201258,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.46037539103232533,
+              0.2908745247148289,
+              0.4791449426485923,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 2.998616352201258,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 92,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.45881126173096975,
+              0.2908745247148289,
+              0.4770594369134515,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.0652522711390637,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.45881126173096975,
+              0.2908745247148289,
+              0.4770594369134515,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.0652522711390637,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 94,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4572471324296142,
+              0.2908745247148289,
+              0.4749739311783107,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.1318881900768694,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4572471324296142,
+              0.2908745247148289,
+              0.4749739311783107,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.1318881900768694,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 96,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4551616266944734,
+              0.2908745247148289,
+              0.47288842544316995,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.198524109014675,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4551616266944734,
+              0.2908745247148289,
+              0.47288842544316995,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.198524109014675,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 98,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.45359749739311783,
+              0.2908745247148289,
+              0.4708029197080292,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.2651600279524806,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.45359749739311783,
+              0.2908745247148289,
+              0.4708029197080292,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.2651600279524806,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 100,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.45203336809176226,
+              0.2908745247148289,
+              0.4687174139728884,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.3317959468902867,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.45203336809176226,
+              0.2908745247148289,
+              0.4687174139728884,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.3317959468902867,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 102,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4494264859228363,
+              0.2908745247148289,
+              0.46715328467153283,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.3984318658280923,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4494264859228363,
+              0.2908745247148289,
+              0.46715328467153283,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.3984318658280923,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 104,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.44629822732012514,
+              0.2908745247148289,
+              0.46506777893639206,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.465067784765898,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.44629822732012514,
+              0.2908745247148289,
+              0.46506777893639206,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.465067784765898,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 106,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.443169968717414,
+              0.2908745247148289,
+              0.4635036496350365,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.5317037037037036,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.443169968717414,
+              0.2908745247148289,
+              0.4635036496350365,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.5317037037037036,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 108,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.440563086548488,
+              0.2908745247148289,
+              0.4619395203336809,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.5983396226415096,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.440563086548488,
+              0.2908745247148289,
+              0.4619395203336809,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.5983396226415096,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 110,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.43743482794577687,
+              0.2908745247148289,
+              0.46037539103232533,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.6649755415793153,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.43743482794577687,
+              0.2908745247148289,
+              0.46037539103232533,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.6649755415793153,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 112,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4369134515119917,
+              0.2908745247148289,
+              0.45828988529718456,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.731611460517121,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4369134515119917,
+              0.2908745247148289,
+              0.45828988529718456,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.731611460517121,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 114,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4363920750782065,
+              0.2908745247148289,
+              0.4562043795620438,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.7982473794549265,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4363920750782065,
+              0.2908745247148289,
+              0.4562043795620438,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.7982473794549265,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 116,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4363920750782065,
+              0.2908745247148289,
+              0.454118873826903,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.8648832983927326,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4363920750782065,
+              0.2908745247148289,
+              0.454118873826903,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.8648832983927326,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 118,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4358706986444213,
+              0.2908745247148289,
+              0.45255474452554745,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.931519217330538,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4358706986444213,
+              0.2908745247148289,
+              0.45255474452554745,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.931519217330538,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 120,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4353493222106361,
+              0.2908745247148289,
+              0.4504692387904067,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 3.998155136268344,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4353493222106361,
+              0.2908745247148289,
+              0.4504692387904067,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 3.998155136268344,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 122,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.43326381647549533,
+              0.2908745247148289,
+              0.4483837330552659,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.0647910552061495,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.43326381647549533,
+              0.2908745247148289,
+              0.4483837330552659,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.0647910552061495,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 124,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4311783107403545,
+              0.2908745247148289,
+              0.44681960375391033,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.131426974143955,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4311783107403545,
+              0.2908745247148289,
+              0.44681960375391033,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.131426974143955,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 126,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.42961418143899893,
+              0.2908745247148289,
+              0.44473409801876956,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.198062893081761,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.42961418143899893,
+              0.2908745247148289,
+              0.44473409801876956,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.198062893081761,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 128,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.42752867570385816,
+              0.2908745247148289,
+              0.4426485922836288,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.264698812019567,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.42752867570385816,
+              0.2908745247148289,
+              0.4426485922836288,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.264698812019567,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 130,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4259645464025026,
+              0.2908745247148289,
+              0.4410844629822732,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.331334730957373,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4259645464025026,
+              0.2908745247148289,
+              0.4410844629822732,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.331334730957373,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 132,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4238790406673618,
+              0.2899239543726236,
+              0.43899895724713245,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.3979706498951785,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4238790406673618,
+              0.2899239543726236,
+              0.43899895724713245,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.3979706498951785,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 134,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.42179353493222105,
+              0.2889733840304182,
+              0.43743482794577687,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.464606568832984,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.42179353493222105,
+              0.2889733840304182,
+              0.43743482794577687,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.464606568832984,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 136,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.42022940563086547,
+              0.2870722433460076,
+              0.4358706986444213,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.53124248777079,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.42022940563086547,
+              0.2870722433460076,
+              0.4358706986444213,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.53124248777079,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 138,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4181438998957247,
+              0.28612167300380226,
+              0.4343065693430657,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.597878406708595,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4181438998957247,
+              0.28612167300380226,
+              0.4343065693430657,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.597878406708595,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 140,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.41605839416058393,
+              0.28517110266159695,
+              0.43274244004171014,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.664514325646401,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.41605839416058393,
+              0.28517110266159695,
+              0.43274244004171014,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.664514325646401,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 142,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.41449426485922836,
+              0.28517110266159695,
+              0.4306569343065693,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.731150244584207,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.41449426485922836,
+              0.28517110266159695,
+              0.4306569343065693,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.731150244584207,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 144,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4124087591240876,
+              0.28517110266159695,
+              0.42857142857142855,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.797786163522012,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4124087591240876,
+              0.28517110266159695,
+              0.42857142857142855,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.797786163522012,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 146,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4103232533889468,
+              0.28517110266159695,
+              0.4264859228362878,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.864422082459819,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4103232533889468,
+              0.28517110266159695,
+              0.4264859228362878,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.864422082459819,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 148,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.40875912408759124,
+              0.28517110266159695,
+              0.4238790406673618,
+              0.3840304182509506
+            ],
+            "violating": true,
+            "dwell": 4.931058001397624,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.40875912408759124,
+              0.28517110266159695,
+              0.4238790406673618,
+              0.3840304182509506
+            ],
+            "violating": false,
+            "dwell": 4.931058001397624,
+            "entered_at": "2026-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 150,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 152,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 154,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 156,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 158,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 160,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 162,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 164,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 166,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 168,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 170,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 172,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 174,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 176,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 178,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 180,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 182,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 184,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 186,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 188,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 190,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 192,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 194,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 196,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 198,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 200,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 202,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 204,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 206,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 208,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 210,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 212,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 214,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 216,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 218,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 220,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 222,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 224,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 226,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 228,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 230,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 232,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 234,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 236,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 238,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 240,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 242,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 244,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 246,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 248,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 250,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 252,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 254,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 256,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 258,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 260,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 262,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 264,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 266,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 268,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 270,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 272,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 274,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 276,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 278,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 280,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 282,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 284,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 286,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 288,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 290,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 292,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 294,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 296,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 298,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  }
+]

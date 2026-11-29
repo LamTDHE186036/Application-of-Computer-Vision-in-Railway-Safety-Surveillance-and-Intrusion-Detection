@@ -1,0 +1,88 @@
+[
+  {
+    "name": "01-vn-day",
+    "description": "Ban ngày: người và xe hai bánh gần rào chắn",
+    "frames": 300,
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720,
+    "roi": [
+      [
+        0.0859375,
+        0.4625
+      ],
+      [
+        0.55703125,
+        0.4527777777777778
+      ],
+      [
+        0.75703125,
+        0.8444444444444444
+      ]
+    ],
+    "video": "clips/01-vn-day.mp4",
+    "video_sha256": "bc6d6112246dbe0d5e08672b736ccec22d2f27f0db40cf767ab8f044ec3d8fbb",
+    "annotation": "annotations/01-vn-day-reviewed.zip",
+    "human_zip_sha256": "762ea779f0ee6806a18eae3324cfbd7a6b86a029a8c745abcd619e890dcf08b7"
+  },
+  {
+    "name": "02-vn-night",
+    "description": "Ban đêm: người, xe máy và ánh đèn",
+    "frames": 300,
+    "fps": 30.01384286253618,
+    "width": 1918,
+    "height": 1052,
+    "roi": [
+      [
+        0.025,
+        0.405
+      ],
+      [
+        0.465,
+        0.325
+      ],
+      [
+        0.91,
+        0.435
+      ],
+      [
+        0.13,
+        0.635
+      ]
+    ],
+    "video": "clips/02-vn-night.mp4",
+    "video_sha256": "1080bbf1dd0245ca44814236443c615dc4628e247d244063c98e7671bdee176a",
+    "annotation": "annotations/02-vn-night-reviewed.zip",
+    "human_zip_sha256": "e4a3ae279535aae1e235402c0bbd8f6ab22dbb6a64a5d3518bae08c6ccb1c25a"
+  },
+  {
+    "name": "03-foreign-day",
+    "description": "Nước ngoài ban ngày: ô tô qua giao cắt, cột che khuất",
+    "frames": 300,
+    "fps": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "roi": [
+      [
+        0.16,
+        0.54
+      ],
+      [
+        0.38,
+        0.51
+      ],
+      [
+        0.98,
+        0.67
+      ],
+      [
+        0.98,
+        0.8
+      ]
+    ],
+    "video": "clips/03-foreign-day.mp4",
+    "video_sha256": "5ae90a6586ead83f35a9def5a8816302844692bb2ce30cdb035245dc4b8b487a",
+    "annotation": "annotations/03-foreign-day-reviewed.zip",
+    "human_zip_sha256": "fe1fdec8f6d5ed992143b7c72ffa29178c21ed602aefdba33d1e574903efd065"
+  }
+]

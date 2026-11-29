@@ -1,0 +1,5943 @@
+[
+  {
+    "frame": 0,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7972787022590637,
+        "xyxy": [
+          152.77737426757812,
+          490.71759033203125,
+          210.03048706054688,
+          687.8176879882812
+        ],
+        "bottom_center": [
+          181.4039306640625,
+          687.8176879882812
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6436027884483337,
+        "xyxy": [
+          325.41217041015625,
+          292.037353515625,
+          363.67633056640625,
+          373.9425048828125
+        ],
+        "bottom_center": [
+          344.54425048828125,
+          373.9425048828125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 2,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.8031701445579529,
+        "xyxy": [
+          152.78359985351562,
+          490.67767333984375,
+          210.00302124023438,
+          687.6591796875
+        ],
+        "bottom_center": [
+          181.393310546875,
+          687.6591796875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6562270522117615,
+        "xyxy": [
+          325.5483703613281,
+          292.0018310546875,
+          363.8226623535156,
+          373.9129638671875
+        ],
+        "bottom_center": [
+          344.6855163574219,
+          373.9129638671875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 4,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.8059207201004028,
+        "xyxy": [
+          152.7562255859375,
+          490.5606384277344,
+          210.0728302001953,
+          687.8846435546875
+        ],
+        "bottom_center": [
+          181.4145278930664,
+          687.8846435546875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5620419979095459,
+        "xyxy": [
+          325.5884094238281,
+          291.9828796386719,
+          363.7655029296875,
+          373.7509460449219
+        ],
+        "bottom_center": [
+          344.6769561767578,
+          373.7509460449219
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 6,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.8046271204948425,
+        "xyxy": [
+          152.78382873535156,
+          490.456298828125,
+          210.1287841796875,
+          687.8899536132812
+        ],
+        "bottom_center": [
+          181.45630645751953,
+          687.8899536132812
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3695985674858093,
+        "xyxy": [
+          325.88250732421875,
+          292.1205139160156,
+          363.7712097167969,
+          373.66619873046875
+        ],
+        "bottom_center": [
+          344.8268585205078,
+          373.66619873046875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 8,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.8062093257904053,
+        "xyxy": [
+          152.74110412597656,
+          490.369384765625,
+          210.14662170410156,
+          688.046142578125
+        ],
+        "bottom_center": [
+          181.44386291503906,
+          688.046142578125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3250117301940918,
+        "xyxy": [
+          326.552734375,
+          292.30181884765625,
+          364.0911560058594,
+          373.6286926269531
+        ],
+        "bottom_center": [
+          345.3219451904297,
+          373.6286926269531
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 10,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.81400066614151,
+        "xyxy": [
+          152.69200134277344,
+          490.27313232421875,
+          210.13595581054688,
+          688.1415405273438
+        ],
+        "bottom_center": [
+          181.41397857666016,
+          688.1415405273438
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3309890031814575,
+        "xyxy": [
+          326.9297790527344,
+          292.3636779785156,
+          364.16827392578125,
+          373.5945739746094
+        ],
+        "bottom_center": [
+          345.5490264892578,
+          373.5945739746094
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 12,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.814949631690979,
+        "xyxy": [
+          152.85003662109375,
+          490.1801452636719,
+          210.31874084472656,
+          688.192138671875
+        ],
+        "bottom_center": [
+          181.58438873291016,
+          688.192138671875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.31466060876846313,
+        "xyxy": [
+          327.50445556640625,
+          292.5257568359375,
+          364.4147644042969,
+          373.59210205078125
+        ],
+        "bottom_center": [
+          345.95960998535156,
+          373.59210205078125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 14,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.8126420378684998,
+        "xyxy": [
+          152.95753479003906,
+          490.17376708984375,
+          210.43426513671875,
+          688.2293701171875
+        ],
+        "bottom_center": [
+          181.6958999633789,
+          688.2293701171875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3132784068584442,
+        "xyxy": [
+          327.5933532714844,
+          292.557373046875,
+          364.2673034667969,
+          373.786865234375
+        ],
+        "bottom_center": [
+          345.9303283691406,
+          373.786865234375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 16,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.8090993165969849,
+        "xyxy": [
+          152.8826904296875,
+          490.1124572753906,
+          210.35491943359375,
+          688.216552734375
+        ],
+        "bottom_center": [
+          181.61880493164062,
+          688.216552734375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4866519868373871,
+        "xyxy": [
+          327.80078125,
+          292.3384094238281,
+          364.54443359375,
+          373.8958435058594
+        ],
+        "bottom_center": [
+          346.172607421875,
+          373.8958435058594
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 18,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7661368250846863,
+        "xyxy": [
+          153.0142822265625,
+          490.0509033203125,
+          210.4798583984375,
+          687.9391479492188
+        ],
+        "bottom_center": [
+          181.7470703125,
+          687.9391479492188
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6160330176353455,
+        "xyxy": [
+          327.82379150390625,
+          292.35772705078125,
+          364.5571594238281,
+          373.8316345214844
+        ],
+        "bottom_center": [
+          346.1904754638672,
+          373.8316345214844
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 20,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7349244356155396,
+        "xyxy": [
+          153.30735778808594,
+          490.0545959472656,
+          210.72183227539062,
+          687.3845825195312
+        ],
+        "bottom_center": [
+          182.01459503173828,
+          687.3845825195312
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6189253330230713,
+        "xyxy": [
+          327.84503173828125,
+          292.3346862792969,
+          364.5544738769531,
+          373.7446594238281
+        ],
+        "bottom_center": [
+          346.1997528076172,
+          373.7446594238281
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 22,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7619533538818359,
+        "xyxy": [
+          153.8137664794922,
+          491.0998840332031,
+          211.01654052734375,
+          687.1069946289062
+        ],
+        "bottom_center": [
+          182.41515350341797,
+          687.1069946289062
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6542553901672363,
+        "xyxy": [
+          327.6758117675781,
+          292.0738220214844,
+          364.56695556640625,
+          373.8454895019531
+        ],
+        "bottom_center": [
+          346.1213836669922,
+          373.8454895019531
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 24,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.749048113822937,
+        "xyxy": [
+          153.87124633789062,
+          491.53497314453125,
+          211.04782104492188,
+          686.8814697265625
+        ],
+        "bottom_center": [
+          182.45953369140625,
+          686.8814697265625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6401597261428833,
+        "xyxy": [
+          327.4156188964844,
+          292.0758056640625,
+          364.3837585449219,
+          373.896484375
+        ],
+        "bottom_center": [
+          345.8996887207031,
+          373.896484375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 26,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.73589688539505,
+        "xyxy": [
+          153.85296630859375,
+          491.6702880859375,
+          211.18251037597656,
+          686.9299926757812
+        ],
+        "bottom_center": [
+          182.51773834228516,
+          686.9299926757812
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6637808680534363,
+        "xyxy": [
+          327.30364990234375,
+          291.7620849609375,
+          364.4236145019531,
+          373.8743591308594
+        ],
+        "bottom_center": [
+          345.86363220214844,
+          373.8743591308594
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 28,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7359849810600281,
+        "xyxy": [
+          153.79489135742188,
+          491.31488037109375,
+          211.4317626953125,
+          687.089599609375
+        ],
+        "bottom_center": [
+          182.6133270263672,
+          687.089599609375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5793880820274353,
+        "xyxy": [
+          327.3436584472656,
+          291.5918273925781,
+          364.6119384765625,
+          374.00811767578125
+        ],
+        "bottom_center": [
+          345.97779846191406,
+          374.00811767578125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 30,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7385558485984802,
+        "xyxy": [
+          153.75955200195312,
+          491.3223571777344,
+          211.6002655029297,
+          687.2294311523438
+        ],
+        "bottom_center": [
+          182.6799087524414,
+          687.2294311523438
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4686650335788727,
+        "xyxy": [
+          327.5345153808594,
+          291.5567321777344,
+          364.7198486328125,
+          374.14239501953125
+        ],
+        "bottom_center": [
+          346.12718200683594,
+          374.14239501953125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 32,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7463053464889526,
+        "xyxy": [
+          153.5535430908203,
+          491.12506103515625,
+          211.59413146972656,
+          687.3128662109375
+        ],
+        "bottom_center": [
+          182.57383728027344,
+          687.3128662109375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.45845481753349304,
+        "xyxy": [
+          327.8097229003906,
+          291.8884582519531,
+          364.7244567871094,
+          374.2547302246094
+        ],
+        "bottom_center": [
+          346.26708984375,
+          374.2547302246094
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 34,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7666860222816467,
+        "xyxy": [
+          153.50352478027344,
+          491.4554138183594,
+          211.44180297851562,
+          687.1672973632812
+        ],
+        "bottom_center": [
+          182.47266387939453,
+          687.1672973632812
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.44979074597358704,
+        "xyxy": [
+          328.0106506347656,
+          291.9106140136719,
+          364.7879333496094,
+          374.21832275390625
+        ],
+        "bottom_center": [
+          346.3992919921875,
+          374.21832275390625
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 36,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7673799991607666,
+        "xyxy": [
+          153.53018188476562,
+          491.8231201171875,
+          211.4083251953125,
+          687.160400390625
+        ],
+        "bottom_center": [
+          182.46925354003906,
+          687.160400390625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.27177703380584717,
+        "xyxy": [
+          328.12030029296875,
+          291.9566345214844,
+          364.8313293457031,
+          374.4100036621094
+        ],
+        "bottom_center": [
+          346.47581481933594,
+          374.4100036621094
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 38,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7732608318328857,
+        "xyxy": [
+          153.7099151611328,
+          492.395751953125,
+          211.5991668701172,
+          687.4349365234375
+        ],
+        "bottom_center": [
+          182.654541015625,
+          687.4349365234375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5344098806381226,
+        "xyxy": [
+          328.1221923828125,
+          291.8883361816406,
+          364.86865234375,
+          374.2734069824219
+        ],
+        "bottom_center": [
+          346.49542236328125,
+          374.2734069824219
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 40,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7894365191459656,
+        "xyxy": [
+          153.64865112304688,
+          491.9177551269531,
+          211.81173706054688,
+          687.669189453125
+        ],
+        "bottom_center": [
+          182.73019409179688,
+          687.669189453125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5795923471450806,
+        "xyxy": [
+          327.9932556152344,
+          292.1436462402344,
+          364.6784362792969,
+          374.184326171875
+        ],
+        "bottom_center": [
+          346.3358459472656,
+          374.184326171875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 42,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.8001536130905151,
+        "xyxy": [
+          153.6702423095703,
+          492.07244873046875,
+          211.9020538330078,
+          687.851806640625
+        ],
+        "bottom_center": [
+          182.78614807128906,
+          687.851806640625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5617187023162842,
+        "xyxy": [
+          327.7451171875,
+          292.15338134765625,
+          364.5753479003906,
+          374.2362365722656
+        ],
+        "bottom_center": [
+          346.1602325439453,
+          374.2362365722656
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 44,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.780902624130249,
+        "xyxy": [
+          153.5828094482422,
+          492.1827697753906,
+          211.8875274658203,
+          688.0313110351562
+        ],
+        "bottom_center": [
+          182.73516845703125,
+          688.0313110351562
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5864814519882202,
+        "xyxy": [
+          327.6825866699219,
+          292.16497802734375,
+          364.68072509765625,
+          374.2369384765625
+        ],
+        "bottom_center": [
+          346.18165588378906,
+          374.2369384765625
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 46,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7817862033843994,
+        "xyxy": [
+          153.58883666992188,
+          492.23486328125,
+          211.96685791015625,
+          688.0558471679688
+        ],
+        "bottom_center": [
+          182.77784729003906,
+          688.0558471679688
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6229845285415649,
+        "xyxy": [
+          327.90985107421875,
+          292.268310546875,
+          365.0249328613281,
+          374.2395324707031
+        ],
+        "bottom_center": [
+          346.46739196777344,
+          374.2395324707031
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 48,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7875438928604126,
+        "xyxy": [
+          153.58676147460938,
+          492.2799377441406,
+          212.0328826904297,
+          688.0224609375
+        ],
+        "bottom_center": [
+          182.80982208251953,
+          688.0224609375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6469358801841736,
+        "xyxy": [
+          327.8677978515625,
+          292.284912109375,
+          365.16656494140625,
+          374.2611389160156
+        ],
+        "bottom_center": [
+          346.5171813964844,
+          374.2611389160156
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 50,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7912309169769287,
+        "xyxy": [
+          153.5119171142578,
+          493.0064697265625,
+          211.77841186523438,
+          687.934814453125
+        ],
+        "bottom_center": [
+          182.6451644897461,
+          687.934814453125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5972363352775574,
+        "xyxy": [
+          327.9825439453125,
+          292.3056640625,
+          365.32794189453125,
+          374.2217102050781
+        ],
+        "bottom_center": [
+          346.6552429199219,
+          374.2217102050781
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 52,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7923006415367126,
+        "xyxy": [
+          153.40634155273438,
+          493.6665344238281,
+          211.4032440185547,
+          687.5570678710938
+        ],
+        "bottom_center": [
+          182.40479278564453,
+          687.5570678710938
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3792016804218292,
+        "xyxy": [
+          327.63555908203125,
+          292.3024597167969,
+          365.0333557128906,
+          374.3716125488281
+        ],
+        "bottom_center": [
+          346.33445739746094,
+          374.3716125488281
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 54,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7957552671432495,
+        "xyxy": [
+          153.40757751464844,
+          493.5906066894531,
+          211.3683319091797,
+          687.2078247070312
+        ],
+        "bottom_center": [
+          182.38795471191406,
+          687.2078247070312
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.32235512137413025,
+        "xyxy": [
+          327.1552429199219,
+          292.1853942871094,
+          364.50836181640625,
+          374.356201171875
+        ],
+        "bottom_center": [
+          345.83180236816406,
+          374.356201171875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 56,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7726539373397827,
+        "xyxy": [
+          153.35072326660156,
+          493.5783996582031,
+          211.32554626464844,
+          687.09912109375
+        ],
+        "bottom_center": [
+          182.338134765625,
+          687.09912109375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3409665524959564,
+        "xyxy": [
+          327.17572021484375,
+          292.23931884765625,
+          364.3564453125,
+          374.19647216796875
+        ],
+        "bottom_center": [
+          345.7660827636719,
+          374.19647216796875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 58,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7816364765167236,
+        "xyxy": [
+          153.3584442138672,
+          493.4979553222656,
+          211.33448791503906,
+          686.8572998046875
+        ],
+        "bottom_center": [
+          182.34646606445312,
+          686.8572998046875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.2726192772388458,
+        "xyxy": [
+          326.96331787109375,
+          292.30206298828125,
+          364.1181335449219,
+          374.1473388671875
+        ],
+        "bottom_center": [
+          345.5407257080078,
+          374.1473388671875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 60,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7716169953346252,
+        "xyxy": [
+          153.4121856689453,
+          493.5941467285156,
+          211.46290588378906,
+          686.9207763671875
+        ],
+        "bottom_center": [
+          182.4375457763672,
+          686.9207763671875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.23489390313625336,
+        "xyxy": [
+          327.05523681640625,
+          292.3061218261719,
+          364.2044677734375,
+          373.9991455078125
+        ],
+        "bottom_center": [
+          345.6298522949219,
+          373.9991455078125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 62,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7865992784500122,
+        "xyxy": [
+          153.50340270996094,
+          493.6186218261719,
+          211.60836791992188,
+          686.8847045898438
+        ],
+        "bottom_center": [
+          182.5558853149414,
+          686.8847045898438
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.46008729934692383,
+        "xyxy": [
+          327.20770263671875,
+          292.23779296875,
+          364.36163330078125,
+          373.79937744140625
+        ],
+        "bottom_center": [
+          345.78466796875,
+          373.79937744140625
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 64,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7927354574203491,
+        "xyxy": [
+          153.5060272216797,
+          493.63323974609375,
+          211.68045043945312,
+          686.927490234375
+        ],
+        "bottom_center": [
+          182.5932388305664,
+          686.927490234375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.39511069655418396,
+        "xyxy": [
+          327.37591552734375,
+          292.1752624511719,
+          364.5519104003906,
+          373.64990234375
+        ],
+        "bottom_center": [
+          345.9639129638672,
+          373.64990234375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 66,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7923001646995544,
+        "xyxy": [
+          153.5076446533203,
+          493.6478271484375,
+          211.7398223876953,
+          686.9649047851562
+        ],
+        "bottom_center": [
+          182.6237335205078,
+          686.9649047851562
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4110475778579712,
+        "xyxy": [
+          327.4658508300781,
+          292.1622314453125,
+          364.7132873535156,
+          373.6560363769531
+        ],
+        "bottom_center": [
+          346.0895690917969,
+          373.6560363769531
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 68,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7923572659492493,
+        "xyxy": [
+          153.6148681640625,
+          493.7488708496094,
+          211.9151611328125,
+          687.0192260742188
+        ],
+        "bottom_center": [
+          182.7650146484375,
+          687.0192260742188
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4839096665382385,
+        "xyxy": [
+          327.4925537109375,
+          292.1465759277344,
+          364.909912109375,
+          373.7026062011719
+        ],
+        "bottom_center": [
+          346.20123291015625,
+          373.7026062011719
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 70,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.792523980140686,
+        "xyxy": [
+          153.610107421875,
+          493.7449951171875,
+          211.98509216308594,
+          686.9845581054688
+        ],
+        "bottom_center": [
+          182.79759979248047,
+          686.9845581054688
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5323767066001892,
+        "xyxy": [
+          327.7841796875,
+          292.1352844238281,
+          365.2766418457031,
+          373.5243835449219
+        ],
+        "bottom_center": [
+          346.53041076660156,
+          373.5243835449219
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 72,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7702287435531616,
+        "xyxy": [
+          153.59140014648438,
+          493.7480163574219,
+          212.0359649658203,
+          686.9391479492188
+        ],
+        "bottom_center": [
+          182.81368255615234,
+          686.9391479492188
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.45696136355400085,
+        "xyxy": [
+          328.274169921875,
+          292.1900329589844,
+          365.9126281738281,
+          373.4609069824219
+        ],
+        "bottom_center": [
+          347.09339904785156,
+          373.4609069824219
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 74,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7608180046081543,
+        "xyxy": [
+          153.56719970703125,
+          493.7522277832031,
+          212.1250457763672,
+          686.9700927734375
+        ],
+        "bottom_center": [
+          182.84612274169922,
+          686.9700927734375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.446819543838501,
+        "xyxy": [
+          328.8544921875,
+          292.4620666503906,
+          366.7492980957031,
+          373.6934814453125
+        ],
+        "bottom_center": [
+          347.80189514160156,
+          373.6934814453125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 76,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7692488431930542,
+        "xyxy": [
+          153.3601531982422,
+          493.5260314941406,
+          211.9243621826172,
+          686.6807250976562
+        ],
+        "bottom_center": [
+          182.6422576904297,
+          686.6807250976562
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4587964117527008,
+        "xyxy": [
+          330.03778076171875,
+          292.61175537109375,
+          368.29620361328125,
+          373.89453125
+        ],
+        "bottom_center": [
+          349.1669921875,
+          373.89453125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 78,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.48951706290245056,
+        "xyxy": [
+          150.53836059570312,
+          497.0369567871094,
+          207.40704345703125,
+          686.4620361328125
+        ],
+        "bottom_center": [
+          178.9727020263672,
+          686.4620361328125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5818073749542236,
+        "xyxy": [
+          330.8821105957031,
+          292.5357971191406,
+          369.5816650390625,
+          374.1930847167969
+        ],
+        "bottom_center": [
+          350.2318878173828,
+          374.1930847167969
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.47111940383911133,
+        "xyxy": [
+          202.846923828125,
+          339.32574462890625,
+          240.21356201171875,
+          398.9201354980469
+        ],
+        "bottom_center": [
+          221.53024291992188,
+          398.9201354980469
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 80,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5517787337303162,
+        "xyxy": [
+          148.64056396484375,
+          498.44366455078125,
+          204.58370971679688,
+          687.4771728515625
+        ],
+        "bottom_center": [
+          176.6121368408203,
+          687.4771728515625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.685861349105835,
+        "xyxy": [
+          331.3191833496094,
+          292.5449523925781,
+          370.40960693359375,
+          374.2561950683594
+        ],
+        "bottom_center": [
+          350.86439514160156,
+          374.2561950683594
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4949724078178406,
+        "xyxy": [
+          202.65589904785156,
+          339.1202697753906,
+          240.19386291503906,
+          399.01129150390625
+        ],
+        "bottom_center": [
+          221.4248809814453,
+          399.01129150390625
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 82,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5183390378952026,
+        "xyxy": [
+          148.1197052001953,
+          498.920654296875,
+          203.3255615234375,
+          687.6425170898438
+        ],
+        "bottom_center": [
+          175.7226333618164,
+          687.6425170898438
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5940709114074707,
+        "xyxy": [
+          332.37188720703125,
+          292.2833557128906,
+          371.8153991699219,
+          374.3311767578125
+        ],
+        "bottom_center": [
+          352.09364318847656,
+          374.3311767578125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4579511880874634,
+        "xyxy": [
+          202.5592041015625,
+          339.0359802246094,
+          240.1103057861328,
+          398.9866027832031
+        ],
+        "bottom_center": [
+          221.33475494384766,
+          398.9866027832031
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 84,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4906376898288727,
+        "xyxy": [
+          147.81736755371094,
+          499.8498840332031,
+          202.40492248535156,
+          688.0903930664062
+        ],
+        "bottom_center": [
+          175.11114501953125,
+          688.0903930664062
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.34825995564460754,
+        "xyxy": [
+          334.1464538574219,
+          292.4934997558594,
+          373.39453125,
+          374.0313720703125
+        ],
+        "bottom_center": [
+          353.77049255371094,
+          374.0313720703125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.33768928050994873,
+        "xyxy": [
+          202.75088500976562,
+          338.9820556640625,
+          240.32676696777344,
+          399.01312255859375
+        ],
+        "bottom_center": [
+          221.53882598876953,
+          399.01312255859375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 86,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5442990064620972,
+        "xyxy": [
+          147.80795288085938,
+          500.5821533203125,
+          201.84878540039062,
+          688.27587890625
+        ],
+        "bottom_center": [
+          174.828369140625,
+          688.27587890625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.16714298725128174,
+        "xyxy": [
+          336.11541748046875,
+          292.9759521484375,
+          375.22613525390625,
+          373.8815612792969
+        ],
+        "bottom_center": [
+          355.6707763671875,
+          373.8815612792969
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.24695415794849396,
+        "xyxy": [
+          202.80967712402344,
+          338.9281311035156,
+          240.3722686767578,
+          398.9852294921875
+        ],
+        "bottom_center": [
+          221.59097290039062,
+          398.9852294921875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 88,
+    "tracks": [
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.18707479536533356,
+        "xyxy": [
+          338.5555725097656,
+          292.7420959472656,
+          377.818115234375,
+          373.742919921875
+        ],
+        "bottom_center": [
+          358.1868438720703,
+          373.742919921875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.44747138023376465,
+        "xyxy": [
+          203.11680603027344,
+          339.0915222167969,
+          241.0762939453125,
+          399.9842834472656
+        ],
+        "bottom_center": [
+          222.09654998779297,
+          399.9842834472656
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 90,
+    "tracks": [
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.13515469431877136,
+        "xyxy": [
+          340.02435302734375,
+          292.7259826660156,
+          379.14556884765625,
+          373.1990661621094
+        ],
+        "bottom_center": [
+          359.5849609375,
+          373.1990661621094
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5521098375320435,
+        "xyxy": [
+          203.14163208007812,
+          339.21661376953125,
+          241.2085723876953,
+          400.4290466308594
+        ],
+        "bottom_center": [
+          222.17510223388672,
+          400.4290466308594
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 92,
+    "tracks": [
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.251064270734787,
+        "xyxy": [
+          346.1172790527344,
+          293.6421203613281,
+          383.0473937988281,
+          370.37103271484375
+        ],
+        "bottom_center": [
+          364.58233642578125,
+          370.37103271484375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.522317111492157,
+        "xyxy": [
+          203.2675018310547,
+          339.3620300292969,
+          241.2144317626953,
+          400.5154113769531
+        ],
+        "bottom_center": [
+          222.240966796875,
+          400.5154113769531
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 94,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.552259087562561,
+        "xyxy": [
+          140.60137939453125,
+          501.7483825683594,
+          194.2911376953125,
+          686.8666381835938
+        ],
+        "bottom_center": [
+          167.44625854492188,
+          686.8666381835938
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 2,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.10869598388671875,
+        "xyxy": [
+          348.62799072265625,
+          292.7786865234375,
+          385.0423889160156,
+          368.8102111816406
+        ],
+        "bottom_center": [
+          366.83518981933594,
+          368.8102111816406
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5585527420043945,
+        "xyxy": [
+          203.36898803710938,
+          339.45257568359375,
+          241.21156311035156,
+          400.5414733886719
+        ],
+        "bottom_center": [
+          222.29027557373047,
+          400.5414733886719
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 96,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.58758145570755,
+        "xyxy": [
+          139.22508239746094,
+          501.506103515625,
+          193.22787475585938,
+          686.59521484375
+        ],
+        "bottom_center": [
+          166.22647857666016,
+          686.59521484375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5465648770332336,
+        "xyxy": [
+          203.58546447753906,
+          339.5133361816406,
+          241.319580078125,
+          400.6331481933594
+        ],
+        "bottom_center": [
+          222.45252227783203,
+          400.6331481933594
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 98,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.574378252029419,
+        "xyxy": [
+          140.54916381835938,
+          501.5762023925781,
+          196.09242248535156,
+          687.4185180664062
+        ],
+        "bottom_center": [
+          168.32079315185547,
+          687.4185180664062
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5629289150238037,
+        "xyxy": [
+          203.77197265625,
+          339.58428955078125,
+          241.43975830078125,
+          400.7181396484375
+        ],
+        "bottom_center": [
+          222.60586547851562,
+          400.7181396484375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 100,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6731393933296204,
+        "xyxy": [
+          138.65853881835938,
+          501.8475646972656,
+          195.4180450439453,
+          687.4933471679688
+        ],
+        "bottom_center": [
+          167.03829193115234,
+          687.4933471679688
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6154199242591858,
+        "xyxy": [
+          203.7418670654297,
+          339.7222900390625,
+          241.19485473632812,
+          400.60296630859375
+        ],
+        "bottom_center": [
+          222.4683609008789,
+          400.60296630859375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 102,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7679751515388489,
+        "xyxy": [
+          136.93504333496094,
+          502.22271728515625,
+          195.38278198242188,
+          689.573486328125
+        ],
+        "bottom_center": [
+          166.1589126586914,
+          689.573486328125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5721285343170166,
+        "xyxy": [
+          203.80703735351562,
+          339.9967346191406,
+          240.95248413085938,
+          400.61785888671875
+        ],
+        "bottom_center": [
+          222.3797607421875,
+          400.61785888671875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 104,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4192922115325928,
+        "xyxy": [
+          134.97666931152344,
+          502.63714599609375,
+          195.22866821289062,
+          692.2059326171875
+        ],
+        "bottom_center": [
+          165.10266876220703,
+          692.2059326171875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5637553930282593,
+        "xyxy": [
+          203.8671112060547,
+          340.2799072265625,
+          240.76951599121094,
+          400.6866455078125
+        ],
+        "bottom_center": [
+          222.3183135986328,
+          400.6866455078125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 106,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4775223135948181,
+        "xyxy": [
+          133.8843994140625,
+          503.2331848144531,
+          195.35108947753906,
+          693.0587768554688
+        ],
+        "bottom_center": [
+          164.61774444580078,
+          693.0587768554688
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5765936374664307,
+        "xyxy": [
+          203.7731475830078,
+          340.5118713378906,
+          240.49998474121094,
+          400.7193298339844
+        ],
+        "bottom_center": [
+          222.13656616210938,
+          400.7193298339844
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 108,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6699903607368469,
+        "xyxy": [
+          133.0722198486328,
+          503.7142333984375,
+          195.50965881347656,
+          693.4701538085938
+        ],
+        "bottom_center": [
+          164.2909393310547,
+          693.4701538085938
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6215088367462158,
+        "xyxy": [
+          203.66355895996094,
+          340.56732177734375,
+          240.35902404785156,
+          400.7953796386719
+        ],
+        "bottom_center": [
+          222.01129150390625,
+          400.7953796386719
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 4,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.46721020340919495,
+        "xyxy": [
+          856.979736328125,
+          307.2385559082031,
+          881.635498046875,
+          354.416748046875
+        ],
+        "bottom_center": [
+          869.3076171875,
+          354.416748046875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.44629822732012514,
+              0.29182509505703425,
+              0.45933263816475495,
+              0.3365019011406844
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:03.598340"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.44629822732012514,
+              0.29182509505703425,
+              0.45933263816475495,
+              0.3365019011406844
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:03.598340"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 110,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7217411398887634,
+        "xyxy": [
+          132.19178771972656,
+          504.2782287597656,
+          195.5682373046875,
+          693.7886352539062
+        ],
+        "bottom_center": [
+          163.88001251220703,
+          693.7886352539062
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6149131059646606,
+        "xyxy": [
+          203.68833923339844,
+          340.7514953613281,
+          240.28564453125,
+          400.8601379394531
+        ],
+        "bottom_center": [
+          221.98699188232422,
+          400.8601379394531
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 4,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4506143629550934,
+        "xyxy": [
+          855.0867309570312,
+          314.2828674316406,
+          876.3802490234375,
+          354.77685546875
+        ],
+        "bottom_center": [
+          865.7334899902344,
+          354.77685546875
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.44577685088633995,
+              0.2984790874524715,
+              0.456725755995829,
+              0.3365019011406844
+            ],
+            "violating": false,
+            "dwell": 0.06663591893780563,
+            "entered_at": "2026-01-01T00:00:03.598340"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.44577685088633995,
+              0.2984790874524715,
+              0.456725755995829,
+              0.3365019011406844
+            ],
+            "violating": false,
+            "dwell": 0.06663591893780563,
+            "entered_at": "2026-01-01T00:00:03.598340"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 112,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7558785080909729,
+        "xyxy": [
+          131.8069305419922,
+          504.5365295410156,
+          196.3120574951172,
+          694.1246337890625
+        ],
+        "bottom_center": [
+          164.0594940185547,
+          694.1246337890625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5580713152885437,
+        "xyxy": [
+          203.60971069335938,
+          340.7745056152344,
+          240.20765686035156,
+          400.87957763671875
+        ],
+        "bottom_center": [
+          221.90868377685547,
+          400.87957763671875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 4,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4053970277309418,
+        "xyxy": [
+          851.634033203125,
+          317.09698486328125,
+          871.8497314453125,
+          355.1773681640625
+        ],
+        "bottom_center": [
+          861.7418823242188,
+          355.1773681640625
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4436913451511992,
+              0.30133079847908745,
+              0.454118873826903,
+              0.33745247148288976
+            ],
+            "violating": false,
+            "dwell": 0.13327183787561125,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4436913451511992,
+              0.30133079847908745,
+              0.454118873826903,
+              0.33745247148288976
+            ],
+            "violating": false,
+            "dwell": 0.13327183787561125,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 114,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7235499024391174,
+        "xyxy": [
+          129.23236083984375,
+          504.9908752441406,
+          194.10940551757812,
+          694.2655029296875
+        ],
+        "bottom_center": [
+          161.67088317871094,
+          694.2655029296875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5856059789657593,
+        "xyxy": [
+          203.59364318847656,
+          340.7696228027344,
+          240.33055114746094,
+          400.95831298828125
+        ],
+        "bottom_center": [
+          221.96209716796875,
+          400.95831298828125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 4,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6075112819671631,
+        "xyxy": [
+          849.7442626953125,
+          317.09588623046875,
+          870.2754516601562,
+          355.31396484375
+        ],
+        "bottom_center": [
+          860.0098571777344,
+          355.31396484375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4426485922836288,
+              0.30133079847908745,
+              0.45359749739311783,
+              0.33745247148288976
+            ],
+            "violating": false,
+            "dwell": 0.19990775681341688,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4426485922836288,
+              0.30133079847908745,
+              0.45359749739311783,
+              0.33745247148288976
+            ],
+            "violating": false,
+            "dwell": 0.19990775681341688,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 116,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5509747266769409,
+        "xyxy": [
+          127.45947265625,
+          505.97344970703125,
+          192.41241455078125,
+          694.6107177734375
+        ],
+        "bottom_center": [
+          159.93594360351562,
+          694.6107177734375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6380414366722107,
+        "xyxy": [
+          203.64678955078125,
+          340.7149353027344,
+          240.29293823242188,
+          400.76806640625
+        ],
+        "bottom_center": [
+          221.96986389160156,
+          400.76806640625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 4,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5142573714256287,
+        "xyxy": [
+          840.3131713867188,
+          316.24456787109375,
+          862.0853881835938,
+          355.8794250488281
+        ],
+        "bottom_center": [
+          851.1992797851562,
+          355.8794250488281
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.43795620437956206,
+              0.30038022813688214,
+              0.4494264859228363,
+              0.33745247148288976
+            ],
+            "violating": false,
+            "dwell": 0.26654367575122295,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.43795620437956206,
+              0.30038022813688214,
+              0.4494264859228363,
+              0.33745247148288976
+            ],
+            "violating": false,
+            "dwell": 0.26654367575122295,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 118,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.54142165184021,
+        "xyxy": [
+          127.58479309082031,
+          506.9012756347656,
+          193.00839233398438,
+          694.5739135742188
+        ],
+        "bottom_center": [
+          160.29659271240234,
+          694.5739135742188
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6468372344970703,
+        "xyxy": [
+          203.40219116210938,
+          340.5037536621094,
+          239.98133850097656,
+          400.5102844238281
+        ],
+        "bottom_center": [
+          221.69176483154297,
+          400.5102844238281
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 4,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.49550265073776245,
+        "xyxy": [
+          833.93701171875,
+          315.97540283203125,
+          857.1528930664062,
+          356.728271484375
+        ],
+        "bottom_center": [
+          845.5449523925781,
+          356.728271484375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4343065693430657,
+              0.2994296577946768,
+              0.44681960375391033,
+              0.33840304182509506
+            ],
+            "violating": false,
+            "dwell": 0.3331795946890286,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4343065693430657,
+              0.2994296577946768,
+              0.44681960375391033,
+              0.33840304182509506
+            ],
+            "violating": false,
+            "dwell": 0.3331795946890286,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 120,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5283007621765137,
+        "xyxy": [
+          126.35741424560547,
+          509.7552490234375,
+          191.5575408935547,
+          694.388427734375
+        ],
+        "bottom_center": [
+          158.95747756958008,
+          694.388427734375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6630010604858398,
+        "xyxy": [
+          203.50070190429688,
+          340.55975341796875,
+          239.9816436767578,
+          400.36346435546875
+        ],
+        "bottom_center": [
+          221.74117279052734,
+          400.36346435546875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 4,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.40002313256263733,
+        "xyxy": [
+          835.9708862304688,
+          316.1346435546875,
+          858.8519897460938,
+          356.0145568847656
+        ],
+        "bottom_center": [
+          847.4114379882812,
+          356.0145568847656
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4353493222106361,
+              0.30038022813688214,
+              0.4473409801876955,
+              0.33840304182509506
+            ],
+            "violating": false,
+            "dwell": 0.3998155136268342,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4353493222106361,
+              0.30038022813688214,
+              0.4473409801876955,
+              0.33840304182509506
+            ],
+            "violating": false,
+            "dwell": 0.3998155136268342,
+            "entered_at": "2026-01-01T00:00:03.598339"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 122,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.7423327565193176,
+        "xyxy": [
+          119.05818176269531,
+          508.14422607421875,
+          186.33950805664062,
+          694.5846557617188
+        ],
+        "bottom_center": [
+          152.69884490966797,
+          694.5846557617188
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6330516338348389,
+        "xyxy": [
+          203.38970947265625,
+          340.6678466796875,
+          239.862548828125,
+          400.3169250488281
+        ],
+        "bottom_center": [
+          221.62612915039062,
+          400.3169250488281
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 124,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.6499497294425964,
+        "xyxy": [
+          115.42755126953125,
+          513.5948486328125,
+          182.5950469970703,
+          694.14697265625
+        ],
+        "bottom_center": [
+          149.01129913330078,
+          694.14697265625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5991313457489014,
+        "xyxy": [
+          203.28506469726562,
+          340.6555480957031,
+          239.79664611816406,
+          400.18353271484375
+        ],
+        "bottom_center": [
+          221.54085540771484,
+          400.18353271484375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.5747812390327454,
+        "xyxy": [
+          365.25390625,
+          319.44073486328125,
+          437.5972595214844,
+          374.0001525878906
+        ],
+        "bottom_center": [
+          401.4255828857422,
+          374.0001525878906
+        ],
+        "detector_class": "two_wheeler"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 126,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.28049778938293457,
+        "xyxy": [
+          111.67564392089844,
+          516.0562133789062,
+          180.27679443359375,
+          693.9439086914062
+        ],
+        "bottom_center": [
+          145.9762191772461,
+          693.9439086914062
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.535794198513031,
+        "xyxy": [
+          203.23118591308594,
+          340.75518798828125,
+          239.90072631835938,
+          400.2314147949219
+        ],
+        "bottom_center": [
+          221.56595611572266,
+          400.2314147949219
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.45076948404312134,
+        "xyxy": [
+          366.75531005859375,
+          320.2552490234375,
+          438.4930419921875,
+          374.3595886230469
+        ],
+        "bottom_center": [
+          402.6241760253906,
+          374.3595886230469
+        ],
+        "detector_class": "two_wheeler"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 128,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.35592442750930786,
+        "xyxy": [
+          95.66548919677734,
+          518.0435791015625,
+          152.599853515625,
+          663.2147827148438
+        ],
+        "bottom_center": [
+          124.13267135620117,
+          663.2147827148438
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4808272421360016,
+        "xyxy": [
+          203.08349609375,
+          340.8397216796875,
+          239.6282196044922,
+          399.80743408203125
+        ],
+        "bottom_center": [
+          221.3558578491211,
+          399.80743408203125
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.22682629525661469,
+        "xyxy": [
+          367.438232421875,
+          320.217529296875,
+          439.11962890625,
+          374.28045654296875
+        ],
+        "bottom_center": [
+          403.2789306640625,
+          374.28045654296875
+        ],
+        "detector_class": "two_wheeler"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 130,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4739510715007782,
+        "xyxy": [
+          202.9115753173828,
+          340.8197326660156,
+          239.46763610839844,
+          399.5628356933594
+        ],
+        "bottom_center": [
+          221.18960571289062,
+          399.5628356933594
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.1006273552775383,
+        "xyxy": [
+          367.6568298339844,
+          320.294677734375,
+          438.9771423339844,
+          374.0884094238281
+        ],
+        "bottom_center": [
+          403.3169860839844,
+          374.0884094238281
+        ],
+        "detector_class": "two_wheeler"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 132,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.47389689087867737,
+        "xyxy": [
+          202.8206329345703,
+          340.68402099609375,
+          239.529541015625,
+          399.4466552734375
+        ],
+        "bottom_center": [
+          221.17508697509766,
+          399.4466552734375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.16232258081436157,
+        "xyxy": [
+          368.4193115234375,
+          320.9273986816406,
+          439.2016296386719,
+          374.285400390625
+        ],
+        "bottom_center": [
+          403.8104705810547,
+          374.285400390625
+        ],
+        "detector_class": "two_wheeler"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 134,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5408251285552979,
+        "xyxy": [
+          202.57260131835938,
+          340.5,
+          239.3818817138672,
+          399.2567138671875
+        ],
+        "bottom_center": [
+          220.97724151611328,
+          399.2567138671875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.34644630551338196,
+        "xyxy": [
+          370.23919677734375,
+          322.06396484375,
+          437.771484375,
+          372.7171630859375
+        ],
+        "bottom_center": [
+          404.0053405761719,
+          372.7171630859375
+        ],
+        "detector_class": "two_wheeler"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 136,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.5449948906898499,
+        "xyxy": [
+          202.58566284179688,
+          340.62640380859375,
+          239.375244140625,
+          399.16253662109375
+        ],
+        "bottom_center": [
+          220.98045349121094,
+          399.16253662109375
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 138,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.37767428159713745,
+        "xyxy": [
+          202.5965118408203,
+          340.5738830566406,
+          239.60955810546875,
+          399.296142578125
+        ],
+        "bottom_center": [
+          221.10303497314453,
+          399.296142578125
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 140,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.35542240738868713,
+        "xyxy": [
+          202.5816192626953,
+          340.55084228515625,
+          239.7467041015625,
+          399.3326416015625
+        ],
+        "bottom_center": [
+          221.1641616821289,
+          399.3326416015625
+        ],
+        "detector_class": "person"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 142,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3848588466644287,
+        "xyxy": [
+          202.38418579101562,
+          340.45648193359375,
+          239.59580993652344,
+          399.19134521484375
+        ],
+        "bottom_center": [
+          220.98999786376953,
+          399.19134521484375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.3638444244861603,
+        "xyxy": [
+          366.3595275878906,
+          318.5882568359375,
+          443.0074768066406,
+          376.3128662109375
+        ],
+        "bottom_center": [
+          404.6835021972656,
+          376.3128662109375
+        ],
+        "detector_class": "two_wheeler"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.7578710317611694,
+        "xyxy": [
+          1047.7613525390625,
+          189.13931274414062,
+          1789.6483154296875,
+          466.24688720703125
+        ],
+        "bottom_center": [
+          1418.704833984375,
+          466.24688720703125
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 144,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.2369198054075241,
+        "xyxy": [
+          202.70639038085938,
+          340.8420715332031,
+          239.5386962890625,
+          398.6440124511719
+        ],
+        "bottom_center": [
+          221.12254333496094,
+          398.6440124511719
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.26536813378334045,
+        "xyxy": [
+          351.3055725097656,
+          321.3301696777344,
+          458.50323486328125,
+          405.1947021484375
+        ],
+        "bottom_center": [
+          404.90440368652344,
+          405.1947021484375
+        ],
+        "detector_class": "two_wheeler"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.44769376516342163,
+        "xyxy": [
+          1030.170654296875,
+          194.16822814941406,
+          1765.979248046875,
+          468.685546875
+        ],
+        "bottom_center": [
+          1398.074951171875,
+          468.685546875
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "two_wheeler",
+            "name_vn": "two_wheeler",
+            "box": [
+              0.1830031282586027,
+              0.3051330798479088,
+              0.23879040667361837,
+              0.3849809885931559
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:04.797786"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "two_wheeler",
+            "name_vn": "two_wheeler",
+            "box": [
+              0.1830031282586027,
+              0.3051330798479088,
+              0.23879040667361837,
+              0.3849809885931559
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:04.797786"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 146,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.20907989144325256,
+        "xyxy": [
+          202.8261260986328,
+          340.9913024902344,
+          239.6276092529297,
+          398.3602600097656
+        ],
+        "bottom_center": [
+          221.22686767578125,
+          398.3602600097656
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.1629139930009842,
+        "xyxy": [
+          348.7698669433594,
+          312.1436767578125,
+          459.38568115234375,
+          401.24127197265625
+        ],
+        "bottom_center": [
+          404.07777404785156,
+          401.24127197265625
+        ],
+        "detector_class": "two_wheeler"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.13439664244651794,
+        "xyxy": [
+          965.95751953125,
+          182.6066131591797,
+          1736.2388916015625,
+          468.70538330078125
+        ],
+        "bottom_center": [
+          1351.0982055664062,
+          468.70538330078125
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "two_wheeler",
+            "name_vn": "two_wheeler",
+            "box": [
+              0.18143899895724713,
+              0.2965779467680608,
+              0.23931178310740356,
+              0.3811787072243346
+            ],
+            "violating": false,
+            "dwell": 0.06663591893780652,
+            "entered_at": "2026-01-01T00:00:04.797786"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "two_wheeler",
+            "name_vn": "two_wheeler",
+            "box": [
+              0.18143899895724713,
+              0.2965779467680608,
+              0.23931178310740356,
+              0.3811787072243346
+            ],
+            "violating": false,
+            "dwell": 0.06663591893780652,
+            "entered_at": "2026-01-01T00:00:04.797786"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 148,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.1869247406721115,
+        "xyxy": [
+          202.91497802734375,
+          341.02386474609375,
+          239.8843231201172,
+          398.2884521484375
+        ],
+        "bottom_center": [
+          221.39965057373047,
+          398.2884521484375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 4,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.4249054789543152,
+        "xyxy": [
+          779.0780639648438,
+          311.30328369140625,
+          827.1814575195312,
+          398.59588623046875
+        ],
+        "bottom_center": [
+          803.1297607421875,
+          398.59588623046875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 5,
+        "group_id": 1,
+        "name": "two_wheeler",
+        "confidence": 0.10416704416275024,
+        "xyxy": [
+          336.2025146484375,
+          302.8959655761719,
+          471.5757751464844,
+          417.0908508300781
+        ],
+        "bottom_center": [
+          403.88914489746094,
+          417.0908508300781
+        ],
+        "detector_class": "two_wheeler"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.18594235181808472,
+        "xyxy": [
+          910.1431274414062,
+          175.76046752929688,
+          1723.2822265625,
+          475.8329772949219
+        ],
+        "bottom_center": [
+          1316.7126770019531,
+          475.8329772949219
+        ],
+        "detector_class": "train"
+      },
+      {
+        "track_id": 7,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.6418359279632568,
+        "xyxy": [
+          851.6571044921875,
+          175.1859893798828,
+          1784.715576171875,
+          476.2471923828125
+        ],
+        "bottom_center": [
+          1318.1863403320312,
+          476.2471923828125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4061522419186653,
+              0.2956273764258555,
+              0.4311783107403545,
+              0.37832699619771865
+            ],
+            "violating": true,
+            "dwell": 1.3327183787561148,
+            "entered_at": "2026-01-01T00:00:03.598340"
+          },
+          {
+            "id": "5",
+            "name": "two_wheeler",
+            "name_vn": "two_wheeler",
+            "box": [
+              0.17518248175182483,
+              0.2870722433460076,
+              0.24556830031282587,
+              0.39638783269961975
+            ],
+            "violating": false,
+            "dwell": 0.13327183787561214,
+            "entered_at": "2026-01-01T00:00:04.797786"
+          },
+          {
+            "id": "7",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4436913451511992,
+              0.16634980988593157,
+              0.9301355578727841,
+              0.4524714828897338
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:04.931058"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "4",
+            "name": "person",
+            "name_vn": "person",
+            "box": [
+              0.4061522419186653,
+              0.2956273764258555,
+              0.4311783107403545,
+              0.37832699619771865
+            ],
+            "violating": false,
+            "dwell": 1.3327183787561148,
+            "entered_at": "2026-01-01T00:00:03.598340"
+          },
+          {
+            "id": "5",
+            "name": "two_wheeler",
+            "name_vn": "two_wheeler",
+            "box": [
+              0.17518248175182483,
+              0.2870722433460076,
+              0.24556830031282587,
+              0.39638783269961975
+            ],
+            "violating": false,
+            "dwell": 0.13327183787561214,
+            "entered_at": "2026-01-01T00:00:04.797786"
+          },
+          {
+            "id": "7",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4436913451511992,
+              0.16634980988593157,
+              0.9301355578727841,
+              0.4524714828897338
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:04.931058"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 150,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.1067250445485115,
+        "xyxy": [
+          203.03273010253906,
+          341.3570861816406,
+          240.03260803222656,
+          398.2811279296875
+        ],
+        "bottom_center": [
+          221.5326690673828,
+          398.2811279296875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.5662208795547485,
+        "xyxy": [
+          863.9204711914062,
+          173.68606567382812,
+          1708.500244140625,
+          482.3472595214844
+        ],
+        "bottom_center": [
+          1286.2103576660156,
+          482.3472595214844
+        ],
+        "detector_class": "train"
+      },
+      {
+        "track_id": 7,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.2637651264667511,
+        "xyxy": [
+          815.5167846679688,
+          174.7106170654297,
+          1769.6578369140625,
+          482.1923828125
+        ],
+        "bottom_center": [
+          1292.5873107910156,
+          482.1923828125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "7",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4249217935349322,
+              0.16539923954372623,
+              0.9223149113660063,
+              0.45817490494296575
+            ],
+            "violating": false,
+            "dwell": 0.06663591893780563,
+            "entered_at": "2026-01-01T00:00:04.931058"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "7",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4249217935349322,
+              0.16539923954372623,
+              0.9223149113660063,
+              0.45817490494296575
+            ],
+            "violating": false,
+            "dwell": 0.06663591893780563,
+            "entered_at": "2026-01-01T00:00:04.931058"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 152,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.22708864510059357,
+        "xyxy": [
+          202.788330078125,
+          341.17242431640625,
+          240.17665100097656,
+          398.388671875
+        ],
+        "bottom_center": [
+          221.48249053955078,
+          398.388671875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.46838951110839844,
+        "xyxy": [
+          829.4898071289062,
+          180.24891662597656,
+          1649.3934326171875,
+          473.57891845703125
+        ],
+        "bottom_center": [
+          1239.4416198730469,
+          473.57891845703125
+        ],
+        "detector_class": "train"
+      },
+      {
+        "track_id": 7,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.1223711371421814,
+        "xyxy": [
+          790.211181640625,
+          182.50868225097656,
+          1694.5872802734375,
+          471.9188537597656
+        ],
+        "bottom_center": [
+          1242.3992309570312,
+          471.9188537597656
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "7",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4118873826903024,
+              0.17300380228136883,
+              0.8832116788321168,
+              0.44771863117870725
+            ],
+            "violating": false,
+            "dwell": 0.13327183787561125,
+            "entered_at": "2026-01-01T00:00:04.931058"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "7",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4118873826903024,
+              0.17300380228136883,
+              0.8832116788321168,
+              0.44771863117870725
+            ],
+            "violating": false,
+            "dwell": 0.13327183787561125,
+            "entered_at": "2026-01-01T00:00:04.931058"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 154,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.1683492213487625,
+        "xyxy": [
+          202.6536865234375,
+          341.28564453125,
+          240.20040893554688,
+          398.4392395019531
+        ],
+        "bottom_center": [
+          221.4270477294922,
+          398.4392395019531
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.6218208074569702,
+        "xyxy": [
+          761.6600341796875,
+          171.10906982421875,
+          1663.4193115234375,
+          488.0944519042969
+        ],
+        "bottom_center": [
+          1212.5396728515625,
+          488.0944519042969
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 156,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.14357557892799377,
+        "xyxy": [
+          202.6105499267578,
+          341.40325927734375,
+          240.25875854492188,
+          398.38714599609375
+        ],
+        "bottom_center": [
+          221.43465423583984,
+          398.38714599609375
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.37910985946655273,
+        "xyxy": [
+          669.3169555664062,
+          167.49855041503906,
+          1620.844970703125,
+          497.675048828125
+        ],
+        "bottom_center": [
+          1145.0809631347656,
+          497.675048828125
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 158,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3489096164703369,
+        "xyxy": [
+          202.43719482421875,
+          341.4070129394531,
+          240.22874450683594,
+          398.3162841796875
+        ],
+        "bottom_center": [
+          221.33296966552734,
+          398.3162841796875
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.38447874784469604,
+        "xyxy": [
+          538.3540649414062,
+          165.43907165527344,
+          1557.775146484375,
+          514.9898071289062
+        ],
+        "bottom_center": [
+          1048.0646057128906,
+          514.9898071289062
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 160,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.30778026580810547,
+        "xyxy": [
+          202.07199096679688,
+          341.1444091796875,
+          240.21669006347656,
+          398.4283142089844
+        ],
+        "bottom_center": [
+          221.14434051513672,
+          398.4283142089844
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.16003815829753876,
+        "xyxy": [
+          475.2115173339844,
+          165.65924072265625,
+          1573.556640625,
+          535.941162109375
+        ],
+        "bottom_center": [
+          1024.3840789794922,
+          535.941162109375
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 162,
+    "tracks": [
+      {
+        "track_id": 3,
+        "group_id": 0,
+        "name": "person",
+        "confidence": 0.3250286877155304,
+        "xyxy": [
+          201.9007110595703,
+          340.6696472167969,
+          240.5147247314453,
+          398.58062744140625
+        ],
+        "bottom_center": [
+          221.2077178955078,
+          398.58062744140625
+        ],
+        "detector_class": "person"
+      },
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.48751136660575867,
+        "xyxy": [
+          427.86083984375,
+          166.55926513671875,
+          1542.124755859375,
+          533.6130981445312
+        ],
+        "bottom_center": [
+          984.9927978515625,
+          533.6130981445312
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 164,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.3952018916606903,
+        "xyxy": [
+          173.732666015625,
+          165.42799377441406,
+          1543.219482421875,
+          620.1703491210938
+        ],
+        "bottom_center": [
+          858.47607421875,
+          620.1703491210938
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 166,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.397883802652359,
+        "xyxy": [
+          22.461471557617188,
+          164.57278442382812,
+          1487.1041259765625,
+          656.0306396484375
+        ],
+        "bottom_center": [
+          754.7827987670898,
+          656.0306396484375
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 168,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.5086150765419006,
+        "xyxy": [
+          0.0,
+          164.68345642089844,
+          1458.0528564453125,
+          670.2994995117188
+        ],
+        "bottom_center": [
+          729.0264282226562,
+          670.2994995117188
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 170,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.33828437328338623,
+        "xyxy": [
+          0.0,
+          165.7035675048828,
+          1397.9310302734375,
+          672.9859619140625
+        ],
+        "bottom_center": [
+          698.9655151367188,
+          672.9859619140625
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 172,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.22508876025676727,
+        "xyxy": [
+          0.0,
+          167.8061065673828,
+          1363.607666015625,
+          674.8148803710938
+        ],
+        "bottom_center": [
+          681.8038330078125,
+          674.8148803710938
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 174,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.32760486006736755,
+        "xyxy": [
+          55.59086227416992,
+          168.33123779296875,
+          1551.2314453125,
+          673.0255126953125
+        ],
+        "bottom_center": [
+          803.411153793335,
+          673.0255126953125
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 176,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.42654716968536377,
+        "xyxy": [
+          113.71493530273438,
+          170.35731506347656,
+          1619.664794921875,
+          666.4163208007812
+        ],
+        "bottom_center": [
+          866.6898651123047,
+          666.4163208007812
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 178,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.5047705769538879,
+        "xyxy": [
+          121.09959411621094,
+          171.09120178222656,
+          1670.2073974609375,
+          671.361572265625
+        ],
+        "bottom_center": [
+          895.6534957885742,
+          671.361572265625
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 180,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.6452720761299133,
+        "xyxy": [
+          123.71202850341797,
+          171.6322021484375,
+          1700.4127197265625,
+          671.0877685546875
+        ],
+        "bottom_center": [
+          912.0623741149902,
+          671.0877685546875
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 182,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.48551276326179504,
+        "xyxy": [
+          132.97921752929688,
+          177.34765625,
+          1719.759521484375,
+          669.587158203125
+        ],
+        "bottom_center": [
+          926.3693695068359,
+          669.587158203125
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 184,
+    "tracks": [
+      {
+        "track_id": 6,
+        "group_id": 4,
+        "name": "train",
+        "confidence": 0.48194214701652527,
+        "xyxy": [
+          149.70057678222656,
+          198.63499450683594,
+          1709.9090576171875,
+          671.2405395507812
+        ],
+        "bottom_center": [
+          929.804817199707,
+          671.2405395507812
+        ],
+        "detector_class": "train"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 186,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 188,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 190,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 192,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 194,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 196,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 198,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 200,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 202,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 204,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 206,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 208,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 210,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 212,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 214,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 216,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 218,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 220,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 222,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 224,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 226,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 228,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 230,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 232,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 234,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 236,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 238,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 240,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 242,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 244,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 246,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 248,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 250,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 252,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 254,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 256,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 258,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 260,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 262,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 264,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 266,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 268,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 270,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 272,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 274,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 276,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 278,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 280,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 282,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 284,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 286,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 288,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 290,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 292,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 294,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 296,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 298,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  }
+]

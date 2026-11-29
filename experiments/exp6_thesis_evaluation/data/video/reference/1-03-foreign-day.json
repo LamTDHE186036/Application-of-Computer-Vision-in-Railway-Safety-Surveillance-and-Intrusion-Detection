@@ -1,0 +1,5672 @@
+[
+  {
+    "frame": 0,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 1,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 2,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 3,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 4,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 5,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 6,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 7,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 8,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 9,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 10,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 11,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 12,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 13,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 14,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 15,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 16,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 17,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 18,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 19,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 20,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 21,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 22,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 23,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 24,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 25,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 26,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 27,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 28,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 29,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 30,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 31,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 32,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 33,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 34,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 35,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 36,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 37,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 38,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 39,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 40,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 41,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 42,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 43,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 44,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 45,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 46,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 47,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 48,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 49,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 50,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 51,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 52,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 53,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 54,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 55,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 56,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 57,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 58,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 59,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 60,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 61,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 62,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 63,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 64,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 65,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 66,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 67,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 68,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 69,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 70,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 71,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 72,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 73,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 74,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 75,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 76,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 77,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 78,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 79,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 80,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 81,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 82,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 83,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 84,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 85,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 86,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 87,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 88,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 89,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 90,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 91,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 92,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 93,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 94,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 95,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 96,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 97,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 98,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 99,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 100,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 101,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 102,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 103,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 104,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 105,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 106,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 107,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 108,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 109,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 110,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 111,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 112,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 113,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 114,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 115,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 116,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 117,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 118,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 119,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 120,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 121,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 122,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 123,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 124,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 125,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 126,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 127,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 128,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 129,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 130,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 131,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 132,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 133,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 134,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 135,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 136,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 137,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 138,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 139,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 140,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 141,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 142,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 143,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 144,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 145,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 146,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 147,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 148,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 149,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 150,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 151,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 152,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 153,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 154,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 155,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 156,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 157,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 158,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 159,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 160,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 161,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 162,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 163,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 164,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 165,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 166,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 167,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 168,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 169,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 170,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 171,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 172,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 173,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 174,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 175,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 176,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 177,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 178,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 179,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4588541666666667,
+              0.5120370370370371,
+              0.6078125,
+              0.6555555555555556
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4588541666666667,
+              0.5120370370370371,
+              0.6078125,
+              0.6555555555555556
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 180,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4625,
+              0.5101851851851852,
+              0.6104166666666667,
+              0.6527777777777778
+            ],
+            "violating": false,
+            "dwell": 0.033333333333333215,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4625,
+              0.5101851851851852,
+              0.6104166666666667,
+              0.6527777777777778
+            ],
+            "violating": false,
+            "dwell": 0.033333333333333215,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 181,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4661458333333333,
+              0.5092592592592593,
+              0.6125,
+              0.6509259259259259
+            ],
+            "violating": false,
+            "dwell": 0.06666666666666643,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4661458333333333,
+              0.5092592592592593,
+              0.6125,
+              0.6509259259259259
+            ],
+            "violating": false,
+            "dwell": 0.06666666666666643,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 182,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.46979166666666666,
+              0.5083333333333333,
+              0.6145833333333334,
+              0.65
+            ],
+            "violating": false,
+            "dwell": 0.09999999999999964,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.46979166666666666,
+              0.5083333333333333,
+              0.6145833333333334,
+              0.65
+            ],
+            "violating": false,
+            "dwell": 0.09999999999999964,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 183,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4734375,
+              0.5074074074074074,
+              0.6166666666666667,
+              0.6481481481481481
+            ],
+            "violating": false,
+            "dwell": 0.13333333333333286,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4734375,
+              0.5074074074074074,
+              0.6166666666666667,
+              0.6481481481481481
+            ],
+            "violating": false,
+            "dwell": 0.13333333333333286,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 184,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.47708333333333336,
+              0.5055555555555555,
+              0.61875,
+              0.6462962962962963
+            ],
+            "violating": false,
+            "dwell": 0.16666666666666696,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.47708333333333336,
+              0.5055555555555555,
+              0.61875,
+              0.6462962962962963
+            ],
+            "violating": false,
+            "dwell": 0.16666666666666696,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 185,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48072916666666665,
+              0.5046296296296297,
+              0.6213541666666667,
+              0.6444444444444445
+            ],
+            "violating": false,
+            "dwell": 0.20000000000000018,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48072916666666665,
+              0.5046296296296297,
+              0.6213541666666667,
+              0.6444444444444445
+            ],
+            "violating": false,
+            "dwell": 0.20000000000000018,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 186,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.484375,
+              0.5037037037037037,
+              0.6234375,
+              0.6435185185185185
+            ],
+            "violating": false,
+            "dwell": 0.2333333333333334,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.484375,
+              0.5037037037037037,
+              0.6234375,
+              0.6435185185185185
+            ],
+            "violating": false,
+            "dwell": 0.2333333333333334,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 187,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48802083333333335,
+              0.5018518518518519,
+              0.6255208333333333,
+              0.6416666666666667
+            ],
+            "violating": false,
+            "dwell": 0.2666666666666666,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48802083333333335,
+              0.5018518518518519,
+              0.6255208333333333,
+              0.6416666666666667
+            ],
+            "violating": false,
+            "dwell": 0.2666666666666666,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 188,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.49166666666666664,
+              0.5009259259259259,
+              0.6276041666666666,
+              0.6398148148148148
+            ],
+            "violating": false,
+            "dwell": 0.2999999999999998,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.49166666666666664,
+              0.5009259259259259,
+              0.6276041666666666,
+              0.6398148148148148
+            ],
+            "violating": false,
+            "dwell": 0.2999999999999998,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 189,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4953125,
+              0.5,
+              0.6296875,
+              0.637962962962963
+            ],
+            "violating": false,
+            "dwell": 0.33333333333333304,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4953125,
+              0.5,
+              0.6296875,
+              0.637962962962963
+            ],
+            "violating": false,
+            "dwell": 0.33333333333333304,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 190,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.49895833333333334,
+              0.49907407407407406,
+              0.6317708333333333,
+              0.6361111111111111
+            ],
+            "violating": false,
+            "dwell": 0.36666666666666625,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.49895833333333334,
+              0.49907407407407406,
+              0.6317708333333333,
+              0.6361111111111111
+            ],
+            "violating": false,
+            "dwell": 0.36666666666666625,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 191,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5020833333333333,
+              0.4981481481481482,
+              0.6317708333333333,
+              0.6351851851851852
+            ],
+            "violating": false,
+            "dwell": 0.39999999999999947,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5020833333333333,
+              0.4981481481481482,
+              0.6317708333333333,
+              0.6351851851851852
+            ],
+            "violating": false,
+            "dwell": 0.39999999999999947,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 192,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5052083333333334,
+              0.49722222222222223,
+              0.63125,
+              0.6333333333333333
+            ],
+            "violating": false,
+            "dwell": 0.43333333333333357,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5052083333333334,
+              0.49722222222222223,
+              0.63125,
+              0.6333333333333333
+            ],
+            "violating": false,
+            "dwell": 0.43333333333333357,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 193,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5083333333333333,
+              0.49722222222222223,
+              0.63125,
+              0.6314814814814815
+            ],
+            "violating": false,
+            "dwell": 0.4666666666666668,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5083333333333333,
+              0.49722222222222223,
+              0.63125,
+              0.6314814814814815
+            ],
+            "violating": false,
+            "dwell": 0.4666666666666668,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 194,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5114583333333333,
+              0.4962962962962963,
+              0.63125,
+              0.6296296296296297
+            ],
+            "violating": true,
+            "dwell": 0.5,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5114583333333333,
+              0.4962962962962963,
+              0.63125,
+              0.6296296296296297
+            ],
+            "violating": false,
+            "dwell": 0.5,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 195,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5151041666666667,
+              0.49537037037037035,
+              0.6307291666666667,
+              0.6277777777777778
+            ],
+            "violating": true,
+            "dwell": 0.5333333333333332,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5151041666666667,
+              0.49537037037037035,
+              0.6307291666666667,
+              0.6277777777777778
+            ],
+            "violating": false,
+            "dwell": 0.5333333333333332,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 196,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5182291666666666,
+              0.49537037037037035,
+              0.6307291666666667,
+              0.6259259259259259
+            ],
+            "violating": true,
+            "dwell": 0.5666666666666664,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5182291666666666,
+              0.49537037037037035,
+              0.6307291666666667,
+              0.6259259259259259
+            ],
+            "violating": false,
+            "dwell": 0.5666666666666664,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 197,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5213541666666667,
+              0.49444444444444446,
+              0.6307291666666667,
+              0.6240740740740741
+            ],
+            "violating": true,
+            "dwell": 0.5999999999999996,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5213541666666667,
+              0.49444444444444446,
+              0.6307291666666667,
+              0.6240740740740741
+            ],
+            "violating": false,
+            "dwell": 0.5999999999999996,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 198,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5244791666666667,
+              0.4935185185185185,
+              0.6307291666666667,
+              0.6222222222222222
+            ],
+            "violating": true,
+            "dwell": 0.6333333333333329,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5244791666666667,
+              0.4935185185185185,
+              0.6307291666666667,
+              0.6222222222222222
+            ],
+            "violating": false,
+            "dwell": 0.6333333333333329,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 199,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5276041666666667,
+              0.4935185185185185,
+              0.6302083333333334,
+              0.6203703703703703
+            ],
+            "violating": true,
+            "dwell": 0.666666666666667,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5276041666666667,
+              0.4935185185185185,
+              0.6302083333333334,
+              0.6203703703703703
+            ],
+            "violating": false,
+            "dwell": 0.666666666666667,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 200,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5307291666666667,
+              0.4925925925925926,
+              0.6302083333333334,
+              0.6194444444444445
+            ],
+            "violating": true,
+            "dwell": 0.7000000000000002,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5307291666666667,
+              0.4925925925925926,
+              0.6302083333333334,
+              0.6194444444444445
+            ],
+            "violating": false,
+            "dwell": 0.7000000000000002,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 201,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5333333333333333,
+              0.49166666666666664,
+              0.6317708333333333,
+              0.6175925925925926
+            ],
+            "violating": true,
+            "dwell": 0.7333333333333334,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5333333333333333,
+              0.49166666666666664,
+              0.6317708333333333,
+              0.6175925925925926
+            ],
+            "violating": false,
+            "dwell": 0.7333333333333334,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 202,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5359375,
+              0.49074074074074076,
+              0.6333333333333333,
+              0.6166666666666667
+            ],
+            "violating": true,
+            "dwell": 0.7666666666666666,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5359375,
+              0.49074074074074076,
+              0.6333333333333333,
+              0.6166666666666667
+            ],
+            "violating": false,
+            "dwell": 0.7666666666666666,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 203,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5385416666666667,
+              0.49074074074074076,
+              0.6348958333333333,
+              0.6148148148148148
+            ],
+            "violating": true,
+            "dwell": 0.7999999999999998,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5385416666666667,
+              0.49074074074074076,
+              0.6348958333333333,
+              0.6148148148148148
+            ],
+            "violating": false,
+            "dwell": 0.7999999999999998,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 204,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5411458333333333,
+              0.4898148148148148,
+              0.6359375,
+              0.6138888888888889
+            ],
+            "violating": true,
+            "dwell": 0.833333333333333,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5411458333333333,
+              0.4898148148148148,
+              0.6359375,
+              0.6138888888888889
+            ],
+            "violating": false,
+            "dwell": 0.833333333333333,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 205,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.54375,
+              0.4888888888888889,
+              0.6375,
+              0.6129629629629629
+            ],
+            "violating": true,
+            "dwell": 0.8666666666666663,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.54375,
+              0.4888888888888889,
+              0.6375,
+              0.6129629629629629
+            ],
+            "violating": false,
+            "dwell": 0.8666666666666663,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 206,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5463541666666667,
+              0.487962962962963,
+              0.6390625,
+              0.6111111111111112
+            ],
+            "violating": true,
+            "dwell": 0.8999999999999995,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5463541666666667,
+              0.487962962962963,
+              0.6390625,
+              0.6111111111111112
+            ],
+            "violating": false,
+            "dwell": 0.8999999999999995,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 207,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5489583333333333,
+              0.487962962962963,
+              0.640625,
+              0.6101851851851852
+            ],
+            "violating": true,
+            "dwell": 0.9333333333333336,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5489583333333333,
+              0.487962962962963,
+              0.640625,
+              0.6101851851851852
+            ],
+            "violating": false,
+            "dwell": 0.9333333333333336,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 208,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5515625,
+              0.48703703703703705,
+              0.6421875,
+              0.6083333333333333
+            ],
+            "violating": true,
+            "dwell": 0.9666666666666668,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5515625,
+              0.48703703703703705,
+              0.6421875,
+              0.6083333333333333
+            ],
+            "violating": false,
+            "dwell": 0.9666666666666668,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 209,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5541666666666667,
+              0.4861111111111111,
+              0.64375,
+              0.6074074074074074
+            ],
+            "violating": true,
+            "dwell": 1.0,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5541666666666667,
+              0.4861111111111111,
+              0.64375,
+              0.6074074074074074
+            ],
+            "violating": false,
+            "dwell": 1.0,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 210,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5567708333333333,
+              0.48518518518518516,
+              0.6453125,
+              0.6055555555555555
+            ],
+            "violating": true,
+            "dwell": 1.0333333333333332,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5567708333333333,
+              0.48518518518518516,
+              0.6453125,
+              0.6055555555555555
+            ],
+            "violating": false,
+            "dwell": 1.0333333333333332,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 211,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.559375,
+              0.48518518518518516,
+              0.6442708333333333,
+              0.6046296296296296
+            ],
+            "violating": true,
+            "dwell": 1.0666666666666664,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.559375,
+              0.48518518518518516,
+              0.6442708333333333,
+              0.6046296296296296
+            ],
+            "violating": false,
+            "dwell": 1.0666666666666664,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 212,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5619791666666667,
+              0.48518518518518516,
+              0.64375,
+              0.6027777777777777
+            ],
+            "violating": true,
+            "dwell": 1.0999999999999996,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5619791666666667,
+              0.48518518518518516,
+              0.64375,
+              0.6027777777777777
+            ],
+            "violating": false,
+            "dwell": 1.0999999999999996,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 213,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5645833333333333,
+              0.48518518518518516,
+              0.6427083333333333,
+              0.6018518518518519
+            ],
+            "violating": true,
+            "dwell": 1.1333333333333329,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5645833333333333,
+              0.48518518518518516,
+              0.6427083333333333,
+              0.6018518518518519
+            ],
+            "violating": false,
+            "dwell": 1.1333333333333329,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 214,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5671875,
+              0.48518518518518516,
+              0.6421875,
+              0.6
+            ],
+            "violating": true,
+            "dwell": 1.166666666666667,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5671875,
+              0.48518518518518516,
+              0.6421875,
+              0.6
+            ],
+            "violating": false,
+            "dwell": 1.166666666666667,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 215,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5697916666666667,
+              0.4842592592592593,
+              0.6411458333333333,
+              0.5990740740740741
+            ],
+            "violating": true,
+            "dwell": 1.2000000000000002,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5697916666666667,
+              0.4842592592592593,
+              0.6411458333333333,
+              0.5990740740740741
+            ],
+            "violating": false,
+            "dwell": 1.2000000000000002,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 216,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.571875,
+              0.4842592592592593,
+              0.640625,
+              0.5972222222222222
+            ],
+            "violating": true,
+            "dwell": 1.2333333333333334,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.571875,
+              0.4842592592592593,
+              0.640625,
+              0.5972222222222222
+            ],
+            "violating": false,
+            "dwell": 1.2333333333333334,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 217,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5744791666666667,
+              0.4842592592592593,
+              0.6395833333333333,
+              0.5962962962962963
+            ],
+            "violating": true,
+            "dwell": 1.2666666666666666,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5744791666666667,
+              0.4842592592592593,
+              0.6395833333333333,
+              0.5962962962962963
+            ],
+            "violating": false,
+            "dwell": 1.2666666666666666,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 218,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5770833333333333,
+              0.4842592592592593,
+              0.6390625,
+              0.5944444444444444
+            ],
+            "violating": true,
+            "dwell": 1.2999999999999998,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5770833333333333,
+              0.4842592592592593,
+              0.6390625,
+              0.5944444444444444
+            ],
+            "violating": false,
+            "dwell": 1.2999999999999998,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 219,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5796875,
+              0.4842592592592593,
+              0.6380208333333334,
+              0.5935185185185186
+            ],
+            "violating": true,
+            "dwell": 1.333333333333333,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5796875,
+              0.4842592592592593,
+              0.6380208333333334,
+              0.5935185185185186
+            ],
+            "violating": false,
+            "dwell": 1.333333333333333,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 220,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5822916666666667,
+              0.4842592592592593,
+              0.6375,
+              0.5916666666666667
+            ],
+            "violating": true,
+            "dwell": 1.3666666666666663,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5822916666666667,
+              0.4842592592592593,
+              0.6375,
+              0.5916666666666667
+            ],
+            "violating": false,
+            "dwell": 1.3666666666666663,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 221,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.584375,
+              0.4842592592592593,
+              0.65625,
+              0.5879629629629629
+            ],
+            "violating": true,
+            "dwell": 1.3999999999999995,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.584375,
+              0.4842592592592593,
+              0.65625,
+              0.5879629629629629
+            ],
+            "violating": false,
+            "dwell": 1.3999999999999995,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 222,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5864583333333333,
+              0.4842592592592593,
+              0.6755208333333333,
+              0.5833333333333334
+            ],
+            "violating": true,
+            "dwell": 1.4333333333333336,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5864583333333333,
+              0.4842592592592593,
+              0.6755208333333333,
+              0.5833333333333334
+            ],
+            "violating": false,
+            "dwell": 1.4333333333333336,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 223,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5885416666666666,
+              0.4842592592592593,
+              0.6942708333333333,
+              0.5796296296296296
+            ],
+            "violating": true,
+            "dwell": 1.4666666666666668,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5885416666666666,
+              0.4842592592592593,
+              0.6942708333333333,
+              0.5796296296296296
+            ],
+            "violating": false,
+            "dwell": 1.4666666666666668,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 224,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 225,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5921875,
+              0.4842592592592593,
+              0.6979166666666666,
+              0.5833333333333334
+            ],
+            "violating": true,
+            "dwell": 1.5333333333333332,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5921875,
+              0.4842592592592593,
+              0.6979166666666666,
+              0.5833333333333334
+            ],
+            "violating": false,
+            "dwell": 1.5333333333333332,
+            "entered_at": "2026-01-01T00:00:05.966667"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 226,
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5942708333333333,
+              0.4861111111111111,
+              0.6989583333333333,
+              0.5805555555555556
+            ],
+            "violating": true,
+            "dwell": 1.5666666666666664,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "5",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5942708333333333,
+              0.4861111111111111,
+              0.6989583333333333,
+              0.5805555555555556
+            ],
+            "violating": false,
+            "dwell": 1.5666666666666664,
+            "entered_at": "2026-01-01T00:00:05.966666"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 227,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 228,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 229,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 230,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 231,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 232,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 233,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 234,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 235,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 236,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 237,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 238,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 239,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 240,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 241,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 242,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 243,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 244,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 245,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 246,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 247,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 248,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 249,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 250,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 251,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 252,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 253,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 254,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 255,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 256,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 257,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 258,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 259,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 260,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 261,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 262,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 263,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 264,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 265,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 266,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 267,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 268,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 269,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 270,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 271,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 272,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 273,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 274,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 275,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 276,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 277,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 278,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 279,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 280,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 281,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 282,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 283,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 284,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 285,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 286,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 287,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 288,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.46197916666666666,
+              0.5333333333333333,
+              0.6114583333333333,
+              0.6583333333333333
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.46197916666666666,
+              0.5333333333333333,
+              0.6114583333333333,
+              0.6583333333333333
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 289,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.465625,
+              0.5324074074074074,
+              0.6140625,
+              0.6555555555555556
+            ],
+            "violating": false,
+            "dwell": 0.033333333333333215,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.465625,
+              0.5324074074074074,
+              0.6140625,
+              0.6555555555555556
+            ],
+            "violating": false,
+            "dwell": 0.033333333333333215,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 290,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.46875,
+              0.5314814814814814,
+              0.6161458333333333,
+              0.6537037037037037
+            ],
+            "violating": false,
+            "dwell": 0.06666666666666643,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.46875,
+              0.5314814814814814,
+              0.6161458333333333,
+              0.6537037037037037
+            ],
+            "violating": false,
+            "dwell": 0.06666666666666643,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 291,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.471875,
+              0.5296296296296297,
+              0.6177083333333333,
+              0.6518518518518519
+            ],
+            "violating": false,
+            "dwell": 0.09999999999999964,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.471875,
+              0.5296296296296297,
+              0.6177083333333333,
+              0.6518518518518519
+            ],
+            "violating": false,
+            "dwell": 0.09999999999999964,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 292,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.475,
+              0.5287037037037037,
+              0.6197916666666666,
+              0.65
+            ],
+            "violating": false,
+            "dwell": 0.13333333333333286,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.475,
+              0.5287037037037037,
+              0.6197916666666666,
+              0.65
+            ],
+            "violating": false,
+            "dwell": 0.13333333333333286,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 293,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4786458333333333,
+              0.5277777777777778,
+              0.6213541666666667,
+              0.649074074074074
+            ],
+            "violating": false,
+            "dwell": 0.16666666666666785,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4786458333333333,
+              0.5277777777777778,
+              0.6213541666666667,
+              0.649074074074074
+            ],
+            "violating": false,
+            "dwell": 0.16666666666666785,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 294,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4817708333333333,
+              0.5268518518518519,
+              0.6229166666666667,
+              0.6472222222222223
+            ],
+            "violating": false,
+            "dwell": 0.20000000000000107,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4817708333333333,
+              0.5268518518518519,
+              0.6229166666666667,
+              0.6472222222222223
+            ],
+            "violating": false,
+            "dwell": 0.20000000000000107,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 295,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48489583333333336,
+              0.5259259259259259,
+              0.6244791666666667,
+              0.6453703703703704
+            ],
+            "violating": false,
+            "dwell": 0.23333333333333428,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48489583333333336,
+              0.5259259259259259,
+              0.6244791666666667,
+              0.6453703703703704
+            ],
+            "violating": false,
+            "dwell": 0.23333333333333428,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 296,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48802083333333335,
+              0.525,
+              0.6265625,
+              0.6435185185185185
+            ],
+            "violating": false,
+            "dwell": 0.2666666666666675,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48802083333333335,
+              0.525,
+              0.6265625,
+              0.6435185185185185
+            ],
+            "violating": false,
+            "dwell": 0.2666666666666675,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 297,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.49114583333333334,
+              0.524074074074074,
+              0.628125,
+              0.6425925925925926
+            ],
+            "violating": false,
+            "dwell": 0.3000000000000007,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.49114583333333334,
+              0.524074074074074,
+              0.628125,
+              0.6425925925925926
+            ],
+            "violating": false,
+            "dwell": 0.3000000000000007,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 298,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4942708333333333,
+              0.5231481481481481,
+              0.6296875,
+              0.6407407407407407
+            ],
+            "violating": false,
+            "dwell": 0.3333333333333339,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4942708333333333,
+              0.5231481481481481,
+              0.6296875,
+              0.6407407407407407
+            ],
+            "violating": false,
+            "dwell": 0.3333333333333339,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 299,
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4973958333333333,
+              0.5222222222222223,
+              0.6317708333333333,
+              0.6388888888888888
+            ],
+            "violating": false,
+            "dwell": 0.36666666666666714,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "6",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4973958333333333,
+              0.5222222222222223,
+              0.6317708333333333,
+              0.6388888888888888
+            ],
+            "violating": false,
+            "dwell": 0.36666666666666714,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  }
+]

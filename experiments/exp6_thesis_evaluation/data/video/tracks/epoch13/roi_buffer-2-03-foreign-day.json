@@ -1,0 +1,4640 @@
+[
+  {
+    "frame": 0,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 2,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 4,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 6,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 8,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 10,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 12,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 14,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 16,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 18,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 20,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 22,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 24,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 26,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 28,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 30,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 32,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 34,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 36,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 38,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 40,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 42,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 44,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 46,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 48,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 50,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 52,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 54,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 56,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 58,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 60,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 62,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 64,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 66,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 68,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 70,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 72,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 74,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 76,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 78,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 80,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 82,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 84,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 86,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 88,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 90,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 92,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 94,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 96,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 98,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 100,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 102,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 104,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 106,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 108,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 110,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 112,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 114,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 116,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 118,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 120,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 122,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 124,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 126,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 128,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 130,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 132,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 134,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 136,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 138,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 140,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 142,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 144,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 146,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 148,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 150,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 152,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 154,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 156,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9759516716003418,
+        "xyxy": [
+          672.5494384765625,
+          593.584228515625,
+          1022.9389038085938,
+          779.0841064453125
+        ],
+        "bottom_center": [
+          847.7441711425781,
+          779.0841064453125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 158,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.98661869764328,
+        "xyxy": [
+          692.5732421875,
+          589.164794921875,
+          1037.7105712890625,
+          771.9227905273438
+        ],
+        "bottom_center": [
+          865.1419067382812,
+          771.9227905273438
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 160,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.98155277967453,
+        "xyxy": [
+          714.63232421875,
+          584.3907470703125,
+          1054.30224609375,
+          764.3760375976562
+        ],
+        "bottom_center": [
+          884.46728515625,
+          764.3760375976562
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 162,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.985088050365448,
+        "xyxy": [
+          735.7832641601562,
+          581.2243041992188,
+          1068.309326171875,
+          757.5226440429688
+        ],
+        "bottom_center": [
+          902.0462951660156,
+          757.5226440429688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 164,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9904314875602722,
+        "xyxy": [
+          757.212646484375,
+          577.0048828125,
+          1081.6456298828125,
+          749.0587768554688
+        ],
+        "bottom_center": [
+          919.4291381835938,
+          749.0587768554688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 166,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9817243814468384,
+        "xyxy": [
+          775.950439453125,
+          574.0492553710938,
+          1093.1112060546875,
+          742.3176879882812
+        ],
+        "bottom_center": [
+          934.5308227539062,
+          742.3176879882812
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 168,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9785701632499695,
+        "xyxy": [
+          795.3196411132812,
+          571.2518920898438,
+          1105.387451171875,
+          735.7427368164062
+        ],
+        "bottom_center": [
+          950.3535461425781,
+          735.7427368164062
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 170,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9727559089660645,
+        "xyxy": [
+          811.97021484375,
+          567.0673217773438,
+          1117.531005859375,
+          729.3795776367188
+        ],
+        "bottom_center": [
+          964.7506103515625,
+          729.3795776367188
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 172,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9866434335708618,
+        "xyxy": [
+          829.7057495117188,
+          564.9605102539062,
+          1126.639404296875,
+          722.6537475585938
+        ],
+        "bottom_center": [
+          978.1725769042969,
+          722.6537475585938
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 174,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9732335805892944,
+        "xyxy": [
+          846.6243286132812,
+          562.434326171875,
+          1138.7750244140625,
+          717.6689453125
+        ],
+        "bottom_center": [
+          992.6996765136719,
+          717.6689453125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 176,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9419034123420715,
+        "xyxy": [
+          861.0770874023438,
+          559.2180786132812,
+          1150.50732421875,
+          713.2626342773438
+        ],
+        "bottom_center": [
+          1005.7922058105469,
+          713.2626342773438
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 178,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9828928112983704,
+        "xyxy": [
+          876.3866577148438,
+          556.6669311523438,
+          1161.5257568359375,
+          708.582763671875
+        ],
+        "bottom_center": [
+          1018.9562072753906,
+          708.582763671875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.45625,
+              0.5148148148148148,
+              0.6046875,
+              0.6555555555555556
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.45625,
+              0.5148148148148148,
+              0.6046875,
+              0.6555555555555556
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 180,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.97879958152771,
+        "xyxy": [
+          891.1828002929688,
+          554.1848754882812,
+          1172.453369140625,
+          704.2430419921875
+        ],
+        "bottom_center": [
+          1031.8180847167969,
+          704.2430419921875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4640625,
+              0.512962962962963,
+              0.6104166666666667,
+              0.6518518518518519
+            ],
+            "violating": false,
+            "dwell": 0.06666666666666643,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4640625,
+              0.512962962962963,
+              0.6104166666666667,
+              0.6518518518518519
+            ],
+            "violating": false,
+            "dwell": 0.06666666666666643,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 182,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.983662486076355,
+        "xyxy": [
+          905.6013793945312,
+          550.5834350585938,
+          1184.3515625,
+          699.5963134765625
+        ],
+        "bottom_center": [
+          1044.9764709472656,
+          699.5963134765625
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4713541666666667,
+              0.5092592592592593,
+              0.6166666666666667,
+              0.6472222222222223
+            ],
+            "violating": false,
+            "dwell": 0.13333333333333286,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4713541666666667,
+              0.5092592592592593,
+              0.6166666666666667,
+              0.6472222222222223
+            ],
+            "violating": false,
+            "dwell": 0.13333333333333286,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 184,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9786869883537292,
+        "xyxy": [
+          918.80859375,
+          548.0242309570312,
+          1193.4263916015625,
+          695.09130859375
+        ],
+        "bottom_center": [
+          1056.1174926757812,
+          695.09130859375
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.478125,
+              0.5074074074074074,
+              0.6213541666666667,
+              0.6435185185185185
+            ],
+            "violating": false,
+            "dwell": 0.20000000000000018,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.478125,
+              0.5074074074074074,
+              0.6213541666666667,
+              0.6435185185185185
+            ],
+            "violating": false,
+            "dwell": 0.20000000000000018,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 186,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9872968196868896,
+        "xyxy": [
+          931.63525390625,
+          544.3134155273438,
+          1204.0859375,
+          690.6744995117188
+        ],
+        "bottom_center": [
+          1067.860595703125,
+          690.6744995117188
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48489583333333336,
+              0.5037037037037037,
+              0.6270833333333333,
+              0.6388888888888888
+            ],
+            "violating": false,
+            "dwell": 0.2666666666666666,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48489583333333336,
+              0.5037037037037037,
+              0.6270833333333333,
+              0.6388888888888888
+            ],
+            "violating": false,
+            "dwell": 0.2666666666666666,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 188,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9822306036949158,
+        "xyxy": [
+          943.46337890625,
+          541.2528076171875,
+          1215.087890625,
+          687.70068359375
+        ],
+        "bottom_center": [
+          1079.275634765625,
+          687.70068359375
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.49114583333333334,
+              0.5009259259259259,
+              0.6328125,
+              0.6361111111111111
+            ],
+            "violating": false,
+            "dwell": 0.33333333333333304,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.49114583333333334,
+              0.5009259259259259,
+              0.6328125,
+              0.6361111111111111
+            ],
+            "violating": false,
+            "dwell": 0.33333333333333304,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 190,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.8875827193260193,
+        "xyxy": [
+          955.126708984375,
+          540.1626586914062,
+          1223.5804443359375,
+          685.65283203125
+        ],
+        "bottom_center": [
+          1089.3535766601562,
+          685.65283203125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4973958333333333,
+              0.5,
+              0.6369791666666667,
+              0.6342592592592593
+            ],
+            "violating": false,
+            "dwell": 0.39999999999999947,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4973958333333333,
+              0.5,
+              0.6369791666666667,
+              0.6342592592592593
+            ],
+            "violating": false,
+            "dwell": 0.39999999999999947,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 192,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9837320446968079,
+        "xyxy": [
+          968.36279296875,
+          540.2874145507812,
+          1226.409912109375,
+          680.73583984375
+        ],
+        "bottom_center": [
+          1097.3863525390625,
+          680.73583984375
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5041666666666667,
+              0.5,
+              0.6385416666666667,
+              0.6296296296296297
+            ],
+            "violating": false,
+            "dwell": 0.4666666666666668,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5041666666666667,
+              0.5,
+              0.6385416666666667,
+              0.6296296296296297
+            ],
+            "violating": false,
+            "dwell": 0.4666666666666668,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 194,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9831199049949646,
+        "xyxy": [
+          978.1227416992188,
+          539.2091674804688,
+          1228.0718994140625,
+          676.2077026367188
+        ],
+        "bottom_center": [
+          1103.0973205566406,
+          676.2077026367188
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.509375,
+              0.49907407407407406,
+              0.6395833333333333,
+              0.6259259259259259
+            ],
+            "violating": true,
+            "dwell": 0.5333333333333332,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.509375,
+              0.49907407407407406,
+              0.6395833333333333,
+              0.6259259259259259
+            ],
+            "violating": false,
+            "dwell": 0.5333333333333332,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 196,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9576057195663452,
+        "xyxy": [
+          986.4556884765625,
+          537.1033325195312,
+          1233.901123046875,
+          674.3692626953125
+        ],
+        "bottom_center": [
+          1110.1784057617188,
+          674.3692626953125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5135416666666667,
+              0.49722222222222223,
+              0.6421875,
+              0.6240740740740741
+            ],
+            "violating": true,
+            "dwell": 0.5999999999999996,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5135416666666667,
+              0.49722222222222223,
+              0.6421875,
+              0.6240740740740741
+            ],
+            "violating": false,
+            "dwell": 0.5999999999999996,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 198,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9575772285461426,
+        "xyxy": [
+          993.2244873046875,
+          535.113525390625,
+          1238.989990234375,
+          673.6729736328125
+        ],
+        "bottom_center": [
+          1116.1072387695312,
+          673.6729736328125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5171875,
+              0.49537037037037035,
+              0.6447916666666667,
+              0.6231481481481481
+            ],
+            "violating": true,
+            "dwell": 0.6666666666666661,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5171875,
+              0.49537037037037035,
+              0.6447916666666667,
+              0.6231481481481481
+            ],
+            "violating": false,
+            "dwell": 0.6666666666666661,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 200,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9738329648971558,
+        "xyxy": [
+          1006.4813232421875,
+          532.7871704101562,
+          1246.421630859375,
+          669.5625
+        ],
+        "bottom_center": [
+          1126.4514770507812,
+          669.5625
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5239583333333333,
+              0.4925925925925926,
+              0.6489583333333333,
+              0.6194444444444445
+            ],
+            "violating": true,
+            "dwell": 0.7333333333333334,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5239583333333333,
+              0.4925925925925926,
+              0.6489583333333333,
+              0.6194444444444445
+            ],
+            "violating": false,
+            "dwell": 0.7333333333333334,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 202,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9696201682090759,
+        "xyxy": [
+          1016.8577270507812,
+          530.9353637695312,
+          1248.0574951171875,
+          664.598388671875
+        ],
+        "bottom_center": [
+          1132.4576110839844,
+          664.598388671875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5291666666666667,
+              0.49074074074074076,
+              0.65,
+              0.6148148148148148
+            ],
+            "violating": true,
+            "dwell": 0.7999999999999998,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5291666666666667,
+              0.49074074074074076,
+              0.65,
+              0.6148148148148148
+            ],
+            "violating": false,
+            "dwell": 0.7999999999999998,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 204,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9737416505813599,
+        "xyxy": [
+          1027.00341796875,
+          529.1483764648438,
+          1251.936767578125,
+          661.2599487304688
+        ],
+        "bottom_center": [
+          1139.4700927734375,
+          661.2599487304688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5348958333333333,
+              0.4898148148148148,
+              0.6515625,
+              0.612037037037037
+            ],
+            "violating": true,
+            "dwell": 0.8666666666666663,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5348958333333333,
+              0.4898148148148148,
+              0.6515625,
+              0.612037037037037
+            ],
+            "violating": false,
+            "dwell": 0.8666666666666663,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 206,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9620161056518555,
+        "xyxy": [
+          1039.7464599609375,
+          527.7973022460938,
+          1258.29931640625,
+          657.744873046875
+        ],
+        "bottom_center": [
+          1149.0228881835938,
+          657.744873046875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5411458333333333,
+              0.487962962962963,
+              0.6552083333333333,
+              0.6083333333333333
+            ],
+            "violating": true,
+            "dwell": 0.9333333333333327,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5411458333333333,
+              0.487962962962963,
+              0.6552083333333333,
+              0.6083333333333333
+            ],
+            "violating": false,
+            "dwell": 0.9333333333333327,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 208,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9637681245803833,
+        "xyxy": [
+          1047.75341796875,
+          525.2855224609375,
+          1264.7705078125,
+          656.5056762695312
+        ],
+        "bottom_center": [
+          1156.261962890625,
+          656.5056762695312
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5453125,
+              0.4861111111111111,
+              0.6583333333333333,
+              0.6074074074074074
+            ],
+            "violating": true,
+            "dwell": 1.0,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5453125,
+              0.4861111111111111,
+              0.6583333333333333,
+              0.6074074074074074
+            ],
+            "violating": false,
+            "dwell": 1.0,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 210,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9604862332344055,
+        "xyxy": [
+          1055.0909423828125,
+          523.76708984375,
+          1268.120361328125,
+          655.0900268554688
+        ],
+        "bottom_center": [
+          1161.6056518554688,
+          655.0900268554688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5494791666666666,
+              0.4842592592592593,
+              0.6604166666666667,
+              0.6064814814814815
+            ],
+            "violating": true,
+            "dwell": 1.0666666666666664,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5494791666666666,
+              0.4842592592592593,
+              0.6604166666666667,
+              0.6064814814814815
+            ],
+            "violating": false,
+            "dwell": 1.0666666666666664,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 212,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9099443554878235,
+        "xyxy": [
+          1064.2305908203125,
+          521.7705688476562,
+          1272.0731201171875,
+          652.5517578125
+        ],
+        "bottom_center": [
+          1168.15185546875,
+          652.5517578125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5541666666666667,
+              0.4824074074074074,
+              0.6625,
+              0.6037037037037037
+            ],
+            "violating": true,
+            "dwell": 1.1333333333333329,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5541666666666667,
+              0.4824074074074074,
+              0.6625,
+              0.6037037037037037
+            ],
+            "violating": false,
+            "dwell": 1.1333333333333329,
+            "entered_at": "2026-01-01T00:00:05.933334"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 214,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.86175537109375,
+        "xyxy": [
+          1074.7900390625,
+          520.6336059570312,
+          1274.754638671875,
+          649.0405883789062
+        ],
+        "bottom_center": [
+          1174.7723388671875,
+          649.0405883789062
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.559375,
+              0.48148148148148145,
+              0.6635416666666667,
+              0.600925925925926
+            ],
+            "violating": true,
+            "dwell": 1.2000000000000002,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.559375,
+              0.48148148148148145,
+              0.6635416666666667,
+              0.600925925925926
+            ],
+            "violating": false,
+            "dwell": 1.2000000000000002,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 216,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.5696904063224792,
+        "xyxy": [
+          1080.23046875,
+          519.573486328125,
+          1273.5284423828125,
+          647.0538940429688
+        ],
+        "bottom_center": [
+          1176.8794555664062,
+          647.0538940429688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5625,
+              0.48055555555555557,
+              0.6630208333333333,
+              0.5990740740740741
+            ],
+            "violating": true,
+            "dwell": 1.2666666666666666,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5625,
+              0.48055555555555557,
+              0.6630208333333333,
+              0.5990740740740741
+            ],
+            "violating": false,
+            "dwell": 1.2666666666666666,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 218,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 220,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.6581171751022339,
+        "xyxy": [
+          1094.1185302734375,
+          521.744384765625,
+          1261.31494140625,
+          636.2274169921875
+        ],
+        "bottom_center": [
+          1177.7167358398438,
+          636.2274169921875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5697916666666667,
+              0.4824074074074074,
+              0.6567708333333333,
+              0.5888888888888889
+            ],
+            "violating": true,
+            "dwell": 1.3999999999999995,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5697916666666667,
+              0.4824074074074074,
+              0.6567708333333333,
+              0.5888888888888889
+            ],
+            "violating": false,
+            "dwell": 1.3999999999999995,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 222,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.35743412375450134,
+        "xyxy": [
+          1104.2105712890625,
+          523.5706176757812,
+          1257.6444091796875,
+          632.3009643554688
+        ],
+        "bottom_center": [
+          1180.927490234375,
+          632.3009643554688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.575,
+              0.4842592592592593,
+              0.6546875,
+              0.5851851851851851
+            ],
+            "violating": true,
+            "dwell": 1.4666666666666668,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.575,
+              0.4842592592592593,
+              0.6546875,
+              0.5851851851851851
+            ],
+            "violating": false,
+            "dwell": 1.4666666666666668,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 224,
+    "tracks": [],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 226,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.45350486040115356,
+        "xyxy": [
+          1130.7384033203125,
+          483.232666015625,
+          1333.982421875,
+          628.9636840820312
+        ],
+        "bottom_center": [
+          1232.3604125976562,
+          628.9636840820312
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": true,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5885416666666666,
+              0.44722222222222224,
+              0.6942708333333333,
+              0.5814814814814815
+            ],
+            "violating": true,
+            "dwell": 1.5999999999999996,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "1",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.5885416666666666,
+              0.44722222222222224,
+              0.6942708333333333,
+              0.5814814814814815
+            ],
+            "violating": false,
+            "dwell": 1.5999999999999996,
+            "entered_at": "2026-01-01T00:00:05.933333"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 228,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.3643299341201782,
+        "xyxy": [
+          1142.0421142578125,
+          476.0387878417969,
+          1350.1864013671875,
+          626.2304077148438
+        ],
+        "bottom_center": [
+          1246.1142578125,
+          626.2304077148438
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 230,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.11173916608095169,
+        "xyxy": [
+          1150.37158203125,
+          469.0574645996094,
+          1361.82763671875,
+          622.91552734375
+        ],
+        "bottom_center": [
+          1256.099609375,
+          622.91552734375
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 232,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.3606673777103424,
+        "xyxy": [
+          1170.8896484375,
+          487.0225830078125,
+          1355.60009765625,
+          618.626953125
+        ],
+        "bottom_center": [
+          1263.244873046875,
+          618.626953125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 234,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.28897354006767273,
+        "xyxy": [
+          1169.6116943359375,
+          477.2242126464844,
+          1365.03076171875,
+          616.6685791015625
+        ],
+        "bottom_center": [
+          1267.3212280273438,
+          616.6685791015625
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 236,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.11409341543912888,
+        "xyxy": [
+          1167.4737548828125,
+          470.4455261230469,
+          1369.30029296875,
+          613.9210815429688
+        ],
+        "bottom_center": [
+          1268.3870239257812,
+          613.9210815429688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 238,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.46784746646881104,
+        "xyxy": [
+          1194.5654296875,
+          506.05560302734375,
+          1355.8336181640625,
+          613.8898315429688
+        ],
+        "bottom_center": [
+          1275.1995239257812,
+          613.8898315429688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 240,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.577221691608429,
+        "xyxy": [
+          1188.77783203125,
+          496.1692199707031,
+          1360.0582275390625,
+          607.751220703125
+        ],
+        "bottom_center": [
+          1274.4180297851562,
+          607.751220703125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 242,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.5093942880630493,
+        "xyxy": [
+          1180.369384765625,
+          479.7875061035156,
+          1370.908447265625,
+          602.3580932617188
+        ],
+        "bottom_center": [
+          1275.638916015625,
+          602.3580932617188
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 244,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.5160331726074219,
+        "xyxy": [
+          1234.197021484375,
+          500.945068359375,
+          1393.9967041015625,
+          606.5867919921875
+        ],
+        "bottom_center": [
+          1314.0968627929688,
+          606.5867919921875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 246,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.29427003860473633,
+        "xyxy": [
+          1233.7840576171875,
+          484.67059326171875,
+          1413.0203857421875,
+          606.930908203125
+        ],
+        "bottom_center": [
+          1323.4022216796875,
+          606.930908203125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 248,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.4101460874080658,
+        "xyxy": [
+          1246.015625,
+          482.4593200683594,
+          1421.55078125,
+          606.091796875
+        ],
+        "bottom_center": [
+          1333.783203125,
+          606.091796875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 250,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.23457063734531403,
+        "xyxy": [
+          1266.7662353515625,
+          499.2401428222656,
+          1416.2738037109375,
+          605.9194946289062
+        ],
+        "bottom_center": [
+          1341.52001953125,
+          605.9194946289062
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 252,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.6794773936271667,
+        "xyxy": [
+          1284.7698974609375,
+          506.6175842285156,
+          1418.1519775390625,
+          603.7543334960938
+        ],
+        "bottom_center": [
+          1351.4609375,
+          603.7543334960938
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 254,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.8808059096336365,
+        "xyxy": [
+          1291.0950927734375,
+          508.16180419921875,
+          1419.236083984375,
+          602.8578491210938
+        ],
+        "bottom_center": [
+          1355.1655883789062,
+          602.8578491210938
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 256,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.8677994608879089,
+        "xyxy": [
+          1300.7423095703125,
+          508.8648376464844,
+          1423.43310546875,
+          601.2764892578125
+        ],
+        "bottom_center": [
+          1362.0877075195312,
+          601.2764892578125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 258,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9197048544883728,
+        "xyxy": [
+          1304.8748779296875,
+          508.80999755859375,
+          1424.3936767578125,
+          599.6996459960938
+        ],
+        "bottom_center": [
+          1364.63427734375,
+          599.6996459960938
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 260,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.8568106293678284,
+        "xyxy": [
+          1309.943603515625,
+          508.5462341308594,
+          1427.0611572265625,
+          598.3563842773438
+        ],
+        "bottom_center": [
+          1368.5023803710938,
+          598.3563842773438
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 262,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9131136536598206,
+        "xyxy": [
+          1313.1026611328125,
+          508.5965576171875,
+          1428.7518310546875,
+          597.6795043945312
+        ],
+        "bottom_center": [
+          1370.92724609375,
+          597.6795043945312
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 264,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.938296914100647,
+        "xyxy": [
+          1316.028076171875,
+          508.43951416015625,
+          1430.3536376953125,
+          596.534423828125
+        ],
+        "bottom_center": [
+          1373.1908569335938,
+          596.534423828125
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9838917851448059,
+        "xyxy": [
+          706.3231811523438,
+          618.8829956054688,
+          1048.930908203125,
+          777.9763793945312
+        ],
+        "bottom_center": [
+          877.6270446777344,
+          777.9763793945312
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 266,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9510687589645386,
+        "xyxy": [
+          1317.7784423828125,
+          507.29791259765625,
+          1432.83349609375,
+          595.668701171875
+        ],
+        "bottom_center": [
+          1375.3059692382812,
+          595.668701171875
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.7727918028831482,
+        "xyxy": [
+          718.5821533203125,
+          612.6588745117188,
+          1063.144775390625,
+          772.7510986328125
+        ],
+        "bottom_center": [
+          890.8634643554688,
+          772.7510986328125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 268,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.903803825378418,
+        "xyxy": [
+          1318.007080078125,
+          505.76104736328125,
+          1435.205810546875,
+          595.4857177734375
+        ],
+        "bottom_center": [
+          1376.6064453125,
+          595.4857177734375
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9654060006141663,
+        "xyxy": [
+          738.4961547851562,
+          609.4091796875,
+          1073.103271484375,
+          764.916015625
+        ],
+        "bottom_center": [
+          905.7997131347656,
+          764.916015625
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 270,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.793536901473999,
+        "xyxy": [
+          1319.5870361328125,
+          504.77618408203125,
+          1438.067138671875,
+          595.0418090820312
+        ],
+        "bottom_center": [
+          1378.8270874023438,
+          595.0418090820312
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9689897298812866,
+        "xyxy": [
+          759.3544921875,
+          608.7462158203125,
+          1081.2857666015625,
+          758.2763061523438
+        ],
+        "bottom_center": [
+          920.3201293945312,
+          758.2763061523438
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 272,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9214352369308472,
+        "xyxy": [
+          1320.970947265625,
+          505.26287841796875,
+          1439.8673095703125,
+          595.032958984375
+        ],
+        "bottom_center": [
+          1380.4191284179688,
+          595.032958984375
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9552981853485107,
+        "xyxy": [
+          774.9586791992188,
+          603.718994140625,
+          1095.3118896484375,
+          752.6179809570312
+        ],
+        "bottom_center": [
+          935.1352844238281,
+          752.6179809570312
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 274,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9013817310333252,
+        "xyxy": [
+          1322.035400390625,
+          505.0272521972656,
+          1442.1990966796875,
+          594.6649780273438
+        ],
+        "bottom_center": [
+          1382.1172485351562,
+          594.6649780273438
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9783766269683838,
+        "xyxy": [
+          791.4097900390625,
+          600.245361328125,
+          1107.1026611328125,
+          747.0240478515625
+        ],
+        "bottom_center": [
+          949.2562255859375,
+          747.0240478515625
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 276,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.898385226726532,
+        "xyxy": [
+          1323.4315185546875,
+          504.58221435546875,
+          1444.9296875,
+          594.0830078125
+        ],
+        "bottom_center": [
+          1384.1806030273438,
+          594.0830078125
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9705115556716919,
+        "xyxy": [
+          806.570556640625,
+          596.7928466796875,
+          1116.8861083984375,
+          741.0939331054688
+        ],
+        "bottom_center": [
+          961.7283325195312,
+          741.0939331054688
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 278,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9387354850769043,
+        "xyxy": [
+          1324.3404541015625,
+          504.4388427734375,
+          1447.80126953125,
+          593.9854125976562
+        ],
+        "bottom_center": [
+          1386.0708618164062,
+          593.9854125976562
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9831467270851135,
+        "xyxy": [
+          821.7367553710938,
+          593.6021118164062,
+          1125.6964111328125,
+          734.89111328125
+        ],
+        "bottom_center": [
+          973.7165832519531,
+          734.89111328125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 280,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9573387503623962,
+        "xyxy": [
+          1327.0364990234375,
+          505.84527587890625,
+          1450.5166015625,
+          593.9352416992188
+        ],
+        "bottom_center": [
+          1388.7765502929688,
+          593.9352416992188
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9423115253448486,
+        "xyxy": [
+          837.6990356445312,
+          591.9157104492188,
+          1134.7581787109375,
+          729.8189697265625
+        ],
+        "bottom_center": [
+          986.2286071777344,
+          729.8189697265625
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 282,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.40433603525161743,
+        "xyxy": [
+          1330.1123046875,
+          506.7493591308594,
+          1453.859375,
+          593.6651000976562
+        ],
+        "bottom_center": [
+          1391.98583984375,
+          593.6651000976562
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9802582263946533,
+        "xyxy": [
+          852.1185302734375,
+          589.3140869140625,
+          1143.249267578125,
+          724.31298828125
+        ],
+        "bottom_center": [
+          997.6838989257812,
+          724.31298828125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 284,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.6558091044425964,
+        "xyxy": [
+          1334.4345703125,
+          507.4154357910156,
+          1458.9564208984375,
+          593.6698608398438
+        ],
+        "bottom_center": [
+          1396.6954956054688,
+          593.6698608398438
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9495880007743835,
+        "xyxy": [
+          865.5433959960938,
+          586.5172729492188,
+          1153.4755859375,
+          719.9905395507812
+        ],
+        "bottom_center": [
+          1009.5094909667969,
+          719.9905395507812
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 3,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9606773853302002,
+        "xyxy": [
+          1326.47216796875,
+          508.0228576660156,
+          1467.799072265625,
+          594.7647705078125
+        ],
+        "bottom_center": [
+          1397.1356201171875,
+          594.7647705078125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 286,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.8655991554260254,
+        "xyxy": [
+          1339.8446044921875,
+          508.53515625,
+          1464.377197265625,
+          593.785888671875
+        ],
+        "bottom_center": [
+          1402.1109008789062,
+          593.785888671875
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9799368381500244,
+        "xyxy": [
+          877.9840698242188,
+          582.4686889648438,
+          1162.902099609375,
+          714.5966186523438
+        ],
+        "bottom_center": [
+          1020.4430847167969,
+          714.5966186523438
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 3,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.8676338195800781,
+        "xyxy": [
+          1331.304443359375,
+          508.4651184082031,
+          1470.164306640625,
+          593.6845703125
+        ],
+        "bottom_center": [
+          1400.734375,
+          593.6845703125
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": []
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": []
+      }
+    }
+  },
+  {
+    "frame": 288,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.7597894668579102,
+        "xyxy": [
+          1344.1253662109375,
+          509.35260009765625,
+          1469.080322265625,
+          593.8967895507812
+        ],
+        "bottom_center": [
+          1406.6028442382812,
+          593.8967895507812
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9804278016090393,
+        "xyxy": [
+          889.5266723632812,
+          578.5960083007812,
+          1173.1864013671875,
+          710.282470703125
+        ],
+        "bottom_center": [
+          1031.3565368652344,
+          710.282470703125
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 3,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.8867639899253845,
+        "xyxy": [
+          1336.4141845703125,
+          509.0064392089844,
+          1474.46533203125,
+          593.7406005859375
+        ],
+        "bottom_center": [
+          1405.4397583007812,
+          593.7406005859375
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4630208333333333,
+              0.5351851851851852,
+              0.6109375,
+              0.6574074074074074
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4630208333333333,
+              0.5351851851851852,
+              0.6109375,
+              0.6574074074074074
+            ],
+            "violating": false,
+            "dwell": 0.0,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 290,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9521386623382568,
+        "xyxy": [
+          1348.055908203125,
+          509.7709045410156,
+          1473.889404296875,
+          594.0228271484375
+        ],
+        "bottom_center": [
+          1410.97265625,
+          594.0228271484375
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9599788188934326,
+        "xyxy": [
+          901.7015380859375,
+          577.2025756835938,
+          1182.5413818359375,
+          707.7699584960938
+        ],
+        "bottom_center": [
+          1042.1214599609375,
+          707.7699584960938
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 3,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.3955668807029724,
+        "xyxy": [
+          1341.4598388671875,
+          509.2650146484375,
+          1479.2977294921875,
+          593.8670043945312
+        ],
+        "bottom_center": [
+          1410.3787841796875,
+          593.8670043945312
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.46927083333333336,
+              0.5342592592592592,
+              0.615625,
+              0.6546296296296297
+            ],
+            "violating": false,
+            "dwell": 0.06666666666666643,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.46927083333333336,
+              0.5342592592592592,
+              0.615625,
+              0.6546296296296297
+            ],
+            "violating": false,
+            "dwell": 0.06666666666666643,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 292,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9427543878555298,
+        "xyxy": [
+          1352.614501953125,
+          510.32769775390625,
+          1478.5133056640625,
+          593.9276733398438
+        ],
+        "bottom_center": [
+          1415.5639038085938,
+          593.9276733398438
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9298490285873413,
+        "xyxy": [
+          913.6902465820312,
+          574.2278442382812,
+          1191.44287109375,
+          703.6489868164062
+        ],
+        "bottom_center": [
+          1052.5665588378906,
+          703.6489868164062
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 3,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.41359278559684753,
+        "xyxy": [
+          1347.245361328125,
+          509.7436828613281,
+          1483.712646484375,
+          593.4976196289062
+        ],
+        "bottom_center": [
+          1415.47900390625,
+          593.4976196289062
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.47552083333333334,
+              0.5314814814814814,
+              0.6203125,
+              0.6509259259259259
+            ],
+            "violating": false,
+            "dwell": 0.13333333333333286,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.47552083333333334,
+              0.5314814814814814,
+              0.6203125,
+              0.6509259259259259
+            ],
+            "violating": false,
+            "dwell": 0.13333333333333286,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 294,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.14910811185836792,
+        "xyxy": [
+          1356.24169921875,
+          509.8474426269531,
+          1483.683837890625,
+          593.8243408203125
+        ],
+        "bottom_center": [
+          1419.9627685546875,
+          593.8243408203125
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9756540060043335,
+        "xyxy": [
+          925.413818359375,
+          570.484375,
+          1201.3902587890625,
+          699.4462280273438
+        ],
+        "bottom_center": [
+          1063.4020385742188,
+          699.4462280273438
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 3,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9493172764778137,
+        "xyxy": [
+          1351.5028076171875,
+          510.2611083984375,
+          1487.99072265625,
+          594.0565185546875
+        ],
+        "bottom_center": [
+          1419.7467651367188,
+          594.0565185546875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4817708333333333,
+              0.5277777777777778,
+              0.6255208333333333,
+              0.6472222222222223
+            ],
+            "violating": false,
+            "dwell": 0.20000000000000107,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4817708333333333,
+              0.5277777777777778,
+              0.6255208333333333,
+              0.6472222222222223
+            ],
+            "violating": false,
+            "dwell": 0.20000000000000107,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 296,
+    "tracks": [
+      {
+        "track_id": 1,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9287171363830566,
+        "xyxy": [
+          1360.8887939453125,
+          510.07843017578125,
+          1487.929443359375,
+          593.0910034179688
+        ],
+        "bottom_center": [
+          1424.4091186523438,
+          593.0910034179688
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9822673201560974,
+        "xyxy": [
+          938.7843627929688,
+          569.284423828125,
+          1208.39404296875,
+          695.4134521484375
+        ],
+        "bottom_center": [
+          1073.5892028808594,
+          695.4134521484375
+        ],
+        "detector_class": "vehicle"
+      },
+      {
+        "track_id": 3,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.47758176922798157,
+        "xyxy": [
+          1357.1976318359375,
+          510.80316162109375,
+          1492.0723876953125,
+          593.5331420898438
+        ],
+        "bottom_center": [
+          1424.635009765625,
+          593.5331420898438
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48854166666666665,
+              0.5268518518518519,
+              0.6291666666666667,
+              0.6435185185185185
+            ],
+            "violating": false,
+            "dwell": 0.2666666666666675,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.48854166666666665,
+              0.5268518518518519,
+              0.6291666666666667,
+              0.6435185185185185
+            ],
+            "violating": false,
+            "dwell": 0.2666666666666675,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "frame": 298,
+    "tracks": [
+      {
+        "track_id": 2,
+        "group_id": 2,
+        "name": "vehicle",
+        "confidence": 0.9759174585342407,
+        "xyxy": [
+          949.5016479492188,
+          566.8489379882812,
+          1215.770263671875,
+          691.561279296875
+        ],
+        "bottom_center": [
+          1082.6359558105469,
+          691.561279296875
+        ],
+        "detector_class": "vehicle"
+      }
+    ],
+    "warnings": {
+      "train_approaching": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4942708333333333,
+              0.524074074074074,
+              0.6328125,
+              0.6398148148148148
+            ],
+            "violating": false,
+            "dwell": 0.3333333333333339,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      },
+      "no_train": {
+        "alarm": false,
+        "objects": [
+          {
+            "id": "2",
+            "name": "vehicle",
+            "name_vn": "vehicle",
+            "box": [
+              0.4942708333333333,
+              0.524074074074074,
+              0.6328125,
+              0.6398148148148148
+            ],
+            "violating": false,
+            "dwell": 0.3333333333333339,
+            "entered_at": "2026-01-01T00:00:09.600000"
+          }
+        ]
+      }
+    }
+  }
+]
