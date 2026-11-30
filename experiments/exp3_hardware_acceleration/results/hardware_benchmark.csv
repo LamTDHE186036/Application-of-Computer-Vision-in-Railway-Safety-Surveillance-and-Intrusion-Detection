@@ -1,7 +1,7 @@
 Model,Configuration,Device,Config_Label,Frames,Avg_Latency_ms,Median_Latency_ms,P95_Latency_ms,Min_Latency_ms,Max_Latency_ms,FPS,Speedup,RealTime_25FPS
-YOLO26s,PyTorch Framework (.pt),Intel CPU,PyTorch (.pt) — Intel CPU,50,104.77,98.69,126.61,88.81,161.66,9.5,1.00x (Gốc),Không đạt
-YOLO26s,Intel OpenVINO FP16 (.xml),Intel CPU,OpenVINO FP16 — Intel CPU,50,270.9,267.7,383.94,177.0,462.13,3.7,0.39x,Không đạt
-YOLO26s,Intel OpenVINO FP16 (.xml),Intel Iris Xe iGPU,OpenVINO FP16 — Intel Iris Xe iGPU,50,32.51,32.34,34.69,28.99,38.25,30.8,3.22x,Đạt
-YOLO26m,PyTorch Framework (.pt),Intel CPU,PyTorch (.pt) — Intel CPU,50,288.49,286.0,304.97,273.75,337.21,3.5,1.00x (Gốc),Không đạt
-YOLO26m,Intel OpenVINO FP16 (.xml),Intel CPU,OpenVINO FP16 — Intel CPU,50,281.31,87.73,739.3,76.95,1044.94,3.6,1.03x,Không đạt
-YOLO26m,Intel OpenVINO FP16 (.xml),Intel Iris Xe iGPU,OpenVINO FP16 — Intel Iris Xe iGPU,50,86.85,86.57,93.21,82.86,95.93,11.5,3.32x,Không đạt
+YOLO26s,PyTorch Framework (.pt),Intel CPU,PyTorch (.pt) — Intel CPU,50,91.73,87.74,102.66,85.5,192.88,10.9,1.00x (Gốc),Không đạt
+YOLO26s,Intel OpenVINO FP16 (.xml),Intel CPU,OpenVINO FP16 — Intel CPU,50,283.02,271.73,466.72,151.52,524.23,3.5,0.32x,Không đạt
+YOLO26s,Intel OpenVINO FP16 (.xml),Intel Iris Xe iGPU,OpenVINO FP16 — Intel Iris Xe iGPU,50,35.93,33.91,36.14,30.47,97.75,27.8,2.55x,Đạt
+YOLO26m,PyTorch Framework (.pt),Intel CPU,PyTorch (.pt) — Intel CPU,50,305.29,302.96,323.26,292.64,348.45,3.3,1.00x (Gốc),Không đạt
+YOLO26m,Intel OpenVINO FP16 (.xml),Intel CPU,OpenVINO FP16 — Intel CPU,50,273.45,89.76,669.78,78.66,908.9,3.7,1.12x,Không đạt
+YOLO26m,Intel OpenVINO FP16 (.xml),Intel Iris Xe iGPU,OpenVINO FP16 — Intel Iris Xe iGPU,50,94.06,91.78,108.12,87.92,113.33,10.6,3.25x,Không đạt
