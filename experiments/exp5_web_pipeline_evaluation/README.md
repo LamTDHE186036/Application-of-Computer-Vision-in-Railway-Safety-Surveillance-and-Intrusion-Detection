@@ -5,7 +5,6 @@ Thư mục này chứa mã nguồn đo đạc và kết quả phục vụ **Mụ
 ## 1. Cấu trúc tệp
 
 - `evaluate_web_pipeline.py`: Script đo trực tiếp thời gian chạy từng công đoạn của luồng xử lý ứng dụng Web (`cap.read()` → `model.track()` → `process_and_draw()` → `cv2.imencode('.jpg', quality=80)`) và tự động thống kê 3 nhóm nguyên nhân báo sót / lọc bỏ trên ROI (Detector mất hộp bao, Tracker đổi ID, Thời gian trong ROI chưa đạt ngưỡng).
-- `evaluate_events_offline.py`: Công cụ cài đặt chuẩn giao thức đánh giá ngoại tuyến ở cấp độ sự kiện được đề xuất ở Mục 4.3.4 (`tIoU`, `Event Precision`, `Event Recall`, `Event F1`, `FAR`, `Alert Detection Delay`), sẵn sàng sử dụng ngay khi có tệp nhãn sự kiện thực tế (`ground truth`).
 - `results/web_pipeline_runtime.csv`: Bảng phân rã thời gian xử lý từng công đoạn đo trên video đường ngang thực tế (`demo1`, $1272 \times 720$, $30\ \mathrm{FPS}$, $774$ khung hình đo sau $20$ khung khởi động).
 - `results/web_pipeline_diagnostics.json`: Nhật ký chi tiết các khoảng mất hộp bao, thống kê đổi ID và phân nhóm thời lượng của toàn bộ quỹ đạo đi vào vùng ROI.
 
@@ -16,12 +15,6 @@ Chạy từ thư mục gốc dự án (`RailSafe-CV/`):
 ```bash
 # Đo hiệu năng luồng Web và chẩn đoán ca báo sót trên video demo1
 python experiments/exp5_web_pipeline_evaluation/evaluate_web_pipeline.py
-
-# Hoặc chỉ định đường dẫn video kiểm thử bất kỳ
-python experiments/exp5_web_pipeline_evaluation/evaluate_web_pipeline.py --video path/to/video.mp4
-
-# Kiểm tra nhanh bộ chấm điểm cấp độ sự kiện (tIoU, Event P/R/F1, FAR, Delay)
-python experiments/exp5_web_pipeline_evaluation/evaluate_events_offline.py --self-test
 ```
 
 ## 3. Tóm tắt kết quả đo thực tế trên `demo1` (YOLO26s OpenVINO FP16 trên Intel Iris Xe iGPU)

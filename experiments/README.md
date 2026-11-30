@@ -48,7 +48,6 @@ experiments/
 └── exp5_web_pipeline_evaluation/       # THỰC NGHIỆM 5: HIỆU NĂNG LUỒNG WEB & PHÂN TÍCH CA BÁO SÓT
     ├── README.md                       # Báo cáo chi tiết Thực nghiệm 5 (Mục 4.3.4 & 4.3.5)
     ├── evaluate_web_pipeline.py        # Script phân rã độ trễ toàn luồng Web & chẩn đoán ca báo sót ROI
-    ├── evaluate_events_offline.py      # Bộ chấm điểm cấp độ sự kiện ngoại tuyến (tIoU, Event P/R/F1, FAR, Delay)
     └── results/                        # web_pipeline_runtime.csv & web_pipeline_diagnostics.json
 ```
 
@@ -144,7 +143,7 @@ experiments/
 | 4. Mã hóa MJPEG (`JPEG quality=80`) | 2.60 | 2.48 | 3.35 | 6.6% |
 | **Tổng toàn luồng Web** | **39.47** | **38.79** | **43.79** | **100.0% (25.3 FPS)** |
 
-- **Chẩn đoán ca báo sót / lọc bỏ trên ROI:** Ghi nhận **13 khoảng mất hộp bao ngắn** (1–7 khung hình, dài nhất `Motorcycle ID:38` 7 khung / 0.23 s do chói đèn pha & nhòe chuyển động), **0 ca đổi ID** nhờ `track_buffer = 30` của ByteTrack, **2 quỹ đạo `< 0.5 s`** không kích hoạt báo động đỏ và **1 quỹ đạo `0.5–1.0 s`** (`Person ID:10` 0.83 s) bị lọc bỏ khi chốt sự kiện theo ngưỡng `MIN_EVENT_DURATION = 1.0 s`. Đi kèm bộ công cụ đánh giá cấp sự kiện ngoại tuyến `evaluate_events_offline.py` (`tIoU`, `Event Precision/Recall/F1`, `FAR`, `Alert Detection Delay`).
+- **Chẩn đoán ca báo sót / lọc bỏ trên ROI:** Ghi nhận **13 khoảng mất hộp bao ngắn** (1–7 khung hình, dài nhất `Motorcycle ID:38` 7 khung / 0.23 s do chói đèn pha & nhòe chuyển động), **0 ca đổi ID** nhờ `track_buffer = 30` của ByteTrack, **2 quỹ đạo `< 0.5 s`** không kích hoạt báo động đỏ và **1 quỹ đạo `0.5–1.0 s`** (`Person ID:10` 0.83 s) bị lọc bỏ khi chốt sự kiện theo ngưỡng `MIN_EVENT_DURATION = 1.0 s`.
 
 ---
 

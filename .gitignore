@@ -55,6 +55,13 @@ runs/
 Thumbs.db
 desktop.ini
 
-# === File hướng dẫn cá nhân & hình báo cáo (không đẩy lên Git) ===
+# === File hướng dẫn cá nhân, hình báo cáo & slide (không đẩy lên Git) ===
 HUONG_DAN_GIT.md
 report_figures/
+report_and_slides/
+docs_on_tap/
+
+# === Các thư mục thực nghiệm chỉ lưu cục bộ (không đẩy lên GitHub) ===
+experiments/exp2_tracker_comparison/
+experiments/exp3_hardware_acceleration/
+experiments/exp6_thesis_evaluation/data/

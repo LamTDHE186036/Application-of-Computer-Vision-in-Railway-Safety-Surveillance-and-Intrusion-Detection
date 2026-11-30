@@ -1,7 +1,0 @@
-Model,Method,Backend,Frames,Latency_ms,P95_Latency_ms,Overhead_ms,FPS,Unique_IDs,Avg_Lifespan_Frames,ID_Fragmentations,Dwell_Support
-YOLO26s,Pure YOLO (No Tracking),openvino (intel:gpu),150,29.5,31.35,0.0,33.9,N/A,0.0,N/A,Không thể đo (Không có ID)
-YOLO26s,BoT-SORT,openvino (intel:gpu),150,34.43,36.38,4.93,29.0,2,126.0,6,Khả thi (Lưu bình quân 126.0 frames/ID)
-YOLO26s,ByteTrack (Đề xuất),openvino (intel:gpu),150,30.18,31.72,0.68,33.1,2,126.0,6,Khả thi (Lưu bình quân 126.0 frames/ID)
-YOLO26m,Pure YOLO (No Tracking),openvino (intel:gpu),150,74.12,79.37,0.0,13.5,N/A,0.0,N/A,Không thể đo (Không có ID)
-YOLO26m,BoT-SORT,openvino (intel:gpu),150,91.92,104.84,17.8,10.9,2,129.5,7,Khả thi (Lưu bình quân 129.5 frames/ID)
-YOLO26m,ByteTrack (Đề xuất),openvino (intel:gpu),150,78.3,81.82,4.18,12.8,2,129.5,7,Khả thi (Lưu bình quân 129.5 frames/ID)
