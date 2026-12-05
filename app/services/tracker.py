@@ -1,5 +1,6 @@
 import cv2
 
+
 def reset_tracker(model):
     """
     Khôi phục trạng thái bộ theo dõi ByteTrack khi đổi stream hoặc lặp lại video
@@ -12,21 +13,41 @@ def reset_tracker(model):
     except Exception:
         pass
 
-def check_roi_intersection(box_xyxy, roi_mask, pts, frame_shape):
+
+def sync_tracker_thresholds(model, high_conf):
     """
-    Kiểm tra xem bounding box có giao cắt với vùng ROI hay không.
-    Dùng kết hợp cả mặt nạ (mask overlap) và kiểm tra tâm đáy vật thể (pointPolygonTest).
+    Đồng bộ ngưỡng tin cậy người dùng chọn (high_conf) vào bộ theo dõi 2 tầng ByteTrack:
+    - Tầng 1 & Khởi tạo ID mới (track_high_thresh, new_track_thresh) = high_conf
+    - Tầng 2 cứu đối tượng bị che khuất tạm thời (track_low_thresh) = min(0.1, high_conf * 0.5)
+    Trả về ngưỡng đầu vào low_conf để truyền vào model.track(conf=low_conf).
+    """
+    high_conf = float(high_conf)
+    low_conf = round(min(0.1, high_conf * 0.5), 3)
+    try:
+        if hasattr(model, 'predictor') and hasattr(model.predictor, 'trackers'):
+            for t in model.predictor.trackers:
+                if hasattr(t, 'args'):
+                    t.args.track_high_thresh = high_conf
+                    t.args.new_track_thresh = high_conf
+                    t.args.track_low_thresh = low_conf
+    except Exception:
+        pass
+    return low_conf
+
+
+def check_roi_intersection(box_xyxy, roi_mask, frame_shape):
+    """
+    Kiểm tra xem bounding box có giao cắt với vùng ROI hay không
+    bằng phương pháp mặt nạ nhị phân (Binary Mask Overlap).
     """
     h, w = frame_shape[:2]
     x1, y1, x2, y2 = box_xyxy
     y1_c, y2_c = max(0, y1), min(h, y2)
     x1_c, x2_c = max(0, x1), min(w, x2)
-    
+
     if y1_c < y2_c and x1_c < x2_c:
         box_mask = roi_mask[y1_c:y2_c, x1_c:x2_c]
-        cx, cy = (x1 + x2) // 2, (y1 + y2) // 2
-        in_polygon = cv2.pointPolygonTest(pts, (cx, cy), False) >= 0
-        return cv2.countNonZero(box_mask) > 0 or in_polygon
+        return cv2.countNonZero(box_mask) > 0
     return False
 
 def update_dwell_and_evaluate_violation(
@@ -35,7 +56,7 @@ def update_dwell_and_evaluate_violation(
 ):
     """
     Cập nhật thời gian lưu trú trong ROI và đánh giá trạng thái vi phạm:
-    - Chế độ 1 (train_approaching): Vi phạm ngay khi đối tượng ở trong ROI >= min_confirm_seconds (chống nhiễu nháy)
+    - Chế độ 1 (train_approaching): Vi phạm khi đối tượng ở trong ROI >= min_confirm_seconds (0.5s chống nháy bbox)
     - Chế độ 2 (no_train): Chỉ vi phạm khi ở trong ROI quá dwell_limit giây
     """
     if track_id not in roi_dwell_tracker:

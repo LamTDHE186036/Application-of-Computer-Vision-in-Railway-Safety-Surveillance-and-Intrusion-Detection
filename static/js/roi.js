@@ -113,8 +113,8 @@ function clearROI() {
 
     const badge = document.getElementById('media_status_badge');
     if (badge) {
-        badge.innerText = currentMode === 'live' ? "OBS CAMERA SẴN SÀNG" : "VIDEO SẴN SÀNG";
-        badge.className = "status-badge";
+        badge.innerText = currentMode === 'live' ? "CAMERA SẴN SÀNG" : "VIDEO SẴN SÀNG";
+        badge.className = currentMode === 'live' ? "status-badge live" : "status-badge";
     }
 
     fetch('/set_roi', {
@@ -162,7 +162,7 @@ function drawPolygon() {
     }
 
     ctx.strokeStyle = '#ffe044';
-    ctx.lineWidth = 2.5;
+    ctx.lineWidth = 1.5;
     ctx.stroke();
 
     ctx.fillStyle = '#ffffff';
@@ -223,8 +223,8 @@ function saveROI() {
 
     const badge = document.getElementById('media_status_badge');
     if (badge) {
-        badge.innerText = isMonitoring ? "ĐANG GIÁM SÁT AI" : (currentMode === 'live' ? "OBS CAMERA SẴN SÀNG" : "VIDEO SẴN SÀNG");
-        badge.className = isMonitoring ? "status-badge live" : "status-badge";
+        badge.innerText = isMonitoring ? "ĐANG GIÁM SÁT AI" : (currentMode === 'live' ? "CAMERA SẴN SÀNG" : "VIDEO SẴN SÀNG");
+        badge.className = (isMonitoring || currentMode === 'live') ? "status-badge live" : "status-badge";
     }
 
     const isEnabled = savedRoiPoints.length >= 3;

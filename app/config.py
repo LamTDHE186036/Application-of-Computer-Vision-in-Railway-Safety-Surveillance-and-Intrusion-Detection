@@ -42,11 +42,9 @@ if os.path.exists(bundle_configs_dir) and os.path.abspath(bundle_configs_dir) !=
                 pass
 
 ROI_FILE = os.path.join(CONFIGS_DIR, "roi.json")
-CLASSES_FILE = os.path.join(CONFIGS_DIR, "classes.json")
 DETECTION_FILE = os.path.join(CONFIGS_DIR, "detection.json")
 BYTETRACK_FILE = os.path.join(CONFIGS_DIR, "bytetrack.yaml")
 
-DEFAULT_CLASSES = ["person", "car", "motorcycle", "truck-bus"]
 DEFAULT_CONF = 0.5
 DEFAULT_DWELL_TIME = 5.0
 DEFAULT_TRAIN_MODE = "train_approaching"
@@ -89,20 +87,6 @@ def load_conf_from_file():
 def save_conf_to_file(conf):
     _save_detection_json({"conf": float(conf)})
 
-def load_classes_from_file():
-    if os.path.exists(CLASSES_FILE):
-        try:
-            with open(CLASSES_FILE, 'r', encoding='utf-8') as f:
-                data = json.load(f)
-                return data.get("classes", DEFAULT_CLASSES)
-        except Exception:
-            return DEFAULT_CLASSES
-    return DEFAULT_CLASSES
-
-def save_classes_to_file(classes):
-    with open(CLASSES_FILE, 'w', encoding='utf-8') as f:
-        json.dump({"classes": classes}, f, indent=2)
-
 def load_dwell_from_file():
     det_data = _load_detection_json()
     if "dwell_time" in det_data:
@@ -136,14 +120,13 @@ def save_obs_cam_to_file(cam):
 # --- KHỞI TẠO BIẾN TOÀN CỤC (GLOBAL STATE) ---
 roi_polygon = load_roi_from_file()
 initial_conf = load_conf_from_file()
-selected_classes = load_classes_from_file()
 dwell_time = load_dwell_from_file()
 train_mode = load_train_mode_from_file()
 obs_cam = load_obs_cam_from_file()
 
 latest_data = {
-    "obs": {"text": "", "alarm": False},
-    "video": {"text": "", "alarm": False}
+    "obs": {"alarm": False},
+    "video": {"alarm": False}
 }
 stream_active = {"obs": False, "video": False}
 ai_active = {"obs": False, "video": False} 

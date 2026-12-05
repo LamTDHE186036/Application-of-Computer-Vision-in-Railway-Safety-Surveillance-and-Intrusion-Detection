@@ -58,7 +58,7 @@ function updateHistoryLiveStatus() {
 
     if (isMonitoring) {
         badge.className = 'live-bg-badge';
-        text.innerText = currentMode === 'live' ? 'Camera đang giám sát nền (OBS)' : 'Video đang giám sát nền (AI)';
+        text.innerText = currentMode === 'live' ? 'Camera đang giám sát nền (AI)' : 'Video đang giám sát nền (AI)';
     } else {
         badge.className = 'live-bg-badge idle';
         text.innerText = 'Camera đang tạm dừng (Chờ bắt đầu)';
@@ -182,7 +182,7 @@ function renderHistoryEvents() {
                             <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
                             Xem video
                         </span>` : 
-                        `<span class="no-video-pill">Chưa có video</span>`
+                        `<span class="no-video-pill">Không có video</span>`
                     }
                     <span class="event-time-badge">${timeRange}</span>
                 </div>
@@ -532,8 +532,8 @@ function playHistoryEvent(idx) {
         }
         if (placeholder) {
             placeholder.style.display = 'flex';
-            placeholder.querySelector('h3').innerText = "Không tìm thấy video cho sự kiện này";
-            placeholder.querySelector('p').innerText = "Sự kiện được ghi lại trong nhật ký nhưng chưa có clip tương ứng trong thư mục data/recordings.";
+            placeholder.querySelector('h3').innerText = "Không có video cho sự kiện này";
+            placeholder.querySelector('p').innerText = "Video bằng chứng không còn tồn tại, thiếu dữ liệu đối chiếu hoặc đang trong quá trình ghi hình.";
         }
         if (playerBadge) {
             playerBadge.innerText = "KHÔNG CÓ VIDEO";

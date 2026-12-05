@@ -11,7 +11,7 @@ def cleanup_on_shutdown():
     except Exception:
         pass
 
-    if os.path.exists(config.TEMP_VIDEO_PATH):
+    if os.path.exists(config.TEMP_VIDEO_PATH): 
         try:
             os.remove(config.TEMP_VIDEO_PATH)
         except Exception:

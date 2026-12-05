@@ -174,16 +174,20 @@
                         </div>
                     </div>
 
-                    <!-- Chế độ 2: Camera trực tiếp / OBS Virtual Camera -->
+                    <!-- Chế độ 2: Camera trực tiếp -->
                     <div id="sec_live" class="upload-section">
                         <div class="obs-card-box">
-                            <div class="obs-badge">
-                                <span class="obs-dot"></span>
-                                Camera trực tiếp
+                            <div class="live-cam-header">
+                                <div class="obs-badge">
+                                    <span class="obs-dot"></span>
+                                    Nguồn Camera trực tiếp
+                                </div>
+                                <button type="button" class="btn-text-action" onclick="loadCamerasList()"
+                                    title="Quét lại toàn bộ cổng camera trên máy tính">Quét lại</button>
                             </div>
-                            <div style="display: flex;">
-                                <span class="obs-device-tag" id="obs_device_tag">Đang dò tìm camera...</span>
-                            </div>
+                            <select id="live_cam_select" class="live-cam-select" onchange="onLiveCameraChange(this.value)">
+                                <option value="auto">Tự động chọn (Camera đầu tiên phát hiện được)</option>
+                            </select>
                         </div>
                     </div>
                 </section>
@@ -554,7 +558,7 @@
                                 </div>
                                 <h3>Chọn một sự kiện vi phạm bên trái</h3>
                                 <p>Hệ thống sẽ tải và phát video vi phạm tương ứng lưu trong thư mục <code
-                                        style="color:var(--primary); font-weight:600;">lichsu_video</code>.</p>
+                                        style="color:var(--primary); font-weight:600;">data/recordings</code>.</p>
                                 <span>Camera và hệ thống AI vẫn tiếp tục giám sát bình thường.</span>
                             </div>
 
@@ -676,87 +680,11 @@
                         </div>
                     </label>
                     <div class="slider-wrap">
-                        <input type="range" id="modal_dwell_slider" min="1" max="30" step="1" value="5"
+                        <input type="range" id="modal_dwell_slider" min="1" max="60" step="1" value="5"
                             oninput="syncModalDwell(this.value)">
                     </div>
                     <div class="setting-hint">Ở chế độ "Không có tàu", vật thể dừng đỗ trong vùng ROI quá số giây này
                         mới kích hoạt cảnh báo vi phạm. (Mặc định: 5 giây)</div>
-                </div>
-
-                <!-- 3. Lớp đối tượng nhận dạng -->
-                <div class="setting-section">
-                    <div class="setting-title-row">
-                        <label class="setting-title">3. Đối tượng nhận dạng vi phạm</label>
-                        <div class="select-all-actions">
-                            <button type="button" class="btn-text-action" onclick="toggleAllClasses(true)">Chọn tất
-                                cả</button>
-                            <span style="color: var(--border);">|</span>
-                            <button type="button" class="btn-text-action" onclick="toggleAllClasses(false)">Bỏ
-                                chọn</button>
-                        </div>
-                    </div>
-                    <div class="setting-hint">Chọn đối tượng cần khoanh vùng, lưu lịch sử và kích hoạt chuông cảnh báo:
-                    </div>
-
-                    <div class="classes-grid">
-                        <label class="class-card" id="card_person">
-                            <input type="checkbox" id="class_person" value="person" class="class-checkbox"
-                                onchange="onClassCheckboxChange(this)">
-                            <div class="class-card-content">
-                                <div class="class-info">
-                                    <strong>Người</strong>
-                                </div>
-                            </div>
-                        </label>
-
-                        <label class="class-card" id="card_car">
-                            <input type="checkbox" id="class_car" value="car" class="class-checkbox"
-                                onchange="onClassCheckboxChange(this)">
-                            <div class="class-card-content">
-                                <div class="class-info">
-                                    <strong>Ô tô</strong>
-                                </div>
-                            </div>
-                        </label>
-
-                        <label class="class-card" id="card_motorcycle">
-                            <input type="checkbox" id="class_motorcycle" value="motorcycle" class="class-checkbox"
-                                onchange="onClassCheckboxChange(this)">
-                            <div class="class-card-content">
-                                <div class="class-info">
-                                    <strong>Xe máy</strong>
-                                </div>
-                            </div>
-                        </label>
-
-                        <label class="class-card" id="card_truck-bus">
-                            <input type="checkbox" id="class_truck-bus" value="truck-bus" class="class-checkbox"
-                                onchange="onClassCheckboxChange(this)">
-                            <div class="class-card-content">
-                                <div class="class-info">
-                                    <strong>Xe tải/Xe buýt</strong>
-                                </div>
-                            </div>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- 4. Cấu hình Nguồn Camera Live Stream (Webcam / USB / OBS) -->
-                <div class="setting-section">
-                    <div class="setting-title-row">
-                        <label class="setting-title">4. Nguồn Camera Live Stream (Webcam / USB / OBS)</label>
-                        <div class="select-all-actions">
-                            <button type="button" class="btn-text-action" onclick="loadCamerasList()"
-                                title="Quét lại toàn bộ cổng camera trên máy tính">Quét lại</button>
-                        </div>
-                    </div>
-                    <div class="setting-hint">Hệ thống tự động phát hiện Webcam, Camera USB và OBS. Chọn nguồn bạn muốn
-                        phát:</div>
-                    <div class="modal-input-wrap">
-                        <select id="modal_obs_cam_select" class="modal-text-input" style="cursor: pointer;">
-                            <option value="auto">Tự động chọn (Ưu tiên OBS Virtual Camera / Webcam)</option>
-                        </select>
-                    </div>
                 </div>
             </div>
 

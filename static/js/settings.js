@@ -1,5 +1,5 @@
 async function loadCamerasList() {
-    const camSelect = document.getElementById('modal_obs_cam_select');
+    const camSelect = document.getElementById('live_cam_select');
     if (!camSelect) return;
 
     try {
@@ -11,26 +11,48 @@ async function loadCamerasList() {
 
         const optAuto = document.createElement('option');
         optAuto.value = 'auto';
-        optAuto.text = 'Tự động chọn (Ưu tiên OBS Virtual Camera / Webcam)';
+        optAuto.text = 'Tự động chọn (Camera đầu tiên phát hiện được)';
         camSelect.appendChild(optAuto);
 
         if (data && data.cameras && Array.isArray(data.cameras) && data.cameras.length > 0) {
             data.cameras.forEach(cam => {
                 const opt = document.createElement('option');
                 opt.value = String(cam.index);
-                let label = `Camera [Cổng ${cam.index}]: ${cam.name}`;
-                if (cam.is_obs) {
-                    label += ' ⭐ (OBS Virtual Camera)';
-                }
-                opt.text = label;
+                opt.text = `Camera [Cổng ${cam.index}]: ${cam.name}`;
                 camSelect.appendChild(opt);
             });
         }
 
         const currentVal = String(currentObsCam || (data ? data.configured : 'auto') || 'auto');
-        camSelect.value = currentVal;
+        const hasOption = Array.from(camSelect.options).some(opt => opt.value === currentVal);
+        camSelect.value = hasOption ? currentVal : 'auto';
     } catch (e) {
         console.warn("Lỗi tải danh sách camera:", e);
+    }
+}
+
+async function onLiveCameraChange(camVal) {
+    const selectedCam = String(camVal || 'auto').trim();
+    try {
+        const res = await fetch('/set_settings', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ obs_cam: selectedCam })
+        });
+        if (res.ok) {
+            currentObsCam = selectedCam;
+            if (currentMode === 'live') {
+                const mainImg = document.getElementById('main_preview');
+                if (!mainImg || !mainImg.src || mainImg.src.indexOf('/video_feed/obs') === -1) {
+                    startStream('obs', isMonitoring ? 1 : 0);
+                }
+            }
+        } else {
+            alert("Không thể chuyển nguồn camera, vui lòng thử lại!");
+        }
+    } catch (err) {
+        console.error("Lỗi chuyển nguồn camera:", err);
+        alert("Lỗi kết nối khi chuyển nguồn camera!");
     }
 }
 
@@ -50,22 +72,6 @@ function openSettingsModal() {
     const dwellInput = document.getElementById('modal_dwell_input');
     if (dwellSlider) dwellSlider.value = currentDwellValue;
     if (dwellInput) dwellInput.value = currentDwellValue;
-
-    // Đồng bộ các checkbox lớp nhận dạng (4 lớp sử dụng)
-    const classKeys = ['person', 'car', 'motorcycle', 'truck-bus'];
-    const activeClasses = new Set(currentClassesList || []);
-
-    classKeys.forEach(k => {
-        const cb = document.getElementById('class_' + k);
-        const card = document.getElementById('card_' + k);
-        if (cb) {
-            cb.checked = activeClasses.has(k);
-            if (card) card.classList.toggle('checked', cb.checked);
-        }
-    });
-
-    // Đồng bộ danh sách Camera cho Live Stream
-    loadCamerasList();
 
     modal.classList.add('active');
 }
@@ -95,40 +101,14 @@ function syncModalDwell(val) {
     if (dwellInput) dwellInput.value = num;
 }
 
-function onClassCheckboxChange(cb) {
-    const card = cb.closest('.class-card');
-    if (card) card.classList.toggle('checked', cb.checked);
-}
-
-function toggleAllClasses(checked) {
-    const checkboxes = document.querySelectorAll('.class-checkbox');
-    checkboxes.forEach(cb => {
-        cb.checked = checked;
-        onClassCheckboxChange(cb);
-    });
-}
-
 async function saveSettingsFromModal() {
     const confVal = parseFloat(document.getElementById('modal_conf_input').value) || 0.5;
     const dwellVal = parseFloat(document.getElementById('modal_dwell_input').value) || 5.0;
-    const checkedBoxes = Array.from(document.querySelectorAll('.class-checkbox:checked'));
-    const selectedClasses = checkedBoxes.map(cb => cb.value);
-
-    const camSelect = document.getElementById('modal_obs_cam_select');
-    const obsCamVal = camSelect ? camSelect.value : 'auto';
-
-    if (selectedClasses.length === 0) {
-        if (!confirm("Bạn chưa chọn lớp đối tượng nào! Hệ thống sẽ không phát hiện vi phạm. Bạn có chắc muốn lưu?")) {
-            return;
-        }
-    }
 
     try {
         const payload = {
             conf: confVal,
-            classes: selectedClasses,
-            dwell_time: dwellVal,
-            obs_cam: obsCamVal
+            dwell_time: dwellVal
         };
 
         const res = await fetch('/set_settings', {
@@ -139,21 +119,7 @@ async function saveSettingsFromModal() {
 
         if (res.ok) {
             currentConfValue = confVal;
-            currentClassesList = selectedClasses;
             currentDwellValue = dwellVal;
-            currentObsCam = obsCamVal;
-            
-            if (typeof refreshObsCameraInfo === 'function') {
-                refreshObsCameraInfo();
-            }
-
-            // Nếu đang xem trực tiếp camera và chưa có luồng thì mới kích hoạt
-            if (currentMode === 'live') {
-                const mainImg = document.getElementById('main_preview');
-                if (!mainImg || !mainImg.src || mainImg.src.indexOf('/video_feed/obs') === -1) {
-                    startStream('obs', isMonitoring ? 1 : 0);
-                }
-            }
 
             updateAlarmUI(false);
             closeSettingsModal();

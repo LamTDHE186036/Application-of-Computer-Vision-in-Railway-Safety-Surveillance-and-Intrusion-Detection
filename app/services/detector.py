@@ -1,6 +1,4 @@
 import cv2
-import ctypes
-from ctypes import wintypes
 import numpy as np
 from ultralytics import YOLO
 import time
@@ -8,31 +6,10 @@ import datetime
 import os
 import json
 import re
-import subprocess
 from collections import deque
-import openvino as ov
 
 
-# Trạng thái DirectML toàn cục (được cấu hình bởi load_yolo_model trước khi nạp .onnx)
-_DML_ENABLED = False
-_DML_DEVICE_ID = 0
-
-
-# Cho phép Ultralytics tự động nhận diện thư mục model_openvino và chạy ONNX bằng DirectML (Windows DX12)
-try:
-    from ultralytics.nn import autobackend
-    _orig_model_type = autobackend.AutoBackend._model_type
-
-    def _patched_model_type(p, dnn=False):
-        fmt = _orig_model_type(p, dnn)
-        if fmt is None and 'openvino' in str(p).lower():
-            return 'openvino'
-        return fmt
-
-    autobackend.AutoBackend._model_type = staticmethod(_patched_model_type)
-except Exception:
-    pass
-
+# Cấu hình ONNX Runtime ưu tiên GPU (CUDA / DirectML) rồi tự động fallback sang CPU
 try:
     from ultralytics.nn.backends import onnx as _ultralytics_onnx_backend
     import torch as _torch
@@ -50,26 +27,19 @@ try:
 
         available = onnxruntime.get_available_providers()
         sess_options = self.session_options or onnxruntime.SessionOptions()
-        use_cuda = _torch.cuda.is_available() and self.device.type != "cpu" and "CUDAExecutionProvider" in available
+        sess_options.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
 
-        if _DML_ENABLED and "DmlExecutionProvider" in available:
+        if "CUDAExecutionProvider" in available:
+            providers = ["CUDAExecutionProvider", "CPUExecutionProvider"]
+        elif "DmlExecutionProvider" in available:
             sess_options.enable_mem_pattern = False
             sess_options.execution_mode = onnxruntime.ExecutionMode.ORT_SEQUENTIAL
-            sess_options.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
-            providers = [("DmlExecutionProvider", {"device_id": int(_DML_DEVICE_ID)}), "CPUExecutionProvider"]
+            providers = ["DmlExecutionProvider", "CPUExecutionProvider"]
             self.device = _torch.device("cpu")
-            use_cuda = False
-        elif use_cuda:
-            providers = [("CUDAExecutionProvider", {"device_id": self.device.index or 0}), "CPUExecutionProvider"]
-        elif self.device.type == "mps" and "CoreMLExecutionProvider" in available:
-            providers = ["CoreMLExecutionProvider", "CPUExecutionProvider"]
         else:
             providers = ["CPUExecutionProvider"]
 
         self.session = onnxruntime.InferenceSession(str(weight), sess_options, providers=providers)
-        if _DML_ENABLED and "DmlExecutionProvider" not in self.session.get_providers():
-            raise RuntimeError("DmlExecutionProvider không khởi tạo được cho phiên ONNX Runtime")
-
         self.output_names = [x.name for x in self.session.get_outputs()]
         self.dynamic = isinstance(self.session.get_outputs()[0].shape[0], str)
         self.fp16 = "float16" in self.session.get_inputs()[0].type
@@ -90,344 +60,81 @@ from app.utils.video_utils import (
 from app.utils.camera_utils import find_obs_camera_index, live_camera
 from app.services.tracker import (
     reset_tracker as svc_reset_tracker,
+    sync_tracker_thresholds,
     check_roi_intersection,
     update_dwell_and_evaluate_violation
 )
 
-# --- THIẾT BỊ SUY LUẬN TỐI ƯU (OPENVINO INTEL GPU / CPU) ---
-def get_optimal_device():
-    try:
-        core = ov.Core()
-        if "GPU" in core.available_devices:
-            return "intel:gpu"
-    except Exception:
-        pass
-    return "cpu"
 
-def _detect_dxgi_gpus():
-    """
-    Liệt kê danh sách GPU trên Windows qua DXGI (CreateDXGIFactory1) theo đúng thứ tự device_id của DirectML.
-    Không cần cài thêm thư viện ngoài hay nvidia-smi; nhận diện được cả NVIDIA RTX/GTX, AMD Radeon và Intel GPU.
-    """
-    gpus = []
-    if os.name != "nt":
-        return gpus
-    try:
-        class _LUID(ctypes.Structure):
-            _fields_ = [("LowPart", wintypes.DWORD), ("HighPart", wintypes.LONG)]
-
-        class _DXGI_ADAPTER_DESC1(ctypes.Structure):
-            _fields_ = [
-                ("Description", wintypes.WCHAR * 128),
-                ("VendorId", wintypes.UINT),
-                ("DeviceId", wintypes.UINT),
-                ("SubSysId", wintypes.UINT),
-                ("Revision", wintypes.UINT),
-                ("DedicatedVideoMemory", ctypes.c_size_t),
-                ("DedicatedSystemMemory", ctypes.c_size_t),
-                ("SharedSystemMemory", ctypes.c_size_t),
-                ("AdapterLuid", _LUID),
-                ("Flags", wintypes.UINT),
-            ]
-
-        class _GUID(ctypes.Structure):
-            _fields_ = [
-                ("Data1", wintypes.DWORD),
-                ("Data2", wintypes.WORD),
-                ("Data3", wintypes.WORD),
-                ("Data4", ctypes.c_ubyte * 8),
-            ]
-
-        iid_factory1 = _GUID(
-            0x770AAE78, 0xF26F, 0x4DBA,
-            (ctypes.c_ubyte * 8)(0xA8, 0x29, 0x25, 0x3C, 0x83, 0xD1, 0xB3, 0x87),
-        )
-        dxgi = ctypes.windll.dxgi
-        factory = ctypes.c_void_p()
-        hr = dxgi.CreateDXGIFactory1(ctypes.byref(iid_factory1), ctypes.byref(factory))
-        if hr != 0 or not factory.value:
-            return gpus
-
-        vtable = ctypes.cast(
-            ctypes.cast(factory, ctypes.POINTER(ctypes.c_void_p))[0],
-            ctypes.POINTER(ctypes.c_void_p),
-        )
-        enum_adapters1 = ctypes.WINFUNCTYPE(
-            ctypes.c_long, ctypes.c_void_p, wintypes.UINT, ctypes.POINTER(ctypes.c_void_p)
-        )(vtable[12])
-        release_factory = ctypes.WINFUNCTYPE(ctypes.c_ulong, ctypes.c_void_p)(vtable[2])
-
-        idx = 0
-        try:
-            while True:
-                adapter = ctypes.c_void_p()
-                if enum_adapters1(factory, idx, ctypes.byref(adapter)) != 0:
-                    break
-                avt = ctypes.cast(
-                    ctypes.cast(adapter, ctypes.POINTER(ctypes.c_void_p))[0],
-                    ctypes.POINTER(ctypes.c_void_p),
-                )
-                get_desc1 = ctypes.WINFUNCTYPE(
-                    ctypes.c_long, ctypes.c_void_p, ctypes.POINTER(_DXGI_ADAPTER_DESC1)
-                )(avt[10])
-                release_adapter = ctypes.WINFUNCTYPE(ctypes.c_ulong, ctypes.c_void_p)(avt[2])
-                desc = _DXGI_ADAPTER_DESC1()
-                if get_desc1(adapter, ctypes.byref(desc)) == 0:
-                    is_software = bool(desc.Flags & 2)  # DXGI_ADAPTER_FLAG_SOFTWARE
-                    vram_mb = int(desc.DedicatedVideoMemory // (1024 * 1024))
-                    gpus.append({
-                        "index": idx,
-                        "name": desc.Description.strip(),
-                        "vendor_id": int(desc.VendorId),
-                        "vram_mb": vram_mb,
-                        "is_software": is_software,
-                    })
-                release_adapter(adapter)
-                idx += 1
-        finally:
-            release_factory(factory)
-    except Exception:
-        pass
-    return gpus
+def _resolve_tracker_cfg():
+    """Lấy đường dẫn cấu hình ByteTrack chuẩn (hỗ trợ cả chế độ chạy mã nguồn và bản đóng gói .exe)."""
+    if os.path.exists(config.BYTETRACK_FILE):
+        return config.BYTETRACK_FILE
+    bundled = os.path.join(getattr(config, 'BUNDLE_DIR', config.BASE_DIR), "configs", "bytetrack.yaml")
+    if os.path.exists(bundled):
+        return bundled
+    return "bytetrack.yaml"
 
 
-def _pick_discrete_gpu(gpus):
-    """Chọn GPU rời mạnh nhất (NVIDIA RTX/GTX, AMD Radeon RX, Intel Arc) và trả về info kèm DirectML device_id."""
-    candidates = []
-    for g in gpus:
-        if g["is_software"]:
-            continue
-        vid = g["vendor_id"]
-        vram = g["vram_mb"]
-        # 0x10DE = NVIDIA (luôn là GPU rời), 0x1002 = AMD (rời >= 1GB VRAM), 0x8086 = Intel Arc rời (>= 2GB VRAM)
-        is_discrete = (
-            vid == 0x10DE
-            or (vid == 0x1002 and vram >= 1024)
-            or (vid == 0x8086 and vram >= 2048)
-        )
-        if is_discrete:
-            candidates.append(g)
-    if not candidates:
-        return None
-    # Ưu tiên NVIDIA trước, sau đó theo dung lượng VRAM lớn nhất
-    candidates.sort(key=lambda x: (x["vendor_id"] == 0x10DE, x["vram_mb"]), reverse=True)
-    return candidates[0]
-
-
-def check_system_resources():
-    """
-    Kiểm tra phần cứng GPU hệ thống để chọn mô hình và backend suy luận tối ưu:
-    - Có GPU rời (NVIDIA RTX/GTX, AMD Radeon...) + ONNX Runtime DirectML:
-      chọn YOLO26m chạy ONNX + DirectML (DirectX 12) trực tiếp trên GPU rời.
-    - Có GPU NVIDIA + PyTorch CUDA (nếu môi trường dev cài torch+cu): hỗ trợ fallback .pt trên CUDA.
-    - Không có GPU rời (Intel Iris Xe / UHD iGPU hoặc CPU):
-      chọn YOLO26s chạy Intel OpenVINO (intel:gpu / cpu).
-    """
-    has_dml = False
-    ort_version = None
-    try:
-        import onnxruntime as ort
-        ort_version = getattr(ort, "__version__", "unknown")
-        has_dml = "DmlExecutionProvider" in ort.get_available_providers()
-    except Exception:
-        pass
-
-    dxgi_gpus = _detect_dxgi_gpus()
-    discrete_gpu = _pick_discrete_gpu(dxgi_gpus)
-
-    has_cuda = False
-    cuda_gpu_name = None
-    torch_version = "unknown"
-    torch_cuda = None
-    try:
-        import torch
-        torch_version = getattr(torch, "__version__", "unknown")
-        torch_cuda = getattr(torch.version, "cuda", None)
-        if torch.cuda.is_available() and torch.cuda.device_count() > 0:
-            has_cuda = True
-            cuda_gpu_name = torch.cuda.get_device_name(0)
-    except Exception:
-        pass
-
-    use_directml = bool(discrete_gpu is not None and has_dml)
-    has_gpu = use_directml or has_cuda
-    gpu_name = (
-        discrete_gpu["name"]
-        if discrete_gpu is not None
-        else cuda_gpu_name
-    )
-    dml_device_id = discrete_gpu["index"] if discrete_gpu is not None else 0
-
-    return {
-        "has_gpu": has_gpu,
-        "gpu_name": gpu_name,
-        "use_directml": use_directml,
-        "has_dml": has_dml,
-        "dml_device_id": dml_device_id,
-        "discrete_gpu": discrete_gpu,
-        "has_cuda": has_cuda,
-        "ort_version": ort_version,
-        "torch_version": torch_version,
-        "torch_cuda": torch_cuda,
-    }
-
-
-def _is_valid_openvino_dir(ov_dir):
-    if not os.path.isdir(ov_dir):
-        return False
-    files = os.listdir(ov_dir)
-    return any(f.endswith(".xml") for f in files) and any(f.endswith(".bin") for f in files)
-
-
-def _collect_model_candidates(base_dirs, model_folder, preferred_pt_names, preferred_onnx_names, mode="openvino"):
-    """
-    Thu thập danh sách ứng viên mô hình theo chế độ phần cứng:
-    - mode="directml": ưu tiên ONNX (.onnx chạy DirectML trên GPU rời) -> OpenVINO -> .pt
-    - mode="cuda": ưu tiên .pt (chạy CUDA) -> ONNX -> OpenVINO
-    - mode="openvino": ưu tiên OpenVINO (Intel iGPU / CPU) -> ONNX -> .pt
-    """
-    candidates = []
-    for b_dir in base_dirs:
-        m_dir = os.path.join(b_dir, "models", model_folder)
-        onnx_dir = os.path.join(m_dir, "model_onnx")
-        pt_dir = os.path.join(m_dir, "model_pytorch")
-        ov_dir = os.path.join(m_dir, "model_openvino")
-
-        onnx_files = [os.path.join(onnx_dir, name) for name in preferred_onnx_names]
-        if os.path.isdir(onnx_dir):
-            for f in sorted(os.listdir(onnx_dir)):
-                if f.endswith(".onnx"):
-                    full_p = os.path.join(onnx_dir, f)
-                    if full_p not in onnx_files:
-                        onnx_files.append(full_p)
-        onnx_candidates = [p for p in onnx_files if os.path.isfile(p)]
-
-        ov_candidates = [ov_dir] if _is_valid_openvino_dir(ov_dir) else []
-
-        pt_files = [os.path.join(pt_dir, name) for name in preferred_pt_names]
-        if os.path.isdir(pt_dir):
-            for f in sorted(os.listdir(pt_dir)):
-                if f.endswith(".pt"):
-                    full_p = os.path.join(pt_dir, f)
-                    if full_p not in pt_files:
-                        pt_files.append(full_p)
-        pt_candidates = [p for p in pt_files if os.path.isfile(p)]
-
-        if mode == "directml":
-            candidates.extend(onnx_candidates)
-            candidates.extend(ov_candidates)
-            candidates.extend(pt_candidates)
-        elif mode == "cuda":
-            candidates.extend(pt_candidates)
-            candidates.extend(onnx_candidates)
-            candidates.extend(ov_candidates)
-        else:
-            candidates.extend(ov_candidates)
-            candidates.extend(onnx_candidates)
-            candidates.extend(pt_candidates)
-    return candidates
-
-
-# --- NẠP MÔ HÌNH THÍCH ỨNG PHẦN CỨNG (ADAPTIVE HARDWARE-AWARE MODEL SELECTION) ---
+# --- NẠP MÔ HÌNH DUY NHẤT: YOLO26m (ONNX) ---
 def load_yolo_model():
-    global _DML_ENABLED, _DML_DEVICE_ID
-
     base_dirs = [config.BASE_DIR]
     if hasattr(config, 'BUNDLE_DIR') and config.BUNDLE_DIR != config.BASE_DIR:
         base_dirs.append(config.BUNDLE_DIR)
 
-    res_info = check_system_resources()
+    onnx_path = None
+    for b_dir in base_dirs:
+        onnx_dir = os.path.join(b_dir, "models", "yolo26m", "model_onnx")
+        preferred = os.path.join(onnx_dir, "yolo26m.onnx")
+        if os.path.isfile(preferred):
+            onnx_path = preferred
+            break
+        if os.path.isdir(onnx_dir):
+            for fname in sorted(os.listdir(onnx_dir)):
+                if fname.endswith(".onnx"):
+                    onnx_path = os.path.join(onnx_dir, fname)
+                    break
+        if onnx_path:
+            break
 
-    # - Máy có GPU rời (NVIDIA RTX / AMD) + DirectML: chọn YOLO26m (ONNX + DirectML)
-    # - Máy có NVIDIA CUDA (môi trường dev torch+cu): chọn YOLO26m (.pt CUDA)
-    # - Máy không có GPU rời (Intel iGPU / CPU): chọn YOLO26s (OpenVINO)
-    if res_info["use_directml"]:
-        mode = "directml"
-        target_label = f"YOLO26m (ONNX DirectML - DX12 GPU #{res_info['dml_device_id']})"
-        model_candidates = (
-            _collect_model_candidates(base_dirs, "yolo26m", ["yolo26m.pt", "best.pt"], ["yolo26m.onnx"], mode="directml")
-            + _collect_model_candidates(base_dirs, "yolo26s", ["train-railway-yolo26s-all.pt", "yolo26s.pt"], ["train-railway-yolo26s-all.onnx", "yolo26s.onnx"], mode="directml")
-        )
-    elif res_info["has_cuda"]:
-        mode = "cuda"
-        target_label = "YOLO26m (PyTorch CUDA)"
-        model_candidates = (
-            _collect_model_candidates(base_dirs, "yolo26m", ["yolo26m.pt", "best.pt"], ["yolo26m.onnx"], mode="cuda")
-            + _collect_model_candidates(base_dirs, "yolo26s", ["train-railway-yolo26s-all.pt", "yolo26s.pt"], ["train-railway-yolo26s-all.onnx", "yolo26s.onnx"], mode="cuda")
-        )
-    else:
-        mode = "openvino"
-        target_label = "YOLO26s (OpenVINO Intel iGPU / CPU)"
-        model_candidates = (
-            _collect_model_candidates(base_dirs, "yolo26s", ["train-railway-yolo26s-all.pt", "yolo26s.pt"], ["train-railway-yolo26s-all.onnx", "yolo26s.onnx"], mode="openvino")
-            + _collect_model_candidates(base_dirs, "yolo26m", ["yolo26m.pt", "best.pt"], ["yolo26m.onnx"], mode="openvino")
+    if not onnx_path:
+        raise FileNotFoundError(
+            "Không tìm thấy tệp mô hình ONNX trong models/yolo26m/model_onnx/ (cần yolo26m.onnx)."
         )
 
-    print("=" * 78)
-    print(" HỆ THỐNG PHÂN TÍCH TÀI NGUYÊN & TỰ ĐỘNG CHỌN MÔ HÌNH (ADAPTIVE SELECTION)")
-    print(f"[*] AI Runtime                   : OpenVINO + ONNX DirectML ({res_info['ort_version'] or 'Chưa cài'} | DirectML: {'Có' if res_info['has_dml'] else 'Không'})")
-    if res_info["discrete_gpu"]:
-        vram_gb = res_info["discrete_gpu"]["vram_mb"] / 1024.0
-        print(f"[*] Card đồ họa rời (GPU)        : {res_info['gpu_name']} ({vram_gb:.1f} GB VRAM, Adapter #{res_info['dml_device_id']})")
-    elif res_info["has_cuda"]:
-        print(f"[*] Card đồ họa rời (NVIDIA GPU) : {res_info['gpu_name']}")
-    else:
-        print("[*] Card đồ họa rời (GPU)        : Không có (Dùng Intel iGPU / CPU)")
-    print(f"[*] Chiến lược chọn mô hình      : {target_label}")
-    print("=" * 78)
+    device = "cpu"
+    model_instance = YOLO(onnx_path, task="detect")
 
-    last_error = None
-    for p in model_candidates:
-        if not os.path.exists(p):
-            continue
-        p_lower = p.lower()
-        is_onnx = p_lower.endswith(".onnx")
-        is_ov = "openvino" in p_lower
-
-        if is_onnx:
-            use_dml_here = bool(res_info["has_dml"] and (mode == "directml" or res_info["discrete_gpu"] is not None))
-            _DML_ENABLED = use_dml_here
-            _DML_DEVICE_ID = res_info["dml_device_id"]
-            device = "cpu"  # Ultralytics pre/post-process trên CPU; ONNX Runtime chạy neural net trên GPU qua DirectML
-            device_desc = f"DirectML GPU #{_DML_DEVICE_ID} ({res_info['gpu_name']})" if use_dml_here else "ONNX CPU"
-        elif is_ov:
-            _DML_ENABLED = False
-            device = get_optimal_device()
-            device_desc = f"OpenVINO ({device})"
-        else:
-            _DML_ENABLED = False
-            device = "cuda:0" if res_info["has_cuda"] else "cpu"
-            device_desc = f"PyTorch ({device})"
-
-        try:
-            if is_ov:
-                xml_files = [os.path.join(p, f) for f in os.listdir(p) if f.endswith(".xml")]
-                ov.Core().read_model(xml_files[0])
-            model_instance = YOLO(p, task="detect") if (is_onnx or is_ov) else YOLO(p)
-            if is_onnx:
-                # Khởi tạo & xác thực phiên ONNX DirectML ngay lúc khởi động (nếu lỗi sẽ tự fallback sang OpenVINO)
-                dummy = np.zeros((640, 640, 3), dtype=np.uint8)
-                model_instance.predict(source=dummy, imgsz=640, device=device, verbose=False)
-            elif not is_ov and device.startswith("cuda"):
-                model_instance.to(device)
-            active_name = "YOLO26m" if "yolo26m" in p_lower else "YOLO26s"
-            print(f"[*] Đã nạp thành công mô hình {active_name}: {p} trên {device_desc}")
-            return model_instance, device, active_name
-        except Exception as e:
-            last_error = e
-            print(f"[!] Không thể nạp {p} trên {device_desc} ({e}) -> Tự động chuyển sang phương án dự phòng...")
-
-    raise FileNotFoundError(
-        f"Không thể nạp bất kỳ mô hình hợp lệ nào trong models/yolo26s hoặc models/yolo26m (Lỗi cuối: {last_error})"
+    # Warm-up 1 khung hình rỗng để khởi tạo phiên ONNX Runtime và bộ theo dõi ByteTrack ngay lúc khởi động
+    dummy = np.zeros((640, 640, 3), dtype=np.uint8)
+    model_instance.track(
+        source=dummy, conf=0.1, imgsz=640, device=device,
+        verbose=False, persist=True, tracker=_resolve_tracker_cfg()
     )
+    svc_reset_tracker(model_instance)
 
-model, DEVICE, ACTIVE_MODEL_NAME = load_yolo_model()
+    active_providers = []
+    try:
+        active_providers = model_instance.predictor.model.session.get_providers()
+    except Exception:
+        pass
+
+    print("=" * 70)
+    print(f"[*] Mô hình AI : YOLO26m (ONNX)")
+    print(f"[*] Đường dẫn  : {onnx_path}")
+    print(f"[*] ONNX RT    : {', '.join(active_providers) if active_providers else 'ONNX Runtime'}")
+    print("=" * 70)
+
+    return model_instance, device
+
+
+model, DEVICE = load_yolo_model()
 
 # --- THƯ MỤC LƯU TRỮ DỮ LIỆU RUNTIME (DATA/) ---
 TXT_DIR = config.INTRUSION_LOGS_DIR
 VID_DIR = config.RECORDINGS_DIR
 
-# --- TỪ ĐIỂN DỊCH NHÃN YOLO SANG TIẾNG VIỆT CHUẨN (MODEL YOLO26s HIỆN TẠI) ---
+# --- TỪ ĐIỂN DỊCH NHÃN YOLO SANG TIẾNG VIỆT CHUẨN (MODEL YOLO26m ONNX) ---
 CLASS_NAMES_VI = {
     "car": "Ô tô",
     "motorcycle": "Xe máy",
@@ -441,8 +148,8 @@ def translate_class(eng_name):
 # --- THAM SỐ CẤU HÌNH TỐI ƯU HÓA HỆ THỐNG ---
 PRE_ROLL_SECONDS = 3.0  # Lưu trước sự kiện vi phạm 3 giây (Hộp đen Ring Buffer)
 TIMEOUT_SECONDS = 3.0   # Duy trì ghi thêm 3 giây sau sự kiện (Post-roll) và timeout đối tượng
-MIN_CONFIRM_SECONDS = 0.5  # Lọc nhiễu: Phải ở trong ROI >= 0.5s mới xác nhận vi phạm (chống chớp 1-2 frame)
-MIN_EVENT_DURATION = 1.0   # Lọc nhiễu: Tổng thời lượng vi phạm phải >= 1.0s mới ghi lịch sử và lưu video
+MIN_CONFIRM_SECONDS = 0.5  # Lọc nhiễu: Phải ở trong ROI >= 0.5s mới xác nhận vi phạm (chống nháy bbox 1-2 frame)
+MIN_EVENT_DURATION = 0.0   # Không yêu cầu tối thiểu 1.0s: đã xác nhận vi phạm (>= 0.5s) là ghi lịch sử và lưu video luôn
 
 # --- BIẾN TOÀN CỤC QUẢN LÝ TRẠNG THÁI ---
 active_objects = {}   
@@ -572,16 +279,40 @@ def generate_html():
         html_text += f"<div class='event-item'><div class='time'>{ev['start']} - {ev['end']}</div><div><b>{ev['name']}</b> {desc}</div></div>"
     return html_text
 
-def draw_roi(frame):
-    return util_draw_roi(frame, config.roi_polygon)
+_roi_cache = {"key": None, "mask": None, "pts": None}
+
+
+def _get_roi_geometry(w, h):
+    """
+    Lấy (roi_mask, pts) từ bộ nhớ đệm; chỉ tạo lại mặt nạ nhị phân (0 / 255)
+    khi vùng ROI hoặc kích thước khung hình thay đổi.
+    """
+    poly = config.roi_polygon
+    if not poly or len(poly) < 3:
+        return None, None
+
+    cache_key = (w, h, tuple((round(float(p['x']), 6), round(float(p['y']), 6)) for p in poly))
+    if _roi_cache["key"] != cache_key:
+        pts = np.array([[int(p['x'] * w), int(p['y'] * h)] for p in poly], np.int32).reshape((-1, 1, 2))
+        mask = np.zeros((h, w), dtype=np.uint8)
+        cv2.fillPoly(mask, [pts], 255)
+        _roi_cache["key"] = cache_key
+        _roi_cache["mask"] = mask
+        _roi_cache["pts"] = pts
+
+    return _roi_cache["mask"], _roi_cache["pts"]
+
+
+def draw_roi(frame, pts=None):
+    if pts is None and config.roi_polygon and len(config.roi_polygon) >= 3:
+        h, w = frame.shape[:2]
+        _, pts = _get_roi_geometry(w, h)
+    return util_draw_roi(frame, config.roi_polygon, pts=pts)
 
 def _finalize_violation_event(tid, data, date_str, default_stream_type, default_base_dt):
-    """Chốt một sự kiện vi phạm (hoặc hủy bỏ nếu thời lượng < MIN_EVENT_DURATION). Trả về True nếu hợp lệ."""
+    """Chốt một sự kiện vi phạm và ghi vào lịch sử."""
     entry_d = data.get("entry_date", date_str)
     total_duration = max(0.0, data["last_seen"] - data.get("enter_time", data["last_seen"]))
-    if total_duration < MIN_EVENT_DURATION:
-        remove_active_txt_entry(entry_d, tid, data["start_time_str"], data["name"])
-        return False
 
     stype = data.get("stream_type", default_stream_type)
     bdt = data.get("base_dt", default_base_dt)
@@ -638,14 +369,11 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
 
     h, w = frame.shape[:2]
     has_danger = False
-    
-    has_roi = config.roi_polygon and len(config.roi_polygon) >= 3
-    if has_roi:
-        pts = np.array([[int(p['x'] * w), int(p['y'] * h)] for p in config.roi_polygon], np.int32)
-        roi_mask = np.zeros((h, w), dtype=np.uint8)
-        cv2.fillPoly(roi_mask, [pts], 255)
-    
-    frame = draw_roi(frame)
+
+    roi_mask, roi_pts = _get_roi_geometry(w, h)
+    has_roi = roi_mask is not None
+
+    frame = draw_roi(frame, pts=roi_pts)
     # Bản sao khung hình sạch (có ROI nhưng KHÔNG vẽ đè bbox/ID) dùng để ghi video vi phạm
     rec_frame = frame.copy()
     current_ids_in_roi = set()
@@ -656,11 +384,6 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
         for box in results[0].boxes:
             cls_id = int(box.cls)
             obj_name = classes[cls_id]
-            
-            # Bỏ qua nếu người dùng không chọn nhận diện lớp này trong Cài đặt
-            if hasattr(config, 'selected_classes') and config.selected_classes is not None:
-                if obj_name not in config.selected_classes and obj_name != "train":
-                    continue
 
             # Bỏ qua các phát hiện chưa được ByteTrack cấp ID (lọc nhiễu chớp thoáng qua)
             if box.id is None:
@@ -682,7 +405,7 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
 
             intersect = False
             if has_roi:
-                intersect = check_roi_intersection((x1, y1, x2, y2), roi_mask, pts, (h, w))
+                intersect = check_roi_intersection((x1, y1, x2, y2), roi_mask, (h, w))
 
             if intersect:
                 current_train_mode = getattr(config, 'train_mode', 'train_approaching')
@@ -822,7 +545,7 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
         pre_roll_buffer.append(rec_frame)
         pre_roll_meta.append(current_frame_objs)
 
-    return frame, generate_html(), has_danger
+    return frame, has_danger
 
 def cleanup_recording(stream_type="obs", current_dt=None, base_dt=None, fps=None):
     global is_recording, video_writer, has_valid_event_in_recording
@@ -879,10 +602,7 @@ def generate_frames(stream_type):
     current_dt = base_video_datetime
 
     reset_tracker()
-
-    tracker_cfg = config.BYTETRACK_FILE if os.path.exists(config.BYTETRACK_FILE) else os.path.join(getattr(config, 'BUNDLE_DIR', config.BASE_DIR), "configs", "bytetrack.yaml")
-    if not os.path.exists(tracker_cfg):
-        tracker_cfg = "bytetrack.yaml"
+    tracker_cfg = _resolve_tracker_cfg()
 
     camera_retry = 0
     try:
@@ -943,36 +663,31 @@ def generate_frames(stream_type):
                         except Exception:
                             pass
                     res_img = frame
-                    config.latest_data[stream_type] = {"text": generate_html(), "alarm": False}
+                    config.latest_data[stream_type]["alarm"] = False
                 else:
                     conf = config.current_conf[stream_type]
+                    low_conf = sync_tracker_thresholds(model, conf)
                     try:
                         results = model.track(
-                            source=frame, conf=conf, imgsz=640,
+                            source=frame, conf=low_conf, imgsz=640,
                             device=DEVICE, verbose=False, persist=True,
                             tracker=tracker_cfg
                         )
-                    except Exception:
-                        try:
-                            results = model.track(
-                                source=frame, conf=conf, imgsz=640,
-                                device=DEVICE, verbose=False, persist=True,
-                                tracker="bytetrack.yaml"
-                            )
-                        except Exception as e2:
-                            print(f"[!] Lỗi theo dõi đối tượng AI (tracker): {e2}")
-                            results = None
+                    except Exception as e_track:
+                        print(f"[!] Lỗi theo dõi đối tượng AI (tracker): {e_track}")
+                        results = None
 
                     try:
-                        res_img, html_text, has_danger = process_and_draw(
+                        res_img, has_danger = process_and_draw(
                             frame, results, fps, stream_type=stream_type,
                             current_time=current_time, current_dt=current_dt, base_video_datetime=base_video_datetime
                         )
-                        config.latest_data[stream_type] = {"text": html_text, "alarm": has_danger}
+                        config.latest_data[stream_type]["alarm"] = has_danger
                     except Exception as e_proc:
                         print(f"[!] Cảnh báo lỗi xử lý AI (đã cách ly an toàn): {e_proc}")
                         res_img = draw_roi(frame.copy())
                         cv2.putText(res_img, f"{current_dt.strftime('%d-%m-%Y %H:%M:%S')}", (15, 35), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2, cv2.LINE_AA)
+                        config.latest_data[stream_type]["alarm"] = False
             else:
                 if is_recording:
                     try:
@@ -981,7 +696,7 @@ def generate_frames(stream_type):
                         pass
                 res_img = draw_roi(frame.copy())
                 cv2.putText(res_img, f"{current_dt.strftime('%d-%m-%Y %H:%M:%S')}", (15, 35), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2, cv2.LINE_AA)
-                config.latest_data[stream_type] = {"text": generate_html(), "alarm": False} 
+                config.latest_data[stream_type]["alarm"] = False
 
             # Tối ưu hóa nén JPEG: Chất lượng 80 giảm tải CPU gấp 3 lần và tiết kiệm băng thông mạng
             ret_enc, buffer = cv2.imencode('.jpg', res_img, [int(cv2.IMWRITE_JPEG_QUALITY), 80])
@@ -998,6 +713,6 @@ def generate_frames(stream_type):
             live_camera.stop()
         elif cap:
             cap.release()
-        cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps) 
+        cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
         reset_tracker()
-        config.latest_data[stream_type] = {"text": generate_html(), "alarm": False}
+        config.latest_data[stream_type]["alarm"] = False

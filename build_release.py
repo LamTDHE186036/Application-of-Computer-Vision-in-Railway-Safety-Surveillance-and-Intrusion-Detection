@@ -20,7 +20,7 @@ def build():
     print(f"   TIẾN HÀNH ĐÓNG GÓI SẢN PHẨM V{APP_VERSION} BẰNG PYINSTALLER")
     print("=" * 70)
 
-    # 0. Kiểm tra cấu hình AI Runtime (ONNX DirectML + OpenVINO + PyTorch) trước khi đóng gói
+    # 0. Kiểm tra cấu hình AI Runtime (ONNX Runtime DirectML + PyTorch) trước khi đóng gói
     try:
         import torch
         torch_ver = getattr(torch, "__version__", "unknown")
@@ -57,23 +57,22 @@ def build():
 
     print("\n[*] PyInstaller hoàn tất! Tiến hành chuẩn bị thư mục phân phối...")
 
-    # 2. Sao chép đồng bộ cả 2 mô hình AI (yolo26s cho Intel iGPU/CPU và yolo26m cho NVIDIA CUDA) sang dist/RailwaySafety/models/
+    # 2. Sao chép mô hình AI duy nhất (YOLO26m ONNX) sang dist/RailwaySafety/models/yolo26m/
     src_models = os.path.join(base_dir, "models")
     dst_models = os.path.join(target_dir, "models")
     os.makedirs(dst_models, exist_ok=True)
 
-    for model_folder in ("yolo26s", "yolo26m"):
-        src_m = os.path.join(src_models, model_folder)
-        dst_m = os.path.join(dst_models, model_folder)
-        if os.path.exists(src_m):
-            print(f"[*] Đang sao chép mô hình AI {model_folder} sang: {dst_m}")
-            if os.path.exists(dst_m):
-                shutil.rmtree(dst_m)
-            shutil.copytree(
-                src_m,
-                dst_m,
-                ignore=shutil.ignore_patterns("*.py", "*.pyc", "__pycache__", ".git*", ".ultralytics_cfg")
-            )
+    src_m = os.path.join(src_models, "yolo26m")
+    dst_m = os.path.join(dst_models, "yolo26m")
+    if os.path.exists(src_m):
+        print(f"[*] Đang sao chép mô hình AI yolo26m (ONNX) sang: {dst_m}")
+        if os.path.exists(dst_m):
+            shutil.rmtree(dst_m)
+        shutil.copytree(
+            src_m,
+            dst_m,
+            ignore=shutil.ignore_patterns("*.py", "*.pyc", "__pycache__", ".git*", ".ultralytics_cfg", "model_pytorch")
+        )
 
     # 3. Sao chép configs/ sang dist/RailwaySafety/configs/ (luôn ghi đè để cập nhật cấu hình mới nhất)
     src_configs = os.path.join(base_dir, "configs")

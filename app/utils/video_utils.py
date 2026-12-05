@@ -239,17 +239,19 @@ def format_file_time_str(t, stream_type="obs", base_dt=None):
     except Exception:
         return datetime.datetime.now().strftime("%Hh%Mm%Ss")
 
-def draw_roi(frame, roi_polygon):
+def draw_roi(frame, roi_polygon, pts=None):
     """
-    Vẽ vùng nhận diện ROI (vàng mờ và viền vàng cam) lên khung hình
+    Vẽ vùng nhận diện ROI (vàng mờ và viền vàng cam) lên khung hình.
+    Hỗ trợ truyền sẵn mảng tọa độ đỉnh `pts` đã cache để không phải tính lại mỗi frame.
     """
-    if roi_polygon and len(roi_polygon) >= 3:
+    if pts is None:
+        if not roi_polygon or len(roi_polygon) < 3:
+            return frame
         h, w = frame.shape[:2]
-        pts = np.array([[int(p['x'] * w), int(p['y'] * h)] for p in roi_polygon], np.int32)
-        pts = pts.reshape((-1, 1, 2))
+        pts = np.array([[int(p['x'] * w), int(p['y'] * h)] for p in roi_polygon], np.int32).reshape((-1, 1, 2))
 
-        overlay = frame.copy()
-        cv2.fillPoly(overlay, [pts], (0, 255, 255))
-        cv2.addWeighted(overlay, 0.15, frame, 0.85, 0, frame)
-        cv2.polylines(frame, [pts], True, (0, 200, 255), 2)
+    overlay = frame.copy()
+    cv2.fillPoly(overlay, [pts], (0, 255, 255))
+    cv2.addWeighted(overlay, 0.15, frame, 0.85, 0, frame)
+    cv2.polylines(frame, [pts], True, (0, 200, 255), 2)
     return frame

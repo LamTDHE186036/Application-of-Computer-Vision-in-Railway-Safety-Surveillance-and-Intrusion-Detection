@@ -9,15 +9,13 @@ datas = [
     ('static', 'static'),
 ]
 datas += collect_data_files('ultralytics')
-datas += collect_data_files('openvino')
 datas += collect_data_files('onnxruntime')
 
-# Thu thập thư viện động C++/DLLs của OpenVINO và ONNX Runtime DirectML (DirectML.dll)
+# Thu thập thư viện động C++/DLLs của ONNX Runtime DirectML (DirectML.dll)
 binaries = []
-binaries += collect_dynamic_libs('openvino')
 binaries += collect_dynamic_libs('onnxruntime')
 
-# Thu thập các module ẩn (dynamic imports của YOLO, OpenVINO & ONNX Runtime DirectML)
+# Thu thập các module ẩn (dynamic imports của YOLO & ONNX Runtime DirectML)
 hiddenimports = [
     'cv2',
     'torch',
@@ -25,7 +23,6 @@ hiddenimports = [
     'onnxruntime',
 ]
 hiddenimports += collect_submodules('ultralytics')
-hiddenimports += collect_submodules('openvino')
 
 # Loại trừ các thư viện nặng không dùng đến để tối ưu kích thước gói build (~450MB tiết kiệm)
 excludes = [
@@ -40,12 +37,14 @@ excludes = [
     'setuptools',
     'wheel',
     # Thư viện phân tích dữ liệu / xuất model không sử dụng lúc chạy thực tế
+    'pandas',
     'polars',
     '_polars_runtime_32',
     'pyarrow',
     'llvmlite',
     'numba',
     'onnx',
+    'openvino',
     # Tránh nhân đôi ffmpeg.exe (~84MB) vì ffmpeg.exe đã được quản lý ngoài thư mục app
     'imageio_ffmpeg',
 ]

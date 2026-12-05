@@ -9,7 +9,6 @@ def get_config():
     return jsonify({
         "polygon": config.load_roi_from_file(), 
         "conf": config.load_conf_from_file(),
-        "classes": config.load_classes_from_file(),
         "dwell_time": config.load_dwell_from_file(),
         "train_mode": config.load_train_mode_from_file(),
         "obs_cam": config.load_obs_cam_from_file()
@@ -55,9 +54,6 @@ def set_settings():
         config.current_conf["obs"] = val
         config.current_conf["video"] = val
         config.save_conf_to_file(val)
-    if 'classes' in data and isinstance(data['classes'], list):
-        config.selected_classes = data['classes']
-        config.save_classes_to_file(data['classes'])
     if 'dwell_time' in data:
         val = max(1.0, float(data['dwell_time']))
         config.dwell_time = val
@@ -66,12 +62,14 @@ def set_settings():
         cam = str(data['obs_cam']).strip()
         config.obs_cam = cam
         config.save_obs_cam_to_file(cam)
-        # Nếu đang phát live camera, chuyển nguồn camera ngay lập tức
+        # Nếu đang phát live camera, chuyển nguồn camera ngay lập tức và reset tracker
         if config.stream_active.get("obs"):
             try:
                 from app.utils.camera_utils import live_camera
+                from app.services import detector
                 target_idx = find_obs_camera_index(cam)
                 live_camera.start(target_idx)
+                detector.reset_tracker()
             except Exception as e:
                 print(f"[!] Lỗi chuyển đổi camera: {e}")
     return jsonify({"status": "success"})

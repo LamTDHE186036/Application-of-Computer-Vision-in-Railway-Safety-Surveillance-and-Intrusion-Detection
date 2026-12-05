@@ -12,17 +12,43 @@ history_bp = Blueprint('history', __name__)
 TXT_DIR = config.INTRUSION_LOGS_DIR
 VID_DIR = config.RECORDINGS_DIR
 
+
+def _normalize_valid_date(raw_date):
+    """Chuẩn hóa về định dạng dd-mm-yyyy và từ chối mọi chuỗi chứa ký tự thoát thư mục."""
+    val = (raw_date or '').strip()
+    if not val:
+        return datetime.datetime.now().strftime("%d-%m-%Y")
+    if re.match(r'^\d{4}-\d{2}-\d{2}$', val):
+        parts = val.split('-')
+        val = f"{parts[2]}-{parts[1]}-{parts[0]}"
+    if re.match(r'^\d{2}-\d{2}-\d{4}$', val):
+        return val
+    return None
+
+
+def _resolve_safe_recording(date_str, filename):
+    """Đảm bảo tệp truy cập nằm gọn bên trong thư mục VID_DIR/<dd-mm-yyyy>/."""
+    valid_date = _normalize_valid_date(date_str)
+    clean_name = os.path.basename((filename or '').strip())
+    if not valid_date or not clean_name or clean_name != (filename or '').strip() or clean_name in ('.', '..'):
+        return None, None, None
+
+    base_root = os.path.abspath(VID_DIR)
+    dir_path = os.path.abspath(os.path.join(base_root, valid_date))
+    file_path = os.path.abspath(os.path.join(dir_path, clean_name))
+    try:
+        if os.path.commonpath([base_root, file_path]) != base_root:
+            return None, None, None
+    except ValueError:
+        return None, None, None
+    return dir_path, clean_name, file_path
+
+
 @history_bp.route('/api/history/events', methods=['GET'])
 def get_history_events():
-    date_param = request.args.get('date', '').strip()
-    if not date_param:
-        date_param = datetime.datetime.now().strftime("%d-%m-%Y")
-    
-    if re.match(r'^\d{4}-\d{2}-\d{2}$', date_param):
-        parts = date_param.split('-')
-        date_str = f"{parts[2]}-{parts[1]}-{parts[0]}"
-    else:
-        date_str = date_param
+    date_str = _normalize_valid_date(request.args.get('date', ''))
+    if not date_str:
+        return jsonify({"status": "error", "message": "Định dạng ngày không hợp lệ", "events": [], "videos": []}), 400
 
     def parse_t(s):
         p = list(map(int, s.replace('h', ':').replace('m', ':').replace('s', '').split(':')))
@@ -92,40 +118,15 @@ def get_history_events():
                     ev_sec = p[0] * 3600 + p[1] * 60 + p[2]
                     target_tid_str = str(tid).strip() if tid else None
 
-                    # THUẬT TOÁN GHÉP NỐI ĐA TẦNG (MULTI-TIER MATCHING) - KHẮC PHỤC TRIỆT ĐỂ LỖI GÁN LỆCH CLIP:
+                    # Ghép sự kiện với video bằng chứng: yêu cầu khớp ĐỒNG THỜI khung thời gian (±2s) VÀ đúng Track ID trong metadata JSON.
+                    # Nếu không khớp (clip đã bị xóa, thiếu metadata hoặc đang ghi dở), trả về None thay vì gán nhầm sang clip khác.
                     best_v = None
-
-                    # Tầng 1 (Ưu tiên tuyệt đối): Video bao trùm thời gian VÀ có chứa đúng Track ID trong tệp metadata JSON
-                    for v in videos:
-                        if v['start_sec'] - 2 <= ev_sec <= v['end_sec'] + 2:
-                            if target_tid_str and target_tid_str in video_track_ids.get(v['filename'], set()):
-                                best_v = v
-                                break
-
-                    # Tầng 2: Mốc sự kiện nằm THỰC SỰ BÊN TRONG khoảng thời gian của video (start_sec <= ev_sec <= end_sec)
-                    # Loại bỏ hoàn toàn việc nới lỏng +4s ở đuôi khiến sự kiện bị gán nhầm sang clip trước đó!
-                    if not best_v:
+                    if target_tid_str:
                         for v in videos:
-                            if v['start_sec'] <= ev_sec <= v['end_sec']:
-                                best_v = v
-                                break
-
-                    # Tầng 3: Nếu vẫn chưa có, tìm video lân cận trong bán kính 10 giây có chứa đúng Track ID
-                    if not best_v and target_tid_str:
-                        for v in videos:
-                            if min(abs(ev_sec - v['start_sec']), abs(ev_sec - v['end_sec'])) <= 10:
+                            if v['start_sec'] - 2 <= ev_sec <= v['end_sec'] + 2:
                                 if target_tid_str in video_track_ids.get(v['filename'], set()):
                                     best_v = v
                                     break
-
-                    # Tầng 4: Tìm video gần nhất theo khoảng cách thời gian (dung sai tối đa 60 giây)
-                    if not best_v:
-                        min_diff = 999999
-                        for v in videos:
-                            diff = min(abs(ev_sec - v['start_sec']), abs(ev_sec - v['end_sec']))
-                            if diff < min_diff and diff <= 60:
-                                min_diff = diff
-                                best_v = v
 
                     fn = best_v['filename'] if best_v else None
                     v_url = f"/history_video/{date_str}/{fn}" if fn else None
@@ -162,16 +163,18 @@ def get_history_events():
 
 @history_bp.route('/history_metadata/<date_str>/<filename>')
 def serve_history_metadata(date_str, filename):
-    dir_path = os.path.abspath(os.path.join(VID_DIR, date_str))
-    if not filename.endswith('.json') or not os.path.exists(os.path.join(dir_path, filename)):
+    dir_path, clean_name, file_path = _resolve_safe_recording(date_str, filename)
+    if not file_path or not clean_name.endswith('.json') or not os.path.exists(file_path):
         return jsonify({"error": "Metadata không tồn tại"}), 404
 
-    return send_from_directory(dir_path, filename, mimetype='application/json')
+    return send_from_directory(dir_path, clean_name, mimetype='application/json')
 
 @history_bp.route('/history_video/<date_str>/<filename>')
 def serve_history_video(date_str, filename):
-    dir_path = os.path.abspath(os.path.join(VID_DIR, date_str))
-    actual_path = os.path.join(dir_path, filename)
+    dir_path, clean_name, actual_path = _resolve_safe_recording(date_str, filename)
+    if not actual_path or not clean_name.endswith('.mp4'):
+        return "Video không tồn tại", 404
+
     tmp_converted = actual_path + ".h264.mp4"
 
     # Nếu có tệp nén H.264 đang chờ, thử thay thế ngay lập tức
@@ -180,12 +183,12 @@ def serve_history_video(date_str, filename):
             os.replace(tmp_converted, actual_path)
         except Exception:
             # Nếu actual_path vẫn đang bị tiến trình khác giữ khóa, phục vụ thẳng tệp H.264 đã nén hoàn chỉnh
-            return send_from_directory(dir_path, filename + ".h264.mp4", mimetype='video/mp4', conditional=True)
+            return send_from_directory(dir_path, clean_name + ".h264.mp4", mimetype='video/mp4', conditional=True)
 
     if not os.path.exists(actual_path):
         return "Video không tồn tại", 404
 
-    resp = send_from_directory(dir_path, filename, mimetype='video/mp4', conditional=True)
+    resp = send_from_directory(dir_path, clean_name, mimetype='video/mp4', conditional=True)
     resp.headers['Accept-Ranges'] = 'bytes'
     return resp
 
@@ -198,8 +201,8 @@ def stream_history_video():
     except (ValueError, TypeError):
         start_sec = 0.0
 
-    filepath = os.path.join(VID_DIR, date_str, filename)
-    if not os.path.exists(filepath):
+    _, clean_name, filepath = _resolve_safe_recording(date_str, filename)
+    if not filepath or not clean_name.endswith('.mp4') or not os.path.exists(filepath):
         return "Video không tồn tại", 404
 
     def stream_gen():

@@ -159,8 +159,8 @@ function setMode(mode) {
             clearDisplayRoiCanvas();
             startStream('obs', 0);
         }
-        if (typeof refreshObsCameraInfo === 'function') {
-            refreshObsCameraInfo();
+        if (typeof loadCamerasList === 'function') {
+            loadCamerasList();
         }
     } else if (mode === 'video') {
         if (mediaTitle) mediaTitle.innerText = "Video giám sát AI";

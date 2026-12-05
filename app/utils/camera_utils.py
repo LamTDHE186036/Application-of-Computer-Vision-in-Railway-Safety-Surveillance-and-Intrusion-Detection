@@ -4,7 +4,7 @@ import cv2
 def get_system_cameras():
     """
     Liệt kê danh sách các camera DirectShow trên hệ thống Windows theo đúng thứ tự index của OpenCV.
-    Trả về danh sách dict: [{'index': int, 'name': str, 'is_obs': bool}]
+    Trả về danh sách dict: [{'index': int, 'name': str}]
     """
     cameras = []
     
@@ -124,8 +124,7 @@ def get_system_cameras():
                         moniker.contents.lpVtbl.contents.Release(pMoniker)
                         cameras.append({
                             'index': idx,
-                            'name': name,
-                            'is_obs': 'obs' in name.lower()
+                            'name': name
                         })
                         idx += 1
                     enumMoniker.contents.lpVtbl.contents.Release(pEnumMoniker)
@@ -140,8 +139,7 @@ def get_system_cameras():
             if cap.isOpened():
                 cameras.append({
                     'index': i,
-                    'name': f"Camera {i}",
-                    'is_obs': False
+                    'name': f"Camera {i}"
                 })
                 cap.release()
 
@@ -151,8 +149,7 @@ def find_obs_camera_index(configured_val=None, cameras=None):
     """
     Xác định cổng camera hoạt động:
     1. Nếu người dùng chọn một cổng cụ thể (ví dụ: '0', '1', '2'...), trả về số cổng đó.
-    2. Nếu cấu hình là 'auto' hoặc rỗng, ưu tiên tìm camera có tên chứa 'OBS'.
-    3. Nếu không có OBS, chọn camera đầu tiên có sẵn trong hệ thống (Cổng 0).
+    2. Nếu cấu hình là 'auto' hoặc rỗng, chọn camera đầu tiên phát hiện được trên hệ thống (mặc định Cổng 0).
     """
     if configured_val is not None:
         val_str = str(configured_val).strip().lower()
@@ -166,11 +163,6 @@ def find_obs_camera_index(configured_val=None, cameras=None):
 
     if cameras is None:
         cameras = get_system_cameras()
-
-    # Tìm camera có 'obs' trong tên
-    for cam in cameras:
-        if cam.get('is_obs'):
-            return cam['index']
 
     if cameras:
         return cameras[0]['index']

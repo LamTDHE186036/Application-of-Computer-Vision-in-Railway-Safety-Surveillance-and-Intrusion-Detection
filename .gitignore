@@ -65,3 +65,17 @@ docs_on_tap/
 experiments/exp2_tracker_comparison/
 experiments/exp3_hardware_acceleration/
 experiments/exp6_thesis_evaluation/data/
+
+# === Thư mục tập ảnh test cục bộ (không đẩy lên GitHub) ===
+test1/
+test2/
+test3/
+test4/
+test_new/
+
+# === Trọng số trùng và ảnh batch mẫu trong fine-tune (trọng số triển khai đã nằm ở models/yolo26m/) ===
+research/finetune/yolo26m_freeze6_lr2e4/weights/
+research/finetune/yolo26m_freeze6_lr2e4/best.pt
+research/finetune/yolo26m_freeze6_lr2e4/train_batch*.jpg
+research/finetune/yolo26m_freeze6_lr2e4/val_batch*.jpg
+research/finetune/yolo26m_freeze6_lr2e4/labels.jpg

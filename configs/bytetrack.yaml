@@ -1,10 +1,10 @@
-# Ultralytics ByteTrack tracker configuration
-# Docs: https://docs.ultralytics.com/modes/track
+# Cấu hình bộ theo dõi đa đối tượng ByteTrack (2 tầng ngưỡng tin cậy)
+# Tài liệu: https://docs.ultralytics.com/modes/track
 
-tracker_type: bytetrack # (str) Tracker backend: bytetrack
-track_high_thresh: 0.25 # (float) First-stage match threshold; raise for cleaner tracks, lower to keep more
-track_low_thresh: 0.1   # (float) Second-stage threshold for low-score matches; balances recovery vs drift
-new_track_thresh: 0.25  # (float) Start a new track if no match >= this; higher reduces false tracks
-track_buffer: 30        # (int) Frames to keep lost tracks alive; higher handles occlusion, increases ID switches risk
-match_thresh: 0.8       # (float) Association similarity threshold (IoU/cost); tune with detector quality
-fuse_score: True        # (bool) Fuse detection score with motion/IoU for matching; stabilizes weak detections
+tracker_type: bytetrack # Thuật toán theo dõi: ByteTrack
+track_high_thresh: 0.5  # Ngưỡng tầng 1 (box điểm cao); tự động đồng bộ theo ngưỡng conf người dùng chọn
+track_low_thresh: 0.1   # Ngưỡng tầng 2 (box điểm thấp do che khuất) giúp giữ nguyên Track ID không bị đứt quãng
+new_track_thresh: 0.5   # Ngưỡng khởi tạo ID mới; tự động đồng bộ theo ngưỡng conf để chặn cảnh báo ảo
+track_buffer: 30        # Số khung hình duy trì quỹ đạo Kalman khi đối tượng bị khuất tạm thời (~1 giây @ 30 FPS)
+match_thresh: 0.8       # Ngưỡng tương đồng IoU khi ghép nối quỹ đạo giữa các khung hình liên tiếp
+fuse_score: True        # Kết hợp điểm tự tin của YOLO với khoảng cách IoU khi ghép nối

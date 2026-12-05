@@ -7,7 +7,6 @@ let savedRoiPoints = [];
 let roiPoints = [];
 let isDrawingPolygon = false;
 let currentConfValue = 0.5;
-let currentClassesList = ["person", "car", "motorcycle", "truck-bus"];
 let currentTrainMode = 'train_approaching';
 let currentDwellValue = 5.0;
 
@@ -50,43 +49,6 @@ function updateClock() {
     }
 }
 
-async function refreshObsCameraInfo() {
-    try {
-        const res = await fetch('/get_cameras?t=' + new Date().getTime());
-        if (res.ok) {
-            const data = await res.json();
-            const tag = document.getElementById('obs_device_tag');
-            const configured = data.configured;
-            const activeIndex = data.active_index;
-            const activeCam = data.cameras ? data.cameras.find(c => c.index === activeIndex) : null;
-            const obsCam = data.cameras ? data.cameras.find(c => c.is_obs) : null;
-
-            if (tag) {
-                if (configured !== 'auto' && activeCam) {
-                    tag.innerText = `Cổng ${activeCam.index}: ${activeCam.name}`;
-                    tag.style.background = '#eff6ff';
-                    tag.style.color = '#1d4ed8';
-                    tag.style.borderColor = '#bfdbfe';
-                } else if (obsCam) {
-                    tag.innerText = `Cổng ${obsCam.index}: ${obsCam.name}`;
-                    tag.style.background = '#ecfdf5';
-                    tag.style.color = '#059669';
-                    tag.style.borderColor = '#a7f3d0';
-                } else if (activeCam) {
-                    tag.innerText = `Cổng ${activeCam.index}: ${activeCam.name}`;
-                    tag.style.background = '#f0fdf4';
-                    tag.style.color = '#15803d';
-                    tag.style.borderColor = '#bbf7d0';
-                } else {
-                    tag.innerText = `Cổng ${activeIndex} (Đang mở)`;
-                }
-            }
-        }
-    } catch (e) {
-        console.warn("Lỗi refreshObsCameraInfo:", e);
-    }
-}
-
 window.addEventListener('DOMContentLoaded', async () => {
     setInterval(updateClock, 1000);
     updateClock();
@@ -102,9 +64,6 @@ window.addEventListener('DOMContentLoaded', async () => {
             if (config.conf) {
                 currentConfValue = parseFloat(config.conf);
             }
-            if (config.classes && Array.isArray(config.classes)) {
-                currentClassesList = config.classes;
-            }
             if (config.dwell_time !== undefined) {
                 currentDwellValue = parseFloat(config.dwell_time);
             }
@@ -119,7 +78,9 @@ window.addEventListener('DOMContentLoaded', async () => {
     } catch (err) {
         console.warn("Không kết nối được /get_config:", err);
     }
-    refreshObsCameraInfo();
+    if (typeof loadCamerasList === 'function') {
+        loadCamerasList();
+    }
     updateRoiStatusNotice();
 
     try {

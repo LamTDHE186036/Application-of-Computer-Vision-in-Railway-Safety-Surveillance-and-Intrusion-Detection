@@ -131,65 +131,6 @@
     text-decoration: underline;
 }
 
-.classes-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    margin-top: 4px;
-}
-
-.class-card {
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    padding: 10px 12px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background: #fff;
-    transition: all 0.2s;
-    user-select: none;
-}
-
-.class-card:hover {
-    border-color: var(--border-hover);
-    background: #f8fafc;
-}
-
-.class-card input[type="checkbox"] {
-    width: 16px;
-    height: 16px;
-    accent-color: var(--primary);
-    cursor: pointer;
-}
-
-.class-card.checked {
-    border-color: #99f6e4;
-    background: #f0fdfa;
-}
-
-.class-card-content {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    min-width: 0;
-}
-
-.class-info {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-}
-
-.class-info strong {
-    font-size: 12px;
-    font-weight: 650;
-    color: var(--text-main);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
 .modal-footer {
     padding: 14px 20px;
     border-top: 1px solid var(--border);

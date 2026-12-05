@@ -209,7 +209,7 @@
     background: #1e293b;
 }
 
-/* Khung chọn camera ảo OBS */
+/* Khung chọn camera trực tiếp */
 .obs-card-box {
     display: flex;
     flex-direction: column;
@@ -218,6 +218,13 @@
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
     padding: 10px 12px;
+}
+
+.live-cam-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
 }
 
 .obs-badge {
@@ -245,20 +252,23 @@
     100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
 }
 
-.obs-device-tag {
-    display: inline-flex;
-    align-items: center;
-    font-size: 11.5px;
-    font-weight: 600;
-    color: var(--primary);
-    background: #eff6ff;
-    border: 1px solid #bfdbfe;
+.live-cam-select {
+    width: 100%;
+    padding: 7px 10px;
+    border: 1px solid var(--border);
     border-radius: 8px;
-    padding: 3px 10px;
-    white-space: nowrap;
-    max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    background: #ffffff;
+    color: #1e293b;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.live-cam-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
 /* ===== TRẠNG THÁI CẢNH BÁO ===== */

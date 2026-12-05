@@ -85,7 +85,11 @@ def video_feed(stream_type):
 
 @stream_bp.route('/get_data/<stream_type>')
 def get_data(stream_type):
-    return jsonify(config.latest_data.get(stream_type, {"text": "", "alarm": False}))
+    alarm_state = config.latest_data.get(stream_type, {}).get("alarm", False)
+    return jsonify({
+        "text": detector.generate_html(),
+        "alarm": bool(alarm_state)
+    })
 
 @stream_bp.route('/get_events', methods=['GET'])
 def get_events():
