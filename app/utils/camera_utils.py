@@ -145,7 +145,7 @@ def get_system_cameras():
 
     return cameras
 
-def find_obs_camera_index(configured_val=None, cameras=None):
+def find_obs_camera_index(configured_val=None):
     """
     Xác định cổng camera hoạt động:
     1. Nếu người dùng chọn một cổng cụ thể (ví dụ: '0', '1', '2'...), trả về số cổng đó.
@@ -161,9 +161,7 @@ def find_obs_camera_index(configured_val=None, cameras=None):
             except ValueError:
                 pass
 
-    if cameras is None:
-        cameras = get_system_cameras()
-
+    cameras = get_system_cameras()
     if cameras:
         return cameras[0]['index']
 

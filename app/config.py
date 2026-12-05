@@ -1,7 +1,6 @@
 import os
 import json
 import sys
-import shutil
 
 # Xác định thư mục ứng dụng động:
 # - Khi đóng gói bằng PyInstaller (sys.frozen = True):
@@ -28,18 +27,6 @@ os.makedirs(INTRUSION_LOGS_DIR, exist_ok=True)
 # 2. Thư mục cấu hình configs/ (Nằm ngang hàng với file .exe để tiện chỉnh sửa)
 CONFIGS_DIR = os.path.join(BASE_DIR, "configs")
 os.makedirs(CONFIGS_DIR, exist_ok=True)
-
-# Tự động sao chép các file cấu hình mặc định từ bundle nếu ngoài thư mục app chưa có
-bundle_configs_dir = os.path.join(BUNDLE_DIR, "configs")
-if os.path.exists(bundle_configs_dir) and os.path.abspath(bundle_configs_dir) != os.path.abspath(CONFIGS_DIR):
-    for item in os.listdir(bundle_configs_dir):
-        src = os.path.join(bundle_configs_dir, item)
-        dst = os.path.join(CONFIGS_DIR, item)
-        if not os.path.exists(dst) and os.path.isfile(src):
-            try:
-                shutil.copy2(src, dst)
-            except Exception:
-                pass
 
 ROI_FILE = os.path.join(CONFIGS_DIR, "roi.json")
 DETECTION_FILE = os.path.join(CONFIGS_DIR, "detection.json")

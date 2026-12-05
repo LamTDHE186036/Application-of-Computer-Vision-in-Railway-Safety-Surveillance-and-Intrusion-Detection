@@ -1,8 +1,6 @@
 # -*- mode: python ; coding: utf-8 -*-
 from PyInstaller.utils.hooks import collect_data_files, collect_submodules, collect_dynamic_libs
 
-block_cipher = None
-
 # Thu thập tài nguyên giao diện web tĩnh (configs và audio_alerts được quản lý ngoài thư mục app bởi build_release.py để tiện tùy chỉnh và tránh trùng lặp)
 datas = [
     ('templates', 'templates'),
@@ -59,9 +57,6 @@ a = Analysis(
     hooksconfig={},
     runtime_hooks=[],
     excludes=excludes,
-    win_no_prefer_redirects=False,
-    win_private_assemblies=False,
-    cipher=block_cipher,
     noarchive=False,
 )
 
@@ -69,7 +64,7 @@ a = Analysis(
 a.binaries = [x for x in a.binaries if 'imageio_ffmpeg' not in str(x[0]).lower() and not (str(x[0]).lower().endswith('.exe') and 'ffmpeg' in str(x[0]).lower())]
 a.datas = [x for x in a.datas if 'imageio_ffmpeg' not in str(x[0]).lower()]
 
-pyz = PYZ(a.pure, a.zipped_data, cipher=block_cipher)
+pyz = PYZ(a.pure, a.zipped_data)
 
 exe = EXE(
     pyz,

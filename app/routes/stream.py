@@ -15,8 +15,6 @@ def index():
 @stream_bp.route('/audio_alerts/<path:filename>')
 def serve_audio(filename):
     audio_dir = os.path.join(config.BASE_DIR, "audio_alerts")
-    if not os.path.exists(audio_dir):
-        audio_dir = os.path.join(getattr(config, 'BUNDLE_DIR', config.BASE_DIR), "audio_alerts")
     return send_from_directory(audio_dir, filename)
 
 @stream_bp.route('/upload_video', methods=['POST'])

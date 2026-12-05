@@ -1,6 +1,5 @@
 import os
 import cv2
-import numpy as np
 import datetime
 import subprocess
 import threading
@@ -21,38 +20,20 @@ _stop_worker_signal = False
 def get_ffmpeg_path():
     """
     Tự động dò tìm đường dẫn ffmpeg khả dụng theo thứ tự ưu tiên:
-    1. Trong thư mục ứng dụng (ngang hàng với .exe hoặc main.py)
-    2. Trong thư mục bundle PyInstaller (_internal hoặc _MEIPASS)
-    3. Thư mục bin/
-    4. Từ thư viện imageio_ffmpeg
-    5. Từ biến môi trường PATH hệ thống
+    1. Trong thư mục ứng dụng (ngang hàng với .exe hoặc main.py), kể cả thư mục con bin/
+    2. Từ thư viện imageio_ffmpeg
+    3. Từ biến môi trường PATH hệ thống
     """
     global _cached_ffmpeg_cmd
     if _cached_ffmpeg_cmd and os.path.isfile(_cached_ffmpeg_cmd):
         return _cached_ffmpeg_cmd
 
-    search_dirs = []
-    try:
-        from app import config
-        if hasattr(config, 'BASE_DIR') and config.BASE_DIR:
-            search_dirs.append(config.BASE_DIR)
-        if hasattr(config, 'BUNDLE_DIR') and config.BUNDLE_DIR:
-            search_dirs.append(config.BUNDLE_DIR)
-    except Exception:
-        pass
-
-    search_dirs = list(dict.fromkeys(search_dirs))
-
-    for b_dir in search_dirs:
-        for fname in ("ffmpeg.exe", "ffmpeg"):
-            candidate = os.path.join(b_dir, fname)
+    from app import config  # import tại chỗ để tránh vòng lặp import (app -> routes -> detector -> video_utils)
+    for fname in ("ffmpeg.exe", "ffmpeg"):
+        for candidate in (os.path.join(config.BASE_DIR, fname), os.path.join(config.BASE_DIR, "bin", fname)):
             if os.path.isfile(candidate):
                 _cached_ffmpeg_cmd = candidate
                 return candidate
-            candidate_bin = os.path.join(b_dir, "bin", fname)
-            if os.path.isfile(candidate_bin):
-                _cached_ffmpeg_cmd = candidate_bin
-                return candidate_bin
 
     # Dò từ imageio_ffmpeg nếu có
     try:
@@ -239,16 +220,14 @@ def format_file_time_str(t, stream_type="obs", base_dt=None):
     except Exception:
         return datetime.datetime.now().strftime("%Hh%Mm%Ss")
 
-def draw_roi(frame, roi_polygon, pts=None):
+def draw_roi(frame, pts=None):
     """
     Vẽ vùng nhận diện ROI (vàng mờ và viền vàng cam) lên khung hình.
-    Hỗ trợ truyền sẵn mảng tọa độ đỉnh `pts` đã cache để không phải tính lại mỗi frame.
+    `pts` là mảng tọa độ đỉnh đã tính sẵn (cache) trong detector._get_roi_geometry();
+    nếu chưa có ROI (pts = None) thì trả nguyên khung hình.
     """
     if pts is None:
-        if not roi_polygon or len(roi_polygon) < 3:
-            return frame
-        h, w = frame.shape[:2]
-        pts = np.array([[int(p['x'] * w), int(p['y'] * h)] for p in roi_polygon], np.int32).reshape((-1, 1, 2))
+        return frame
 
     overlay = frame.copy()
     cv2.fillPoly(overlay, [pts], (0, 255, 255))

@@ -16,13 +16,8 @@ def get_config():
 
 @settings_bp.route('/get_cameras', methods=['GET'])
 def get_cameras():
-    cameras = get_system_cameras()
-    configured = config.obs_cam
-    active_index = find_obs_camera_index(configured, cameras=cameras)
     return jsonify({
-        "cameras": cameras,
-        "configured": configured,
-        "active_index": active_index
+        "cameras": get_system_cameras()
     })
 
 @settings_bp.route('/set_train_mode', methods=['POST'])

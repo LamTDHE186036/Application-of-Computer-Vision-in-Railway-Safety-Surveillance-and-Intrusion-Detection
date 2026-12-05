@@ -67,48 +67,36 @@ from app.services.tracker import (
 
 
 def _resolve_tracker_cfg():
-    """Lấy đường dẫn cấu hình ByteTrack chuẩn (hỗ trợ cả chế độ chạy mã nguồn và bản đóng gói .exe)."""
+    """Lấy đường dẫn cấu hình ByteTrack trong configs/; nếu thiếu thì dùng cấu hình mặc định của Ultralytics."""
     if os.path.exists(config.BYTETRACK_FILE):
         return config.BYTETRACK_FILE
-    bundled = os.path.join(getattr(config, 'BUNDLE_DIR', config.BASE_DIR), "configs", "bytetrack.yaml")
-    if os.path.exists(bundled):
-        return bundled
     return "bytetrack.yaml"
 
 
 # --- NẠP MÔ HÌNH DUY NHẤT: YOLO26m (ONNX) ---
 def load_yolo_model():
-    base_dirs = [config.BASE_DIR]
-    if hasattr(config, 'BUNDLE_DIR') and config.BUNDLE_DIR != config.BASE_DIR:
-        base_dirs.append(config.BUNDLE_DIR)
-
+    onnx_dir = os.path.join(config.BASE_DIR, "models", "yolo26m", "model_onnx")
     onnx_path = None
-    for b_dir in base_dirs:
-        onnx_dir = os.path.join(b_dir, "models", "yolo26m", "model_onnx")
-        preferred = os.path.join(onnx_dir, "yolo26m.onnx")
-        if os.path.isfile(preferred):
-            onnx_path = preferred
-            break
-        if os.path.isdir(onnx_dir):
-            for fname in sorted(os.listdir(onnx_dir)):
-                if fname.endswith(".onnx"):
-                    onnx_path = os.path.join(onnx_dir, fname)
-                    break
-        if onnx_path:
-            break
+    preferred = os.path.join(onnx_dir, "yolo26m.onnx")
+    if os.path.isfile(preferred):
+        onnx_path = preferred
+    elif os.path.isdir(onnx_dir):
+        for fname in sorted(os.listdir(onnx_dir)):
+            if fname.endswith(".onnx"):
+                onnx_path = os.path.join(onnx_dir, fname)
+                break
 
     if not onnx_path:
         raise FileNotFoundError(
             "Không tìm thấy tệp mô hình ONNX trong models/yolo26m/model_onnx/ (cần yolo26m.onnx)."
         )
 
-    device = "cpu"
     model_instance = YOLO(onnx_path, task="detect")
 
     # Warm-up 1 khung hình rỗng để khởi tạo phiên ONNX Runtime và bộ theo dõi ByteTrack ngay lúc khởi động
     dummy = np.zeros((640, 640, 3), dtype=np.uint8)
     model_instance.track(
-        source=dummy, conf=0.1, imgsz=640, device=device,
+        source=dummy, conf=0.1, imgsz=640, device="cpu",
         verbose=False, persist=True, tracker=_resolve_tracker_cfg()
     )
     svc_reset_tracker(model_instance)
@@ -120,15 +108,15 @@ def load_yolo_model():
         pass
 
     print("=" * 70)
-    print(f"[*] Mô hình AI : YOLO26m (ONNX)")
+    print("[*] Mô hình AI : YOLO26m (ONNX)")
     print(f"[*] Đường dẫn  : {onnx_path}")
     print(f"[*] ONNX RT    : {', '.join(active_providers) if active_providers else 'ONNX Runtime'}")
     print("=" * 70)
 
-    return model_instance, device
+    return model_instance
 
 
-model, DEVICE = load_yolo_model()
+model = load_yolo_model()
 
 # --- THƯ MỤC LƯU TRỮ DỮ LIỆU RUNTIME (DATA/) ---
 TXT_DIR = config.INTRUSION_LOGS_DIR
@@ -149,7 +137,6 @@ def translate_class(eng_name):
 PRE_ROLL_SECONDS = 3.0  # Lưu trước sự kiện vi phạm 3 giây (Hộp đen Ring Buffer)
 TIMEOUT_SECONDS = 3.0   # Duy trì ghi thêm 3 giây sau sự kiện (Post-roll) và timeout đối tượng
 MIN_CONFIRM_SECONDS = 0.5  # Lọc nhiễu: Phải ở trong ROI >= 0.5s mới xác nhận vi phạm (chống nháy bbox 1-2 frame)
-MIN_EVENT_DURATION = 0.0   # Không yêu cầu tối thiểu 1.0s: đã xác nhận vi phạm (>= 0.5s) là ghi lịch sử và lưu video luôn
 
 # --- BIẾN TOÀN CỤC QUẢN LÝ TRẠNG THÁI ---
 active_objects = {}   
@@ -164,8 +151,8 @@ temp_video_filename = ""
 last_activity_time = 0.0
 has_valid_event_in_recording = False
 roi_dwell_tracker = {}  # {track_id: {"enter_time": float, "last_seen": float}}
-pre_roll_buffer = deque(maxlen=90) # Bộ đệm xoay vòng lưu trước sự kiện
-pre_roll_meta = deque(maxlen=90)   # Bộ đệm xoay vòng lưu metadata trước sự kiện
+pre_roll_buffer = deque() # Bộ đệm xoay vòng lưu trước sự kiện
+pre_roll_meta = deque()   # Bộ đệm xoay vòng lưu metadata trước sự kiện
 current_recording_meta = []         # Danh sách metadata các khung hình của clip đang ghi
 
 def save_recording_metadata(final_video_path, fps, meta_frames):
@@ -245,7 +232,6 @@ def update_txt_file(date_str, tid, start_time, end_time, obj_name, status, mode=
         pass
 
 def remove_active_txt_entry(date_str, tid, start_time, obj_name):
-    """Xóa bỏ dòng ghi nhận tạm thời nếu đối tượng xuất hiện quá ngắn (dưới 1 giây)"""
     class_name_vn = translate_class(obj_name)
     filename = os.path.join(TXT_DIR, f"Lich_su_{date_str}.txt")
     if not os.path.exists(filename):
@@ -307,7 +293,7 @@ def draw_roi(frame, pts=None):
     if pts is None and config.roi_polygon and len(config.roi_polygon) >= 3:
         h, w = frame.shape[:2]
         _, pts = _get_roi_geometry(w, h)
-    return util_draw_roi(frame, config.roi_polygon, pts=pts)
+    return util_draw_roi(frame, pts=pts)
 
 def _finalize_violation_event(tid, data, date_str, default_stream_type, default_base_dt):
     """Chốt một sự kiện vi phạm và ghi vào lịch sử."""
@@ -670,7 +656,7 @@ def generate_frames(stream_type):
                     try:
                         results = model.track(
                             source=frame, conf=low_conf, imgsz=640,
-                            device=DEVICE, verbose=False, persist=True,
+                            device="cpu", verbose=False, persist=True,
                             tracker=tracker_cfg
                         )
                     except Exception as e_track:

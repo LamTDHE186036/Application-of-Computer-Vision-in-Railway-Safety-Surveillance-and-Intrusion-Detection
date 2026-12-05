@@ -23,7 +23,7 @@ async function loadCamerasList() {
             });
         }
 
-        const currentVal = String(currentObsCam || (data ? data.configured : 'auto') || 'auto');
+        const currentVal = String(currentObsCam || 'auto');
         const hasOption = Array.from(camSelect.options).some(opt => opt.value === currentVal);
         camSelect.value = hasOption ? currentVal : 'auto';
     } catch (e) {

@@ -127,9 +127,3 @@ window.addEventListener('beforeunload', () => {
 
 // Khởi chạy kiểm tra ngay khi nạp file
 checkTabLockOnStartup();
-window.addEventListener('DOMContentLoaded', () => {
-    if (isThisTabBlocked) {
-        const overlay = document.getElementById('duplicate_tab_overlay');
-        if (overlay) overlay.style.display = 'flex';
-    }
-});

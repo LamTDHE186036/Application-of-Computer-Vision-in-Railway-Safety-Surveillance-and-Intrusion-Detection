@@ -52,7 +52,7 @@ def check_roi_intersection(box_xyxy, roi_mask, frame_shape):
 
 def update_dwell_and_evaluate_violation(
     track_id, current_time, current_train_mode, dwell_limit,
-    roi_dwell_tracker, min_confirm_seconds=0.5
+    roi_dwell_tracker, min_confirm_seconds
 ):
     """
     Cập nhật thời gian lưu trú trong ROI và đánh giá trạng thái vi phạm:
