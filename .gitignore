@@ -72,8 +72,10 @@ test2/
 test3/
 test4/
 test_new/
+dataset_test_new/
 
 # === Trọng số trùng và ảnh batch mẫu trong fine-tune (trọng số triển khai đã nằm ở models/yolo26m/) ===
+research/finetune/train_yolo26m/
 research/finetune/yolo26m_freeze6_lr2e4/weights/
 research/finetune/yolo26m_freeze6_lr2e4/best.pt
 research/finetune/yolo26m_freeze6_lr2e4/train_batch*.jpg

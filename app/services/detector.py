@@ -75,18 +75,8 @@ def _resolve_tracker_cfg():
 
 # --- NẠP MÔ HÌNH DUY NHẤT: YOLO26m (ONNX) ---
 def load_yolo_model():
-    onnx_dir = os.path.join(config.BASE_DIR, "models", "yolo26m", "model_onnx")
-    onnx_path = None
-    preferred = os.path.join(onnx_dir, "yolo26m.onnx")
-    if os.path.isfile(preferred):
-        onnx_path = preferred
-    elif os.path.isdir(onnx_dir):
-        for fname in sorted(os.listdir(onnx_dir)):
-            if fname.endswith(".onnx"):
-                onnx_path = os.path.join(onnx_dir, fname)
-                break
-
-    if not onnx_path:
+    onnx_path = os.path.join(config.BASE_DIR, "models", "yolo26m", "model_onnx", "yolo26m.onnx")
+    if not os.path.isfile(onnx_path):
         raise FileNotFoundError(
             "Không tìm thấy tệp mô hình ONNX trong models/yolo26m/model_onnx/ (cần yolo26m.onnx)."
         )
@@ -684,7 +674,6 @@ def generate_frames(stream_type):
                 cv2.putText(res_img, f"{current_dt.strftime('%d-%m-%Y %H:%M:%S')}", (15, 35), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2, cv2.LINE_AA)
                 config.latest_data[stream_type]["alarm"] = False
 
-            # Tối ưu hóa nén JPEG: Chất lượng 80 giảm tải CPU gấp 3 lần và tiết kiệm băng thông mạng
             ret_enc, buffer = cv2.imencode('.jpg', res_img, [int(cv2.IMWRITE_JPEG_QUALITY), 80])
             if ret_enc:
                 frame_bytes = buffer.tobytes()
