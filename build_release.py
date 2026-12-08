@@ -9,7 +9,7 @@ if hasattr(sys.stdout, 'reconfigure'):
 if hasattr(sys.stderr, 'reconfigure'):
     sys.stderr.reconfigure(encoding='utf-8', errors='replace')
 
-APP_VERSION = "1.3.0"
+APP_VERSION = "1.4.0"
 
 def build():
     base_dir = os.path.dirname(os.path.abspath(__file__))

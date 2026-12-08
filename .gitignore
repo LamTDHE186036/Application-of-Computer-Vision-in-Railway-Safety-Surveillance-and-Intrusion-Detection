@@ -23,11 +23,8 @@ Output/
 vc_redist.x64.exe
 VC_redist.x64.exe
 
-# === Dữ liệu runtime & N câuhật ký vi phạm (Không đẩy video/log thực tế lên Git) ===
-data/recordings/*
-!data/recordings/.gitkeep
-data/intrusion_logs/*
-!data/intrusion_logs/.gitkeep
+# === Dữ liệu runtime & Nhật ký vi phạm (Không đẩy lên Git, tự tạo khi chạy ứng dụng) ===
+data/
 temp_video.mp4
 *.h264.mp4
 *.log
