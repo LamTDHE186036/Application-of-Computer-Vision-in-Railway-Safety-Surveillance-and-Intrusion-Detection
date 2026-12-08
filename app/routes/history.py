@@ -1,10 +1,8 @@
 import os
 import re
-import cv2
 import json
-import time
 import datetime
-from flask import Blueprint, request, jsonify, Response, send_from_directory
+from flask import Blueprint, request, jsonify, send_from_directory
 from app import config
 
 history_bp = Blueprint('history', __name__)
@@ -209,35 +207,3 @@ def serve_history_video(date_str, filename):
     resp = send_from_directory(dir_path, clean_name, mimetype='video/mp4', conditional=True)
     resp.headers['Accept-Ranges'] = 'bytes'
     return resp
-
-@history_bp.route('/history_video_stream')
-def stream_history_video():
-    date_str = request.args.get('date', '').strip()
-    filename = request.args.get('file', '').strip()
-    try:
-        start_sec = float(request.args.get('start_sec', '0'))
-    except (ValueError, TypeError):
-        start_sec = 0.0
-
-    _, clean_name, filepath = _resolve_safe_recording(date_str, filename)
-    if not filepath or not clean_name.endswith('.mp4') or not os.path.exists(filepath):
-        return "Video không tồn tại", 404
-
-    def stream_gen():
-        cap = cv2.VideoCapture(filepath)
-        fps = cap.get(cv2.CAP_PROP_FPS) or 25
-        if start_sec > 0:
-            cap.set(cv2.CAP_PROP_POS_MSEC, start_sec * 1000)
-        delay = 1.0 / max(5, min(fps, 60))
-        while cap.isOpened():
-            ret, frame = cap.read()
-            if not ret:
-                break
-            _, buffer = cv2.imencode('.jpg', frame)
-            frame_bytes = buffer.tobytes()
-            yield (b'--frame\r\n'
-                   b'Content-Type: image/jpeg\r\n\r\n' + frame_bytes + b'\r\n')
-            time.sleep(delay)
-        cap.release()
-
-    return Response(stream_gen(), mimetype='multipart/x-mixed-replace; boundary=frame')

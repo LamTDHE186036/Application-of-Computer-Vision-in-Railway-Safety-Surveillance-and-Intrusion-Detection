@@ -1,5 +1,6 @@
 import os
 import sys
+import json
 import shutil
 import subprocess
 
@@ -74,18 +75,29 @@ def build():
             ignore=shutil.ignore_patterns("*.py", "*.pyc", "__pycache__", ".git*", ".ultralytics_cfg", "model_pytorch")
         )
 
-    # 3. Sao chép configs/ sang dist/RailwaySafety/configs/ (luôn ghi đè để cập nhật cấu hình mới nhất)
+    # 3. Chuẩn bị configs/ chuẩn mặc định cho gói phân phối (tránh dính tọa độ ROI hoặc cổng camera test cá nhân)
     src_configs = os.path.join(base_dir, "configs")
     dst_configs = os.path.join(target_dir, "configs")
+    print(f"[*] Đang khởi tạo cấu hình mặc định sạch tại: {dst_configs}")
+    os.makedirs(dst_configs, exist_ok=True)
     if os.path.exists(src_configs):
-        print(f"[*] Đang sao chép cấu hình configs sang: {dst_configs}")
-        os.makedirs(dst_configs, exist_ok=True)
         for item in os.listdir(src_configs):
-            if item.endswith(('.json', '.yaml', '.yml')):
+            if item.endswith(('.yaml', '.yml')):
                 s = os.path.join(src_configs, item)
                 d = os.path.join(dst_configs, item)
                 if os.path.isfile(s):
                     shutil.copy2(s, d)
+
+    with open(os.path.join(dst_configs, "roi.json"), "w", encoding="utf-8") as f_roi:
+        json.dump({"polygon": []}, f_roi, indent=2)
+
+    with open(os.path.join(dst_configs, "detection.json"), "w", encoding="utf-8") as f_det:
+        json.dump({
+            "conf": 0.5,
+            "dwell_time": 5.0,
+            "train_mode": "train_approaching",
+            "obs_cam": "auto"
+        }, f_det, indent=2)
 
     # 4. Sao chép audio_alerts/ sang dist/RailwaySafety/audio_alerts/
     src_audio = os.path.join(base_dir, "audio_alerts")

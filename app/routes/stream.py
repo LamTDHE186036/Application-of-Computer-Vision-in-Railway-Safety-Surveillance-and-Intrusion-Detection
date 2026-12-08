@@ -56,6 +56,11 @@ def delete_video():
 
 @stream_bp.route('/start_stream/<stream_type>')
 def start_stream(stream_type):
+    if stream_type not in config.stream_active:
+        return "Invalid stream type", 400
+    for k in config.stream_active:
+        if k != stream_type:
+            config.stream_active[k] = False
     config.stream_active[stream_type] = True
     config.ai_active[stream_type] = request.args.get('ai', '1') == '1'
     config.current_conf[stream_type] = float(request.args.get('conf', config.load_conf_from_file()))
@@ -63,11 +68,15 @@ def start_stream(stream_type):
 
 @stream_bp.route('/set_ai/<stream_type>')
 def set_ai(stream_type):
+    if stream_type not in config.ai_active:
+        return "Invalid stream type", 400
     config.ai_active[stream_type] = request.args.get('ai', '1') == '1'
     return "OK"
 
 @stream_bp.route('/stop_stream/<stream_type>')
 def stop_stream(stream_type):
+    if stream_type not in config.stream_active:
+        return "Invalid stream type", 400
     config.stream_active[stream_type] = False
     if stream_type == "obs":
         try:
@@ -79,6 +88,8 @@ def stop_stream(stream_type):
 
 @stream_bp.route('/video_feed/<stream_type>')
 def video_feed(stream_type):
+    if stream_type not in config.stream_active:
+        return "Invalid stream type", 400
     return Response(detector.generate_frames(stream_type), mimetype='multipart/x-mixed-replace; boundary=frame')
 
 @stream_bp.route('/get_data/<stream_type>')

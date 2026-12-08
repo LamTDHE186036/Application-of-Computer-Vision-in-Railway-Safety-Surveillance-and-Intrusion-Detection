@@ -78,8 +78,11 @@ window.addEventListener('DOMContentLoaded', async () => {
     } catch (err) {
         console.warn("Không kết nối được /get_config:", err);
     }
-    if (typeof loadCamerasList === 'function') {
-        loadCamerasList();
+    if (typeof isTabBlocked !== 'function' || !isTabBlocked()) {
+        if (typeof loadCamerasList === 'function') {
+            loadCamerasList();
+        }
+        setMode('video');
     }
     updateRoiStatusNotice();
 
@@ -94,6 +97,4 @@ window.addEventListener('DOMContentLoaded', async () => {
     } catch (err) {
         console.warn("Không kết nối được /get_events:", err);
     }
-
-    setMode('video');
 });

@@ -146,6 +146,7 @@ function resetUploadedVideoUI() {
 }
 
 function setMode(mode) {
+    if (typeof cancelROIDraw === 'function') cancelROIDraw();
     if (isMonitoring) stopMonitor();
     currentMode = mode;
 

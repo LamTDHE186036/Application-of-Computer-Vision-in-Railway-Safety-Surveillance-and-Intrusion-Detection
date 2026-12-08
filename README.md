@@ -1,6 +1,6 @@
 # Hệ Thống Giám Sát An Toàn Giao Thông Đường Sắt Và Cảnh Báo Xâm Phạm Thời Gian Thực
 
-**RailSafe CV — Phiên Bản Phát Hành: v1.3.0 (Release v1.3.0)**
+**RailSafe CV — Phiên Bản Phát Hành: v1.4.0 (Release v1.4.0)**
 
 > Hệ thống giám sát an toàn và cảnh báo xâm phạm hành lang đường ngang đường sắt thời gian thực ứng dụng thị giác máy tính sử dụng mô hình **`YOLO26m` định dạng ONNX (ONNX Runtime)** kết hợp **ByteTrack**, kiểm tra xâm nhập vùng nguy hiểm đa giác ROI bằng **Mặt nạ nhị phân (`Binary Mask Overlap`)**, hỗ trợ đồng thời **Tải video kiểm thử** và **Camera trực tiếp (Webcam / USB / OBS Virtual Camera)** với cơ chế đệm chống trễ (**Zero-Latency Capture**), hộp đen ghi hình sạch và trình phát lại bằng chứng qua lớp phủ siêu dữ liệu (**Spotlight Canvas Overlay**).
 
@@ -61,7 +61,7 @@
 - **Ghi hình sạch (Non-destructive Recording):** Video `.mp4` lưu trữ giữ nguyên khung hình gốc (chỉ có vùng ROI và timestamp), không vẽ cứng khung bounding box vào video.
 - **Đồng bộ siêu dữ liệu JSON:** Từng khung hình lưu tọa độ hộp bao chuẩn hóa, Track ID và nhãn tiếng Việt ra tệp `.json` cùng tên.
 - **Thuật toán ghép nối đa tầng (Multi-Tier Matching 4 tầng):** Khớp chính xác sự kiện trong nhật ký văn bản với tệp video tương ứng theo khoảng thời gian và Track ID trong metadata JSON.
-- **Trình phát lại Web Canvas:** Tự động tua đến trước thời điểm vi phạm 1 giây, làm tối nền ~52%, khoét sáng (`destination-out`) và vẽ viền đỏ phát sáng quanh mục tiêu; hỗ trợ chuyển đổi **Đánh dấu đối tượng / Video gốc**, tua `-5s/+5s`, tốc độ `0.5x–2x`, tải MP4 và tự động dự phòng luồng MJPEG (`/history_video_stream`).
+- **Trình phát lại Web Canvas:** Tự động tua đến trước thời điểm vi phạm 1 giây, làm tối nền ~52%, khoét sáng (`destination-out`) và vẽ viền đỏ phát sáng quanh mục tiêu; hỗ trợ chuyển đổi **Đánh dấu đối tượng / Video gốc**, tua `-5s/+5s`, tốc độ `0.5x–2x`, tải MP4 và hiển thị thông báo chờ nếu video đang trong quá trình nén chuẩn H.264.
 
 ---
 
@@ -116,13 +116,13 @@ flowchart TD
 ```text
 RailSafe-CV/
 │
-├── main.py                          # Điểm khởi chạy ứng dụng Web Flask (Single Instance Mutex, v1.3.0)
+├── main.py                          # Điểm khởi chạy ứng dụng Web Flask (Single Instance Mutex, v1.4.0)
 ├── run.bat                          # File batch khởi động nhanh 1-click trên Windows
 ├── requirements.txt                 # Danh sách thư viện phụ thuộc Python
 ├── .gitignore                       # Cấu hình loại trừ file tạm, cache và dữ liệu lớn
-├── build_release.py                 # Script tự động hóa đóng gói phát hành v1.3.0 (PyInstaller)
+├── build_release.py                 # Script tự động hóa đóng gói phát hành v1.4.0 (PyInstaller)
 ├── RailwaySafety.spec               # Kịch bản PyInstaller đóng gói tối ưu dung lượng
-├── RailwaySafety_Installer.iss      # Kịch bản Inno Setup tạo Setup_RailwaySafety_v1.3.0.exe
+├── RailwaySafety_Installer.iss      # Kịch bản Inno Setup tạo Setup_RailSafeCV_v1.4.0.exe
 ├── ffmpeg.exe                       # Công cụ mã hóa video chuẩn web H.264
 │
 ├── app/                             # Mã nguồn ứng dụng Backend (Flask Application Factory)
@@ -218,7 +218,7 @@ Giao diện người dùng thiết kế dạng Single Page Application (100% off
 # Đóng gói bằng PyInstaller kèm ONNX Runtime DirectML & mô hình YOLO26m ONNX
 python build_release.py --require-directml
 ```
-Sau đó mở `RailwaySafety_Installer.iss` bằng **Inno Setup** và bấm **Compile** để tạo bộ cài đặt 1 tệp duy nhất `Output/Setup_RailwaySafety_v1.3.0.exe`.
+Sau đó mở `RailwaySafety_Installer.iss` bằng **Inno Setup** và bấm **Compile** để tạo bộ cài đặt 1 tệp duy nhất `Output/Setup_RailSafeCV_v1.4.0.exe`.
 
 ---
 
@@ -239,7 +239,7 @@ Sau đó mở `RailwaySafety_Installer.iss` bằng **Inno Setup** và bấm **Co
 ### 8.2. Các API Endpoints chính
 - **Luồng phát & giám sát:** `GET /`, `POST /upload_video`, `POST /delete_video`, `GET /start_stream/<stream_type>`, `GET /set_ai/<stream_type>`, `GET /stop_stream/<stream_type>`, `GET /video_feed/<stream_type>`, `GET /get_data/<stream_type>`, `GET /get_events`, `GET /audio_alerts/<filename>`.
 - **Cấu hình & Camera:** `GET /get_config`, `GET /get_cameras`, `POST /set_roi`, `POST /set_train_mode`, `POST /set_settings`.
-- **Lịch sử & bằng chứng:** `GET /api/history/events?date=...`, `GET /history_video/<date>/<file>`, `GET /history_metadata/<date>/<file>`, `GET /history_video_stream`.
+- **Lịch sử & bằng chứng:** `GET /api/history/events?date=...`, `GET /history_video/<date>/<file>`, `GET /history_metadata/<date>/<file>`.
 
 ---
 
@@ -248,5 +248,5 @@ Sau đó mở `RailwaySafety_Installer.iss` bằng **Inno Setup** và bấm **Co
 - **Người thực hiện:** Group 1 (Trần Đại Lâm - Nguyễn Nhật Minh - Quản Lan Anh - Nguyễn Thái An)
 - **Giảng viên hướng dẫn:** TS.Lê Đình Huynh
 - **Đề tài:** Ứng dụng thị giác máy tính trong giám sát an toàn và cảnh báo xâm phạm đường ngang đường sắt.
-- **Phiên bản:** `v1.3.0`
+- **Phiên bản:** `v1.4.0`
 - **Kho lưu trữ mã nguồn:** [Application-of-Computer-Vision-in-Railway-Safety-Surveillance-and-Intrusion-Detection](https://github.com/LamTDHE186036/Application-of-Computer-Vision-in-Railway-Safety-Surveillance-and-Intrusion-Detection.git)

@@ -84,9 +84,30 @@ function blockCurrentTab() {
     isThisTabBlocked = true;
     stopHeartbeat();
 
-    // Dừng toàn bộ âm thanh và luồng video nếu đang chạy
+    // Dừng toàn bộ âm thanh, polling và luồng video MJPEG nếu đang chạy trên tab bị khóa
     if (typeof forceStopAlarmAudio === 'function') {
         try { forceStopAlarmAudio(); } catch (e) { }
+    }
+    if (typeof pollInterval !== 'undefined' && pollInterval) {
+        try {
+            clearInterval(pollInterval);
+            pollInterval = null;
+        } catch (e) { }
+    }
+    try {
+        const mainImg = document.getElementById('main_preview');
+        if (mainImg && mainImg.src && mainImg.src.indexOf('/video_feed/') !== -1) {
+            mainImg.src = '';
+        }
+    } catch (e) { }
+    if (typeof isVideoStreamRunning !== 'undefined') {
+        isVideoStreamRunning = false;
+    }
+    if (typeof isMonitoring !== 'undefined' && isMonitoring) {
+        isMonitoring = false;
+        if (typeof updateMonitorButtonUI === 'function') {
+            try { updateMonitorButtonUI(); } catch (e) { }
+        }
     }
 
     const overlay = document.getElementById('duplicate_tab_overlay');
@@ -104,9 +125,18 @@ function unblockCurrentTab() {
 }
 
 function claimTabControl() {
+    const wasBlocked = isThisTabBlocked;
     unblockCurrentTab();
     startHeartbeat();
     sendBroadcast('claim');
+    if (wasBlocked) {
+        if (typeof loadCamerasList === 'function') {
+            try { loadCamerasList(); } catch (e) { }
+        }
+        if (typeof setMode === 'function' && typeof currentMode !== 'undefined') {
+            try { setMode(currentMode); } catch (e) { }
+        }
+    }
 }
 
 function isTabBlocked() {

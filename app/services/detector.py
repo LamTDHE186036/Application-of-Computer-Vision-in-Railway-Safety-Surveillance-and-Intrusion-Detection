@@ -6,10 +6,85 @@ import datetime
 import os
 import json
 import re
+import threading
 from collections import deque
 
 
-# Cấu hình ONNX Runtime ưu tiên GPU (CUDA / DirectML) rồi tự động fallback sang CPU
+def _detect_dxgi_gpus():
+    """Quét danh sách GPU phần cứng qua Windows DXGI theo đúng thứ tự device_id của DirectML."""
+    if os.name != "nt":
+        return []
+    gpus = []
+    try:
+        import ctypes
+        from ctypes import wintypes, Structure, byref, c_void_p, POINTER, cast
+
+        class GUID(Structure):
+            _fields_ = [("d1", wintypes.DWORD), ("d2", wintypes.WORD), ("d3", wintypes.WORD), ("d4", wintypes.BYTE * 8)]
+
+        class ADAPTER_DESC1(Structure):
+            _fields_ = [
+                ("Description", wintypes.WCHAR * 128), ("VendorId", wintypes.UINT), ("DeviceId", wintypes.UINT),
+                ("SubSysId", wintypes.UINT), ("Revision", wintypes.UINT), ("DedicatedVRAM", ctypes.c_size_t),
+                ("DedicatedSysRAM", ctypes.c_size_t), ("SharedRAM", ctypes.c_size_t),
+                ("LuidHigh", wintypes.LONG), ("LuidLow", wintypes.DWORD), ("Flags", wintypes.UINT),
+            ]
+
+        iid = GUID(0x770AAE78, 0xF26F, 0x4DBA, (wintypes.BYTE * 8)(0xA8, 0x29, 0x25, 0x3C, 0x83, 0xD1, 0xB3, 0x87))
+        factory = c_void_p()
+        if ctypes.windll.dxgi.CreateDXGIFactory1(byref(iid), byref(factory)) != 0 or not factory:
+            return []
+
+        f_vtbl = cast(factory, POINTER(POINTER(c_void_p * 15))).contents.contents
+        release_f = ctypes.WINFUNCTYPE(wintypes.ULONG, c_void_p)(f_vtbl[2])
+        enum_adapters = ctypes.WINFUNCTYPE(ctypes.c_long, c_void_p, wintypes.UINT, POINTER(c_void_p))(f_vtbl[12])
+        idx = 0
+        try:
+            while True:
+                adapter = c_void_p()
+                if enum_adapters(factory, idx, byref(adapter)) != 0 or not adapter:
+                    break
+                a_vtbl = cast(adapter, POINTER(POINTER(c_void_p * 12))).contents.contents
+                release_a = ctypes.WINFUNCTYPE(wintypes.ULONG, c_void_p)(a_vtbl[2])
+                get_desc = ctypes.WINFUNCTYPE(ctypes.c_long, c_void_p, POINTER(ADAPTER_DESC1))(a_vtbl[10])
+                desc = ADAPTER_DESC1()
+                if get_desc(adapter, byref(desc)) == 0 and not (desc.Flags & 2):  # Bỏ qua Software Render Driver
+                    vram_mb = int(desc.DedicatedVRAM // (1024 * 1024))
+                    shared_mb = int(desc.SharedRAM // (1024 * 1024))
+                    vendor = int(desc.VendorId)
+                    is_discrete = (
+                        vendor == 0x10DE                                # Mọi GPU rời NVIDIA (GTX/RTX/Quadro...)
+                        or (vendor == 0x1002 and vram_mb >= 1024)       # GPU rời AMD Radeon RX (>= 1GB VRAM)
+                        or (vendor == 0x8086 and vram_mb >= 2048)       # GPU rời Intel Arc (>= 2GB VRAM)
+                    )
+                    gpus.append({"device_id": idx, "name": desc.Description.strip(), "vendor_id": vendor,
+                                 "vram_mb": vram_mb, "shared_mb": shared_mb, "is_discrete": is_discrete})
+                release_a(adapter)
+                idx += 1
+        finally:
+            release_f(factory)
+    except Exception:
+        pass
+    return gpus
+
+
+def _select_dml_gpu():
+    """Chọn GPU rời mạnh nhất (ưu tiên NVIDIA/AMD/Intel Arc theo VRAM), nếu không có thì chọn iGPU tốt nhất."""
+    gpus = _detect_dxgi_gpus()
+    if not gpus:
+        return {"device_id": 0, "name": "DirectML Default", "vram_mb": 0, "is_discrete": False}
+    discrete = [g for g in gpus if g["is_discrete"]]
+    if discrete:
+        discrete.sort(key=lambda g: (g["vram_mb"], 1 if g["vendor_id"] == 0x10DE else 0), reverse=True)
+        return discrete[0]
+    gpus.sort(key=lambda g: (g["vram_mb"], g["shared_mb"]), reverse=True)
+    return gpus[0]
+
+
+_DML_GPU_INFO = _select_dml_gpu()
+
+
+# Cấu hình ONNX Runtime ưu tiên GPU rời (CUDA / DirectML đúng device_id) rồi tự động fallback sang CPU
 try:
     from ultralytics.nn.backends import onnx as _ultralytics_onnx_backend
     import torch as _torch
@@ -31,15 +106,21 @@ try:
 
         if "CUDAExecutionProvider" in available:
             providers = ["CUDAExecutionProvider", "CPUExecutionProvider"]
+            self.session = onnxruntime.InferenceSession(str(weight), sess_options, providers=providers)
         elif "DmlExecutionProvider" in available:
             sess_options.enable_mem_pattern = False
             sess_options.execution_mode = onnxruntime.ExecutionMode.ORT_SEQUENTIAL
-            providers = ["DmlExecutionProvider", "CPUExecutionProvider"]
             self.device = _torch.device("cpu")
+            try:
+                providers = [("DmlExecutionProvider", {"device_id": _DML_GPU_INFO["device_id"]}), "CPUExecutionProvider"]
+                self.session = onnxruntime.InferenceSession(str(weight), sess_options, providers=providers)
+            except Exception:
+                providers = ["DmlExecutionProvider", "CPUExecutionProvider"]
+                self.session = onnxruntime.InferenceSession(str(weight), sess_options, providers=providers)
         else:
             providers = ["CPUExecutionProvider"]
+            self.session = onnxruntime.InferenceSession(str(weight), sess_options, providers=providers)
 
-        self.session = onnxruntime.InferenceSession(str(weight), sess_options, providers=providers)
         self.output_names = [x.name for x in self.session.get_outputs()]
         self.dynamic = isinstance(self.session.get_outputs()[0].shape[0], str)
         self.fp16 = "float16" in self.session.get_inputs()[0].type
@@ -101,6 +182,9 @@ def load_yolo_model():
     print("[*] Mô hình AI : YOLO26m (ONNX)")
     print(f"[*] Đường dẫn  : {onnx_path}")
     print(f"[*] ONNX RT    : {', '.join(active_providers) if active_providers else 'ONNX Runtime'}")
+    if "DmlExecutionProvider" in active_providers:
+        gpu_kind = "GPU Rời" if _DML_GPU_INFO.get("is_discrete") else "iGPU"
+        print(f"[*] Thiết bị   : {_DML_GPU_INFO['name']} ({_DML_GPU_INFO['vram_mb']} MB VRAM | {gpu_kind} | device_id={_DML_GPU_INFO['device_id']})")
     print("=" * 70)
 
     return model_instance
@@ -149,6 +233,7 @@ pre_roll_buffer = deque() # Bộ đệm xoay vòng lưu trước sự kiện
 pre_roll_meta = deque()   # Bộ đệm xoay vòng lưu metadata trước sự kiện
 pre_roll_times = deque()  # Mốc thời gian thực của từng khung hình trong pre_roll_buffer
 current_recording_meta = []         # Danh sách metadata các khung hình của clip đang ghi
+_generator_busy_lock = threading.Lock()  # Đảm bảo luồng stream cũ dọn dẹp xong trước khi luồng mới chạy
 
 def save_recording_metadata(final_video_path, fps, meta_frames):
     """Lưu metadata khung hình (tọa độ bbox chuẩn hóa, track_id, trạng thái vi phạm) ra file .json đồng bộ"""
@@ -582,142 +667,156 @@ def reset_tracker():
 
 def generate_frames(stream_type):
     global pre_roll_buffer, pre_roll_meta, pre_roll_times
-    cap = None
-    if stream_type == "obs":
-        obs_idx = find_obs_camera_index(config.obs_cam)
-        print(f"[*] Đang khởi động camera Live Stream (Index {obs_idx})...")
-        live_camera.start(obs_idx)
-        fps = live_camera.fps
-    else:
-        cap = cv2.VideoCapture(config.TEMP_VIDEO_PATH)
-        fps = cap.get(cv2.CAP_PROP_FPS)
 
-    if fps is None or np.isnan(fps) or fps <= 0 or fps > 120:
-        fps = 30.0
-    delay = 1.0 / fps
+    with config.stream_lock:
+        config.stream_gen_id[stream_type] = config.stream_gen_id.get(stream_type, 0) + 1
+        my_gen_id = config.stream_gen_id[stream_type]
 
-    # Đặt kích thước buffer cho pre-roll (3 giây)
-    max_buf = max(30, int(fps * PRE_ROLL_SECONDS))
-    pre_roll_buffer = deque(maxlen=max_buf)
-    pre_roll_meta = deque(maxlen=max_buf)
-    pre_roll_times = deque(maxlen=max_buf)
-    current_recording_meta.clear()
-    
-    frame_idx = 0
-    base_video_datetime = datetime.datetime.now()
-    current_dt = base_video_datetime
+    with _generator_busy_lock:
+        if not config.stream_active.get(stream_type) or config.stream_gen_id.get(stream_type) != my_gen_id:
+            return
 
-    reset_tracker()
-    tracker_cfg = _resolve_tracker_cfg()
+        cap = None
+        if stream_type == "obs":
+            obs_idx = find_obs_camera_index(config.obs_cam)
+            print(f"[*] Đang khởi động camera Live Stream (Index {obs_idx})...")
+            live_camera.start(obs_idx)
+            fps = live_camera.fps
+        else:
+            cap = cv2.VideoCapture(config.TEMP_VIDEO_PATH)
+            fps = cap.get(cv2.CAP_PROP_FPS)
 
-    camera_retry = 0
-    try:
-        while config.stream_active[stream_type]:
-            start_time = time.time()
-            if stream_type == "obs":
-                ret, frame = live_camera.read()
-                if not ret or frame is None:
-                    camera_retry += 1
-                    if camera_retry < 60 and config.stream_active[stream_type]:
-                        time.sleep(0.02)
-                        continue
-                    break
-                camera_retry = 0
-            else:
-                if cap is None or not cap.isOpened():
-                    break
-                ret, frame = cap.read()
-                if not ret or frame is None:
-                    # Video kết thúc -> Tự động phát lặp lại vô tận từ đầu tệp
-                    try:
-                        cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
-                    except Exception:
-                        pass
-                    reset_tracker()
-                    cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
+        if fps is None or np.isnan(fps) or fps <= 0 or fps > 120:
+            fps = 30.0
+        delay = 1.0 / fps
+
+        # Đặt kích thước buffer cho pre-roll (3 giây)
+        max_buf = max(30, int(fps * PRE_ROLL_SECONDS))
+        pre_roll_buffer = deque(maxlen=max_buf)
+        pre_roll_meta = deque(maxlen=max_buf)
+        pre_roll_times = deque(maxlen=max_buf)
+        current_recording_meta.clear()
+
+        frame_idx = 0
+        base_video_datetime = datetime.datetime.now()
+        current_dt = base_video_datetime
+
+        reset_tracker()
+        tracker_cfg = _resolve_tracker_cfg()
+
+        camera_retry = 0
+        try:
+            while config.stream_active.get(stream_type) and config.stream_gen_id.get(stream_type) == my_gen_id:
+                start_time = time.time()
+                if stream_type == "obs":
+                    ret, frame = live_camera.read()
+                    if not ret or frame is None:
+                        camera_retry += 1
+                        if camera_retry < 60 and config.stream_active.get(stream_type) and config.stream_gen_id.get(stream_type) == my_gen_id:
+                            time.sleep(0.02)
+                            continue
+                        break
+                    camera_retry = 0
+                else:
+                    if cap is None or not cap.isOpened():
+                        break
                     ret, frame = cap.read()
                     if not ret or frame is None:
+                        # Video kết thúc -> Tự động phát lặp lại vô tận từ đầu tệp
                         try:
-                            cap.release()
-                            cap = cv2.VideoCapture(config.TEMP_VIDEO_PATH)
-                            ret, frame = cap.read()
+                            cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
                         except Exception:
                             pass
+                        reset_tracker()
+                        cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
+                        ret, frame = cap.read()
+                        if not ret or frame is None:
+                            try:
+                                cap.release()
+                                cap = cv2.VideoCapture(config.TEMP_VIDEO_PATH)
+                                ret, frame = cap.read()
+                            except Exception:
+                                pass
 
-                    if not ret or frame is None:
-                        time.sleep(0.05)
-                        continue
+                        if not ret or frame is None:
+                            time.sleep(0.05)
+                            continue
 
-                    frame_idx = 0
-                    base_video_datetime = datetime.datetime.now()
+                        frame_idx = 0
+                        base_video_datetime = datetime.datetime.now()
 
-            frame_idx += 1
-            if stream_type == "video":
-                video_time_sec = frame_idx / fps
-                current_time = video_time_sec
-                current_dt = base_video_datetime + datetime.timedelta(seconds=video_time_sec)
-            else:
-                current_time = time.time()
-                current_dt = datetime.datetime.now()
+                frame_idx += 1
+                if stream_type == "video":
+                    video_time_sec = frame_idx / fps
+                    current_time = video_time_sec
+                    current_dt = base_video_datetime + datetime.timedelta(seconds=video_time_sec)
+                else:
+                    current_time = time.time()
+                    current_dt = datetime.datetime.now()
 
-            if config.ai_active[stream_type]:
-                if not config.roi_polygon or len(config.roi_polygon) < 3:
-                    config.ai_active[stream_type] = False
+                if config.ai_active[stream_type]:
+                    if not config.roi_polygon or len(config.roi_polygon) < 3:
+                        config.ai_active[stream_type] = False
+                        if is_recording:
+                            try:
+                                cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
+                            except Exception:
+                                pass
+                        res_img = frame
+                        config.latest_data[stream_type]["alarm"] = False
+                    else:
+                        conf = config.current_conf[stream_type]
+                        low_conf = sync_tracker_thresholds(model, conf)
+                        try:
+                            results = model.track(
+                                source=frame, conf=low_conf, imgsz=640,
+                                device="cpu", verbose=False, persist=True,
+                                tracker=tracker_cfg
+                            )
+                        except Exception as e_track:
+                            print(f"[!] Lỗi theo dõi đối tượng AI (tracker): {e_track}")
+                            results = None
+
+                        try:
+                            res_img, has_danger = process_and_draw(
+                                frame, results, fps, stream_type=stream_type,
+                                current_time=current_time, current_dt=current_dt, base_video_datetime=base_video_datetime
+                            )
+                            config.latest_data[stream_type]["alarm"] = has_danger
+                        except Exception as e_proc:
+                            print(f"[!] Cảnh báo lỗi xử lý AI (đã cách ly an toàn): {e_proc}")
+                            res_img = draw_roi(frame.copy())
+                            cv2.putText(res_img, f"{current_dt.strftime('%d-%m-%Y %H:%M:%S')}", (15, 35), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2, cv2.LINE_AA)
+                            config.latest_data[stream_type]["alarm"] = False
+                else:
                     if is_recording:
                         try:
                             cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
                         except Exception:
                             pass
-                    res_img = frame
+                    res_img = draw_roi(frame.copy())
+                    cv2.putText(res_img, f"{current_dt.strftime('%d-%m-%Y %H:%M:%S')}", (15, 35), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2, cv2.LINE_AA)
                     config.latest_data[stream_type]["alarm"] = False
-                else:
-                    conf = config.current_conf[stream_type]
-                    low_conf = sync_tracker_thresholds(model, conf)
-                    try:
-                        results = model.track(
-                            source=frame, conf=low_conf, imgsz=640,
-                            device="cpu", verbose=False, persist=True,
-                            tracker=tracker_cfg
-                        )
-                    except Exception as e_track:
-                        print(f"[!] Lỗi theo dõi đối tượng AI (tracker): {e_track}")
-                        results = None
 
-                    try:
-                        res_img, has_danger = process_and_draw(
-                            frame, results, fps, stream_type=stream_type,
-                            current_time=current_time, current_dt=current_dt, base_video_datetime=base_video_datetime
-                        )
-                        config.latest_data[stream_type]["alarm"] = has_danger
-                    except Exception as e_proc:
-                        print(f"[!] Cảnh báo lỗi xử lý AI (đã cách ly an toàn): {e_proc}")
-                        res_img = draw_roi(frame.copy())
-                        cv2.putText(res_img, f"{current_dt.strftime('%d-%m-%Y %H:%M:%S')}", (15, 35), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2, cv2.LINE_AA)
-                        config.latest_data[stream_type]["alarm"] = False
-            else:
-                if is_recording:
-                    try:
-                        cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
-                    except Exception:
-                        pass
-                res_img = draw_roi(frame.copy())
-                cv2.putText(res_img, f"{current_dt.strftime('%d-%m-%Y %H:%M:%S')}", (15, 35), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2, cv2.LINE_AA)
-                config.latest_data[stream_type]["alarm"] = False
+                ret_enc, buffer = cv2.imencode('.jpg', res_img, [int(cv2.IMWRITE_JPEG_QUALITY), 80])
+                if ret_enc:
+                    frame_bytes = buffer.tobytes()
+                    yield (b'--frame\r\n' b'Content-Type: image/jpeg\r\n\r\n' + frame_bytes + b'\r\n')
 
-            ret_enc, buffer = cv2.imencode('.jpg', res_img, [int(cv2.IMWRITE_JPEG_QUALITY), 80])
-            if ret_enc:
-                frame_bytes = buffer.tobytes()
-                yield (b'--frame\r\n' b'Content-Type: image/jpeg\r\n\r\n' + frame_bytes + b'\r\n')
+                elapsed = time.time() - start_time
+                if elapsed < delay:
+                    time.sleep(delay - elapsed)
 
-            elapsed = time.time() - start_time
-            if elapsed < delay:
-                time.sleep(delay - elapsed)
-
-    finally:
-        if stream_type == "obs":
-            live_camera.stop()
-        elif cap:
-            cap.release()
-        cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
-        reset_tracker()
-        config.latest_data[stream_type]["alarm"] = False
+        finally:
+            if stream_type == "obs":
+                # Không đóng phần cứng camera nếu đã có phiên Live View mới (ví dụ bấm F5) tiếp quản
+                is_superseded_by_new_live = (
+                    config.stream_active.get("obs") and config.stream_gen_id.get("obs") != my_gen_id
+                )
+                if not is_superseded_by_new_live:
+                    live_camera.stop()
+            elif cap:
+                cap.release()
+            cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
+            reset_tracker()
+            config.latest_data[stream_type]["alarm"] = False

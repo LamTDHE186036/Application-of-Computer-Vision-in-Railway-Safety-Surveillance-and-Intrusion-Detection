@@ -438,7 +438,6 @@ function playHistoryEvent(idx) {
     const playerBadge = document.getElementById('history_player_badge');
     const placeholder = document.getElementById('history_player_placeholder');
     const videoEl = document.getElementById('history_video_element');
-    const streamImg = document.getElementById('history_stream_fallback');
     const metaEvent = document.getElementById('history_meta_event');
     const metaFile = document.getElementById('history_meta_file');
     const slider = document.getElementById('history_timeline_slider');
@@ -449,7 +448,6 @@ function playHistoryEvent(idx) {
     if (playerTitle) playerTitle.innerText = `${ev.object_name} vi phạm [${timeRange}]`;
     if (metaEvent) metaEvent.innerText = `Sự kiện: ${ev.object_name} (ID ${ev.track_id}) - ${ev.desc} lúc ${timeRange}`;
 
-    stopFallbackTimer();
     isUserSeeking = false;
 
     // Tính offset thời điểm đối tượng vi phạm (lùi 1 giây để người dùng thấy khoảnh khắc xe áp sát ROI)
@@ -464,10 +462,6 @@ function playHistoryEvent(idx) {
         currentVideoUrl = ev.video_url;
 
         if (placeholder) placeholder.style.display = 'none';
-        if (streamImg) {
-            streamImg.style.display = 'none';
-            streamImg.src = '';
-        }
 
         const knownDur = ev.video_duration || 0;
         if (slider) {
@@ -487,7 +481,7 @@ function playHistoryEvent(idx) {
                 }
             } else {
                 pendingSeekTime = seekTarget;
-                videoEl.src = ev.video_url;
+                videoEl.src = `${ev.video_url}?t=${Date.now()}`;
                 videoEl.playbackRate = currentVideoSpeed;
                 videoEl.load();
                 videoEl.play().catch(err => {
@@ -527,10 +521,6 @@ function playHistoryEvent(idx) {
             videoEl.style.display = 'none';
             videoEl.src = '';
         }
-        if (streamImg) {
-            streamImg.style.display = 'none';
-            streamImg.src = '';
-        }
         if (placeholder) {
             placeholder.style.display = 'flex';
             placeholder.querySelector('h3').innerText = "Không có video cho sự kiện này";
@@ -544,93 +534,38 @@ function playHistoryEvent(idx) {
     }
 }
 
-// ===== XỬ LÝ CHẾ ĐỘ PHÁT STREAM DỰ PHÒNG (MJPEG STREAM FALLBACK) =====
-let fallbackTimer = null;
-let currentFallbackSec = 0;
-let fallbackIsPlaying = false;
-
-function triggerFallbackPlayback(reason) {
+// ===== THÔNG BÁO KHI VIDEO ĐANG TRONG QUÁ TRÌNH NÉN CHUẨN H.264 =====
+function showVideoProcessingNotice() {
     const videoEl = document.getElementById('history_video_element');
     if (!videoEl || !videoEl.src || videoEl.src === window.location.href) {
         return;
     }
 
-    const ev = filteredHistoryEvents[selectedEventIndex];
-    if (!ev || !ev.video_file) return;
-
-    console.warn("Tự động chuyển sang luồng stream mjpeg dự phòng:", reason);
-    const streamImg = document.getElementById('history_stream_fallback');
+    const placeholder = document.getElementById('history_player_placeholder');
     const playerBadge = document.getElementById('history_player_badge');
-    const slider = document.getElementById('history_timeline_slider');
-    const totalEl = document.getElementById('history_time_total');
 
-    videoEl.style.display = 'none';
     videoEl.pause();
+    videoEl.style.display = 'none';
+    stopSpotlight();
+    showSpotlightControls(false);
+    // Đặt rỗng để lần bấm lại vào sự kiện sẽ tải lại bản H.264 mới nén xong
+    currentVideoUrl = '';
 
-    const duration = ev.video_duration || 30;
-    if (slider) slider.max = duration;
-    if (totalEl) totalEl.innerText = formatTimeMMSS(duration);
-
-    if (streamImg) {
-        streamImg.style.display = 'block';
-        const startSec = slider ? parseFloat(slider.value) || 0 : 0;
-        startFallbackPlayback(startSec);
+    if (placeholder) {
+        placeholder.style.display = 'flex';
+        const h3 = placeholder.querySelector('h3');
+        const p = placeholder.querySelector('p');
+        if (h3) h3.innerText = "Video đang được xử lý chuẩn hóa";
+        if (p) p.innerText = "Hệ thống đang chuyển đổi video sang chuẩn web H.264, vui lòng chọn lại sự kiện sau vài giây.";
     }
     if (playerBadge) {
-        playerBadge.innerText = "PHÁT DẠNG LUỒNG ẢNH";
-        playerBadge.className = "status-badge live";
+        playerBadge.innerText = "ĐANG XỬ LÝ VIDEO";
+        playerBadge.className = "status-badge";
     }
 }
 
-function onVideoPlaybackError(e) {
-    const videoEl = document.getElementById('history_video_element');
-    if (!videoEl || !videoEl.src || videoEl.src === window.location.href) {
-        return;
-    }
-    triggerFallbackPlayback(videoEl.error ? `Lỗi HTML5 Video (${videoEl.error.code})` : e);
-}
-
-function startFallbackPlayback(startSec) {
-    const ev = filteredHistoryEvents[selectedEventIndex];
-    if (!ev || !ev.video_file) return;
-
-    currentFallbackSec = startSec;
-    fallbackIsPlaying = true;
-    const streamImg = document.getElementById('history_stream_fallback');
-    if (streamImg) {
-        streamImg.src = `/history_video_stream?date=${encodeURIComponent(ev.date)}&file=${encodeURIComponent(ev.video_file)}&start_sec=${startSec}&t=${Date.now()}`;
-    }
-
-    const playIcon = document.getElementById('icon_history_play');
-    if (playIcon) {
-        playIcon.innerHTML = '<rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect>';
-    }
-
-    stopFallbackTimer();
-    const maxDur = ev.video_duration || 60;
-    fallbackTimer = setInterval(() => {
-        if (!isUserSeeking && fallbackIsPlaying) {
-            currentFallbackSec += 1;
-            if (currentFallbackSec >= maxDur) {
-                currentFallbackSec = maxDur;
-                stopFallbackTimer();
-                fallbackIsPlaying = false;
-                if (playIcon) playIcon.innerHTML = '<polygon points="5 3 19 12 5 21 5 3"></polygon>';
-            }
-            const slider = document.getElementById('history_timeline_slider');
-            const curEl = document.getElementById('history_time_current');
-            if (slider) slider.value = currentFallbackSec;
-            if (curEl) curEl.innerText = formatTimeMMSS(currentFallbackSec);
-        }
-    }, 1000);
-}
-
-function stopFallbackTimer() {
-    if (fallbackTimer) {
-        clearInterval(fallbackTimer);
-        fallbackTimer = null;
-    }
-    fallbackIsPlaying = false;
+function onVideoPlaybackError() {
+    showVideoProcessingNotice();
 }
 
 function setVideoSpeed(spd) {
@@ -676,7 +611,6 @@ function onHistoryTimelineInput(val) {
 function onHistoryTimelineChange(val) {
     const targetSec = parseFloat(val);
     const videoEl = document.getElementById('history_video_element');
-    const streamImg = document.getElementById('history_stream_fallback');
     const curEl = document.getElementById('history_time_current');
 
     if (curEl) curEl.innerText = formatTimeMMSS(targetSec);
@@ -686,8 +620,6 @@ function onHistoryTimelineChange(val) {
         if (videoEl.paused) {
             videoEl.play().catch(() => {});
         }
-    } else if (streamImg && streamImg.style.display !== 'none') {
-        startFallbackPlayback(targetSec);
     }
     isUserSeeking = false;
 }
@@ -704,24 +636,12 @@ function seekRelative(deltaSeconds) {
 
 function toggleHistoryVideoPlay() {
     const videoEl = document.getElementById('history_video_element');
-    const streamImg = document.getElementById('history_stream_fallback');
 
     if (videoEl && videoEl.style.display !== 'none' && videoEl.src) {
         if (videoEl.paused) {
             videoEl.play();
         } else {
             videoEl.pause();
-        }
-    } else if (streamImg && streamImg.style.display !== 'none') {
-        const slider = document.getElementById('history_timeline_slider');
-        const icon = document.getElementById('icon_history_play');
-        if (fallbackIsPlaying) {
-            stopFallbackTimer();
-            streamImg.src = '';
-            if (icon) icon.innerHTML = '<polygon points="5 3 19 12 5 21 5 3"></polygon>';
-        } else {
-            const startSec = slider ? parseFloat(slider.value) : 0;
-            startFallbackPlayback(startSec);
         }
     }
 }
@@ -751,12 +671,9 @@ function initTimelineListeners() {
     });
 
     videoEl.addEventListener('loadeddata', () => {
-        // Tự động kiểm tra xem Chrome có thực sự giải mã được khung hình video hay không.
-        // Khi gặp video FourCC mp4v thô, Chrome không báo error nhưng videoWidth = 0.
-        // Ngay lập tức kích hoạt luồng MJPEG Stream để người dùng xem mượt mà, không bao giờ bị trắng màn hình!
+        // Nếu file vẫn đang ở dạng mp4v thô chưa nén xong sang H.264 (videoWidth=0), hiện thông báo chờ
         if (videoEl.videoWidth === 0 && videoEl.videoHeight === 0 && videoEl.duration > 0) {
-            console.warn("Video có thời lượng nhưng trình duyệt không có bộ giải mã hình ảnh (videoWidth=0), chuyển sang fallback stream.");
-            triggerFallbackPlayback("Codec không tương thích với trình duyệt (videoWidth=0)");
+            showVideoProcessingNotice();
         }
     });
 

@@ -1,6 +1,7 @@
 import os
 import json
 import sys
+import threading
 
 # Xác định thư mục ứng dụng động:
 # - Khi đóng gói bằng PyInstaller (sys.frozen = True):
@@ -116,6 +117,8 @@ latest_data = {
     "video": {"alarm": False}
 }
 stream_active = {"obs": False, "video": False}
+stream_gen_id = {"obs": 0, "video": 0}
+stream_lock = threading.Lock()
 ai_active = {"obs": False, "video": False} 
 current_conf = {
     "obs": initial_conf,

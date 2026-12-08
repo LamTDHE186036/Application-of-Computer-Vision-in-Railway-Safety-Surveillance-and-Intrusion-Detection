@@ -8,7 +8,7 @@ const displayCtx = displayCanvas ? displayCanvas.getContext('2d') : null;
 function resizeCanvas() {
     const mainImg = document.getElementById('main_preview');
     const camContainer = document.getElementById('cam_container');
-    if (mainImg && mainImg.src && mainImg.clientWidth > 0 && mainImg.clientHeight > 0) {
+    if (mainImg && mainImg.src && mainImg.naturalWidth > 0 && mainImg.clientWidth > 0 && mainImg.clientHeight > 0) {
         const imgRect = mainImg.getBoundingClientRect();
         const containerRect = camContainer.getBoundingClientRect();
         const w = imgRect.width;
@@ -76,7 +76,33 @@ function updateRoiStatusNotice() {
     }
 }
 
+function hasActiveMediaSourceForROI() {
+    const mainImg = document.getElementById('main_preview');
+    if (!mainImg || !mainImg.naturalWidth || !mainImg.naturalHeight) return false;
+    if (currentMode === 'live') {
+        return !!(mainImg.src && mainImg.src.indexOf('/video_feed/obs') !== -1);
+    }
+    return (typeof hasUploadedVideoFile === 'function') && hasUploadedVideoFile();
+}
+
+function cancelROIDraw() {
+    if (!isDrawingPolygon) return;
+    isDrawingPolygon = false;
+    roiPoints = [];
+    if (canvas) canvas.style.display = 'none';
+    updateRoiPointCount();
+}
+
 function enableROIDraw() {
+    if (!hasActiveMediaSourceForROI()) {
+        if (currentMode === 'live') {
+            alert("Chưa có tín hiệu từ camera Live View. Vui lòng đợi hình ảnh hiển thị trước khi vẽ vùng nguy hiểm!");
+        } else {
+            alert("Vui lòng chọn nguồn giám sát trước khi vẽ vùng nguy hiểm!");
+        }
+        return;
+    }
+
     canvas.style.display = 'block';
     resizeCanvas();
     roiPoints = [...savedRoiPoints];
