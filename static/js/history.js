@@ -307,7 +307,8 @@ function findMetadataFrame(curTime) {
         }
     }
 
-    if (minDiff <= 0.35) {
+    const maxAllowedDiff = Math.max(0.35, 1.0 / fps);
+    if (minDiff <= maxAllowedDiff) {
         return frames[bestIdx];
     }
     return null;

@@ -123,6 +123,28 @@ function toggleMonitor() {
     }
 }
 
+function hasUploadedVideoFile() {
+    const input = document.getElementById('input_video');
+    return Boolean(input && input.files && input.files[0]);
+}
+
+function resetUploadedVideoUI() {
+    const input = document.getElementById('input_video');
+    if (input) input.value = "";
+
+    const thumb = document.getElementById('thumb_video');
+    if (thumb) {
+        thumb.src = "";
+        thumb.style.display = 'none';
+    }
+
+    const zone = document.getElementById('zone_video');
+    if (zone) zone.classList.remove('has-file');
+
+    const statusText = document.getElementById('vid_status_text');
+    if (statusText) statusText.innerText = "Kéo thả hoặc tải video lên";
+}
+
 function setMode(mode) {
     if (isMonitoring) stopMonitor();
     currentMode = mode;
@@ -141,7 +163,10 @@ function setMode(mode) {
     const statusBadge = document.getElementById('media_status_badge');
 
     if (mode === 'live') {
+        // Chuyển sang Live View: xóa sạch toàn bộ trạng thái & tệp ở tab Tải video
         isVideoStreamRunning = false;
+        clearInterval(pollInterval);
+        resetUploadedVideoUI();
         fetch('/stop_stream/video').then(() => {
             setTimeout(() => fetch('/delete_video', { method: 'POST' }), 500);
         }).catch(() => {});
@@ -163,20 +188,26 @@ function setMode(mode) {
             loadCamerasList();
         }
     } else if (mode === 'video') {
+        clearInterval(pollInterval);
         if (mediaTitle) mediaTitle.innerText = "Video giám sát AI";
-        if (statusBadge) {
-            statusBadge.innerText = "VIDEO SẴN SÀNG";
-            statusBadge.className = "status-badge";
-        }
         fetch('/stop_stream/obs').catch(() => {});
 
         const mainImg = document.getElementById('main_preview');
         const thumb = document.getElementById('thumb_video');
-        if (thumb && thumb.src && thumb.src.startsWith('data:image')) {
+        if (hasUploadedVideoFile() && thumb && thumb.src && thumb.src.startsWith('data:image')) {
+            if (statusBadge) {
+                statusBadge.innerText = "VIDEO SẴN SÀNG";
+                statusBadge.className = "status-badge";
+            }
             mainImg.src = thumb.src;
             hideMediaPlaceholder(true);
             setTimeout(drawSavedRoiOnDisplay, 100);
         } else {
+            resetUploadedVideoUI();
+            if (statusBadge) {
+                statusBadge.innerText = "CHỜ NGUỒN PHÁT";
+                statusBadge.className = "status-badge";
+            }
             mainImg.src = "";
             clearDisplayRoiCanvas();
             hideMediaPlaceholder(false);
@@ -242,6 +273,12 @@ async function uploadVideoPreview(event) {
             event.target.closest('.upload-zone').classList.add('has-file');
             if (statusText) statusText.innerText = file.name;
 
+            const badge = document.getElementById('media_status_badge');
+            if (badge && !isMonitoring) {
+                badge.innerText = "VIDEO SẴN SÀNG";
+                badge.className = "status-badge";
+            }
+
             hideMediaPlaceholder(true);
             setTimeout(drawSavedRoiOnDisplay, 100);
         } else {
@@ -262,23 +299,10 @@ function clearMedia(event) {
         event.preventDefault();
         event.stopPropagation();
     }
-    const input = document.getElementById('input_video');
-    if (input) input.value = "";
+    resetUploadedVideoUI();
 
     const mainImg = document.getElementById('main_preview');
-    mainImg.src = "";
-
-    const thumb = document.getElementById('thumb_video');
-    if (thumb) {
-        thumb.src = "";
-        thumb.style.display = 'none';
-    }
-
-    const zone = document.getElementById('zone_video');
-    if (zone) zone.classList.remove('has-file');
-
-    const statusText = document.getElementById('vid_status_text');
-    if (statusText) statusText.innerText = "Kéo thả hoặc tải video lên";
+    if (mainImg) mainImg.src = "";
 
     updateAlarmUI(false);
     if (isMonitoring) stopMonitor();
@@ -286,6 +310,12 @@ function clearMedia(event) {
     clearInterval(pollInterval);
     clearDisplayRoiCanvas();
     hideMediaPlaceholder(false);
+
+    const badge = document.getElementById('media_status_badge');
+    if (badge && currentMode === 'video') {
+        badge.innerText = "CHỜ NGUỒN PHÁT";
+        badge.className = "status-badge";
+    }
 
     fetch('/stop_stream/video').then(() => {
         setTimeout(() => fetch('/delete_video', { method: 'POST' }), 500);
@@ -373,8 +403,13 @@ function stopMonitor() {
 
     const badge = document.getElementById('media_status_badge');
     if (badge) {
-        badge.innerText = currentMode === 'video' ? "VIDEO SẴN SÀNG" : "CAMERA SẴN SÀNG";
-        badge.className = currentMode === 'video' ? "status-badge" : "status-badge live";
+        if (currentMode === 'video') {
+            badge.innerText = hasUploadedVideoFile() ? "VIDEO SẴN SÀNG" : "CHỜ NGUỒN PHÁT";
+            badge.className = "status-badge";
+        } else {
+            badge.innerText = "CAMERA SẴN SÀNG";
+            badge.className = "status-badge live";
+        }
     }
 
     setTimeout(async () => {

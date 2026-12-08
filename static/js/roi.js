@@ -113,7 +113,8 @@ function clearROI() {
 
     const badge = document.getElementById('media_status_badge');
     if (badge) {
-        badge.innerText = currentMode === 'live' ? "CAMERA SẴN SÀNG" : "VIDEO SẴN SÀNG";
+        const videoReady = (typeof hasUploadedVideoFile === 'function') && hasUploadedVideoFile();
+        badge.innerText = currentMode === 'live' ? "CAMERA SẴN SÀNG" : (videoReady ? "VIDEO SẴN SÀNG" : "CHỜ NGUỒN PHÁT");
         badge.className = currentMode === 'live' ? "status-badge live" : "status-badge";
     }
 
@@ -223,7 +224,8 @@ function saveROI() {
 
     const badge = document.getElementById('media_status_badge');
     if (badge) {
-        badge.innerText = isMonitoring ? "ĐANG GIÁM SÁT AI" : (currentMode === 'live' ? "CAMERA SẴN SÀNG" : "VIDEO SẴN SÀNG");
+        const videoReady = (typeof hasUploadedVideoFile === 'function') && hasUploadedVideoFile();
+        badge.innerText = isMonitoring ? "ĐANG GIÁM SÁT AI" : (currentMode === 'live' ? "CAMERA SẴN SÀNG" : (videoReady ? "VIDEO SẴN SÀNG" : "CHỜ NGUỒN PHÁT"));
         badge.className = (isMonitoring || currentMode === 'live') ? "status-badge live" : "status-badge";
     }
 

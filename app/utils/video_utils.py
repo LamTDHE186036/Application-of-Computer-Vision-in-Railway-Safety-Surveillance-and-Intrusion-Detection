@@ -80,7 +80,7 @@ def safe_rename_with_retry(src, dst, max_retries=10, delay=0.05):
         print(f"[!] Không thể đổi tên file '{os.path.basename(src)}' sang '{os.path.basename(dst)}': {e}")
         return False
 
-def _process_single_video(video_path):
+def _process_single_video(video_path, source_fps=None, target_fps=None):
     if not os.path.exists(video_path):
         return
 
@@ -90,12 +90,19 @@ def _process_single_video(video_path):
         return
 
     tmp_converted = video_path + ".h264.mp4"
-    cmd = [
-        ffmpeg_bin, '-y', '-i', video_path,
+    cmd = [ffmpeg_bin, '-y', '-i', video_path]
+    if source_fps and target_fps and source_fps > 0 and target_fps > 0:
+        speed_factor = float(source_fps) / float(target_fps)
+        # Chỉ cân chỉnh tốc độ khi FPS thực tế lệch > 5% so với tốc độ ghi
+        if abs(speed_factor - 1.0) > 0.05:
+            out_fps = max(15, min(30, int(round(target_fps))))
+            cmd.extend(['-filter:v', f'setpts={speed_factor:.6f}*PTS', '-r', str(out_fps)])
+    cmd.extend([
         '-c:v', 'libx264', '-preset', 'ultrafast',
+        '-pix_fmt', 'yuv420p',
         '-movflags', '+faststart',
         tmp_converted
-    ]
+    ])
 
     creation_flags = 0
     if sys.platform.startswith('win'):
@@ -141,7 +148,7 @@ def _video_worker_loop():
     global _is_converting
     while True:
         try:
-            video_path = _video_queue.get(timeout=1.0)
+            job = _video_queue.get(timeout=1.0)
         except queue.Empty:
             if _stop_worker_signal:
                 break
@@ -149,7 +156,11 @@ def _video_worker_loop():
 
         _is_converting = True
         try:
-            _process_single_video(video_path)
+            if isinstance(job, tuple):
+                video_path, source_fps, target_fps = job
+            else:
+                video_path, source_fps, target_fps = job, None, None
+            _process_single_video(video_path, source_fps=source_fps, target_fps=target_fps)
         finally:
             _is_converting = False
             _video_queue.task_done()
@@ -161,7 +172,7 @@ def _ensure_worker_started():
             _worker_thread = threading.Thread(target=_video_worker_loop, daemon=True, name="FFmpegWorker")
             _worker_thread.start()
 
-def convert_video_to_h264_async(video_path):
+def convert_video_to_h264_async(video_path, source_fps=None, target_fps=None):
     """
     Đưa video vào hàng đợi (Queue) để Worker chuyển đổi tuần tự sang H.264 (+faststart),
     đảm bảo chỉ chạy tối đa 1 tiến trình ffmpeg tại 1 thời điểm, tránh tràn CPU/RAM.
@@ -169,7 +180,7 @@ def convert_video_to_h264_async(video_path):
     if not video_path:
         return
     _ensure_worker_started()
-    _video_queue.put(video_path)
+    _video_queue.put((video_path, source_fps, target_fps))
     pending = _video_queue.qsize()
     if pending > 1:
         print(f"[*] Đã đưa video '{os.path.basename(video_path)}' vào hàng đợi chuyển đổi H.264 (Đang chờ: {pending} video).")

@@ -137,12 +137,17 @@ recording_start_date_str = ""
 is_recording = False
 video_writer = None
 recording_start_time_str = ""
+recording_start_t = 0.0
+recording_last_frame_t = 0.0
+recording_writer_fps = 30.0
+recording_stream_type = "obs"
 temp_video_filename = ""
 last_activity_time = 0.0
 has_valid_event_in_recording = False
 roi_dwell_tracker = {}  # {track_id: {"enter_time": float, "last_seen": float}}
 pre_roll_buffer = deque() # Bộ đệm xoay vòng lưu trước sự kiện
 pre_roll_meta = deque()   # Bộ đệm xoay vòng lưu metadata trước sự kiện
+pre_roll_times = deque()  # Mốc thời gian thực của từng khung hình trong pre_roll_buffer
 current_recording_meta = []         # Danh sách metadata các khung hình của clip đang ghi
 
 def save_recording_metadata(final_video_path, fps, meta_frames):
@@ -324,8 +329,20 @@ def _finalize_recording_file(rec_date, end_time_str, save_fps):
         final_filename = os.path.join(day_dir, f"{rec_date}_{recording_start_time_str}_den_{end_time_str}.mp4")
         time.sleep(0.04)  # Đảm bảo Windows giải phóng handle hoàn toàn sau khi release VideoWriter
         if safe_rename_with_retry(temp_video_filename, final_filename):
+            source_fps = None
+            target_fps = None
+            num_frames = len(current_recording_meta)
+            if recording_stream_type == "obs" and num_frames >= 2:
+                # Đồng bộ tốc độ video theo thời gian thực để clip khớp 1:1 với số giây vi phạm
+                actual_dur = max(0.5, recording_last_frame_t - recording_start_t)
+                effective_fps = max(1.0, min(60.0, num_frames / actual_dur))
+                save_fps = round(effective_fps, 3)
+                for idx_m, item_m in enumerate(current_recording_meta):
+                    item_m["t"] = round(idx_m / effective_fps, 3)
+                source_fps = recording_writer_fps
+                target_fps = effective_fps
             save_recording_metadata(final_filename, save_fps, current_recording_meta)
-            convert_video_to_h264_async(final_filename)
+            convert_video_to_h264_async(final_filename, source_fps=source_fps, target_fps=target_fps)
         else:
             print(f"[!] Cảnh báo: Không thể đổi tên video từ {temp_video_filename} sang {final_filename}")
         current_recording_meta.clear()
@@ -333,6 +350,7 @@ def _finalize_recording_file(rec_date, end_time_str, save_fps):
 def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, current_dt=None, base_video_datetime=None):
     global is_recording, video_writer, temp_video_filename, recording_start_time_str, last_activity_time
     global current_recording_meta, has_valid_event_in_recording, recording_start_date_str
+    global recording_start_t, recording_last_frame_t, recording_writer_fps, recording_stream_type
 
     if current_dt is None:
         current_dt = datetime.datetime.now()
@@ -467,9 +485,15 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
         if not is_recording:
             is_recording = True
             recording_start_date_str = date_str
+            recording_stream_type = stream_type
+            recording_writer_fps = rec_fps
             has_valid_event_in_recording = False
             current_recording_meta = []
-            
+
+            rec_start_t = pre_roll_times[0] if len(pre_roll_times) > 0 else current_time
+            recording_start_t = rec_start_t
+            recording_last_frame_t = current_time
+
             # Đổ toàn bộ metadata từ pre_roll_meta vào current_recording_meta
             for p_idx, p_objs in enumerate(pre_roll_meta):
                 current_recording_meta.append({
@@ -477,10 +501,8 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
                     "objs": p_objs
                 })
             pre_roll_meta.clear()
+            pre_roll_times.clear()
 
-            pre_roll_len = len(pre_roll_buffer)
-            pre_roll_sec = pre_roll_len / rec_fps
-            rec_start_t = max(0.0, current_time - pre_roll_sec)
             recording_start_time_str = format_file_time_str(rec_start_t, stream_type, base_video_datetime)
             
             day_dir = os.path.join(VID_DIR, date_str)
@@ -511,6 +533,7 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
     if is_recording and video_writer:
         try:
             video_writer.write(rec_frame)
+            recording_last_frame_t = current_time
             current_recording_meta.append({
                 "t": round(len(current_recording_meta) / rec_fps, 3),
                 "objs": current_frame_objs
@@ -520,6 +543,11 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
     else:
         pre_roll_buffer.append(rec_frame)
         pre_roll_meta.append(current_frame_objs)
+        pre_roll_times.append(current_time)
+        while len(pre_roll_times) > 1 and (current_time - pre_roll_times[0]) > PRE_ROLL_SECONDS:
+            pre_roll_buffer.popleft()
+            pre_roll_meta.popleft()
+            pre_roll_times.popleft()
 
     return frame, has_danger
 
@@ -537,6 +565,7 @@ def cleanup_recording(stream_type="obs", current_dt=None, base_dt=None, fps=None
     roi_dwell_tracker.clear()
     pre_roll_buffer.clear()
     pre_roll_meta.clear()
+    pre_roll_times.clear()
 
     if is_recording and video_writer:
         video_writer.release()
@@ -552,7 +581,7 @@ def reset_tracker():
     svc_reset_tracker(model)
 
 def generate_frames(stream_type):
-    global pre_roll_buffer, pre_roll_meta
+    global pre_roll_buffer, pre_roll_meta, pre_roll_times
     cap = None
     if stream_type == "obs":
         obs_idx = find_obs_camera_index(config.obs_cam)
@@ -571,6 +600,7 @@ def generate_frames(stream_type):
     max_buf = max(30, int(fps * PRE_ROLL_SECONDS))
     pre_roll_buffer = deque(maxlen=max_buf)
     pre_roll_meta = deque(maxlen=max_buf)
+    pre_roll_times = deque(maxlen=max_buf)
     current_recording_meta.clear()
     
     frame_idx = 0

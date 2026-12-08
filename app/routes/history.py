@@ -113,26 +113,44 @@ def get_history_events():
                 if m:
                     _, start_t, end_t, obj_name, tid, desc = m.groups()
                     if not end_t:
-                        end_t = start_t
-                    p = list(map(int, start_t.split(':')))
-                    ev_sec = p[0] * 3600 + p[1] * 60 + p[2]
+                        # Bỏ qua dòng tạm 'active' chưa hoàn tất (đang ghi dở hoặc bị tắt cứng tiến trình)
+                        continue
+                    p_start = list(map(int, start_t.split(':')))
+                    ev_start_sec = p_start[0] * 3600 + p_start[1] * 60 + p_start[2]
+                    p_end = list(map(int, end_t.split(':')))
+                    ev_end_sec = p_end[0] * 3600 + p_end[1] * 60 + p_end[2]
+                    if ev_end_sec < ev_start_sec:
+                        ev_end_sec += 86400
                     target_tid_str = str(tid).strip() if tid else None
 
-                    # Ghép sự kiện với video bằng chứng: yêu cầu khớp ĐỒNG THỜI khung thời gian (±2s) VÀ đúng Track ID trong metadata JSON.
-                    # Nếu không khớp (clip đã bị xóa, thiếu metadata hoặc đang ghi dở), trả về None thay vì gán nhầm sang clip khác.
+                    # Ghép sự kiện với video bằng chứng: yêu cầu khoảng thời gian sự kiện [ev_start_sec, ev_end_sec]
+                    # giao cắt với khoảng thời gian video (sai số ±2s) VÀ khớp đúng Track ID trong metadata JSON.
+                    # Dùng giao cắt khoảng thời gian để chế độ "Không có tàu" (sự kiện bắt đầu từ lúc mới vào ROI,
+                    # còn video chỉ bắt đầu ghi sau khi vượt quá dwell_time trừ pre-roll) luôn khớp đúng video.
                     best_v = None
+                    best_overlap = -1
                     if target_tid_str:
                         for v in videos:
-                            if v['start_sec'] - 2 <= ev_sec <= v['end_sec'] + 2:
+                            v_start = v['start_sec']
+                            v_end = v['end_sec']
+                            if v_end < v_start:
+                                v_end += 86400
+                            if ev_start_sec <= v_end + 2 and ev_end_sec >= v_start - 2:
                                 if target_tid_str in video_track_ids.get(v['filename'], set()):
-                                    best_v = v
-                                    break
+                                    overlap = min(ev_end_sec, v_end) - max(ev_start_sec, v_start)
+                                    if best_v is None or overlap > best_overlap:
+                                        best_v = v
+                                        best_overlap = overlap
 
                     fn = best_v['filename'] if best_v else None
                     v_url = f"/history_video/{date_str}/{fn}" if fn else None
-                    v_dur = max(0, best_v['end_sec'] - best_v['start_sec']) if best_v else 0
+                    if best_v:
+                        v_end_adj = best_v['end_sec'] + 86400 if best_v['end_sec'] < best_v['start_sec'] else best_v['end_sec']
+                        v_dur = max(0, v_end_adj - best_v['start_sec'])
+                    else:
+                        v_dur = 0
 
-                    offset_sec = max(0, ev_sec - best_v['start_sec']) if best_v else 0
+                    offset_sec = max(0, ev_start_sec - best_v['start_sec']) if best_v else 0
                     has_meta = bool(fn and video_has_meta.get(fn, False))
                     meta_fn = os.path.splitext(fn)[0] + ".json" if has_meta else None
                     meta_url = f"/history_metadata/{date_str}/{meta_fn}" if has_meta else None
