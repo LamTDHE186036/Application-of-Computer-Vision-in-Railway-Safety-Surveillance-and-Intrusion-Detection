@@ -356,6 +356,32 @@ function startMonitor() {
     }
 }
 
+function handleVideoStreamEnded() {
+    clearInterval(pollInterval);
+    pollInterval = null;
+    isVideoStreamRunning = false;
+    isMonitoring = false;
+    forceStopAlarmAudio();
+    updateMonitorButtonUI();
+    updateAlarmUI(false);
+
+    if (currentMode === 'video') {
+        const badge = document.getElementById('media_status_badge');
+        if (badge) {
+            badge.innerText = hasUploadedVideoFile() ? "VIDEO SẴN SÀNG" : "CHỜ NGUỒN PHÁT";
+            badge.className = "status-badge";
+        }
+
+        const mainImg = document.getElementById('main_preview');
+        const thumb = document.getElementById('thumb_video');
+        if (mainImg && hasUploadedVideoFile() && thumb && thumb.src && thumb.src.startsWith('data:image')) {
+            mainImg.src = thumb.src;
+            hideMediaPlaceholder(true);
+            setTimeout(drawSavedRoiOnDisplay, 100);
+        }
+    }
+}
+
 function startStream(type, ai) {
     if (typeof isTabBlocked === 'function' && isTabBlocked()) return;
     const conf = currentConfValue;
@@ -376,6 +402,11 @@ function startStream(type, ai) {
                     const logBox = document.getElementById('events_log');
                     if (logBox && data.text) {
                         logBox.innerHTML = data.text;
+                    }
+
+                    if (type === 'video' && data.stream_active === false) {
+                        handleVideoStreamEnded();
+                        return;
                     }
 
                     if (isMonitoring) {

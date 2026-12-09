@@ -97,7 +97,8 @@ def get_data(stream_type):
     alarm_state = config.latest_data.get(stream_type, {}).get("alarm", False)
     return jsonify({
         "text": detector.generate_html(),
-        "alarm": bool(alarm_state)
+        "alarm": bool(alarm_state),
+        "stream_active": bool(config.stream_active.get(stream_type, False))
     })
 
 @stream_bp.route('/get_events', methods=['GET'])

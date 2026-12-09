@@ -722,28 +722,8 @@ def generate_frames(stream_type):
                         break
                     ret, frame = cap.read()
                     if not ret or frame is None:
-                        # Video kết thúc -> Tự động phát lặp lại vô tận từ đầu tệp
-                        try:
-                            cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
-                        except Exception:
-                            pass
-                        reset_tracker()
-                        cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
-                        ret, frame = cap.read()
-                        if not ret or frame is None:
-                            try:
-                                cap.release()
-                                cap = cv2.VideoCapture(config.TEMP_VIDEO_PATH)
-                                ret, frame = cap.read()
-                            except Exception:
-                                pass
-
-                        if not ret or frame is None:
-                            time.sleep(0.05)
-                            continue
-
-                        frame_idx = 0
-                        base_video_datetime = datetime.datetime.now()
+                        # Video kết thúc -> Dừng luồng để chốt sự kiện và giải phóng tài nguyên
+                        break
 
                 frame_idx += 1
                 if stream_type == "video":
@@ -819,4 +799,7 @@ def generate_frames(stream_type):
                 cap.release()
             cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
             reset_tracker()
-            config.latest_data[stream_type]["alarm"] = False
+            if config.stream_gen_id.get(stream_type) == my_gen_id:
+                config.stream_active[stream_type] = False
+                config.ai_active[stream_type] = False
+                config.latest_data[stream_type]["alarm"] = False

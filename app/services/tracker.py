@@ -75,7 +75,7 @@ def update_dwell_and_evaluate_violation(
     else:
         if dwell_duration >= dwell_limit:
             is_violation = True
-            label_suffix = f"(DUNG {dwell_duration:.0f}s)"
+            label_suffix = f"({dwell_duration:.0f}s)"
         else:
             is_violation = False
             label_suffix = f"({dwell_duration:.1f}s/{dwell_limit:.0f}s)"
