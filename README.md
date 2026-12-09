@@ -27,8 +27,8 @@
 - **Tối ưu triển khai bằng ONNX Runtime:** Toàn bộ hệ thống sử dụng duy nhất mô hình **`YOLO26m` định dạng `.onnx`** (`models/yolo26m/model_onnx/yolo26m.onnx`), hỗ trợ tăng tốc GPU thông qua **ONNX Runtime (CUDA / DirectML)** và tự động dự phòng CPU mà không phụ thuộc cấu hình phần cứng phức tạp.
 - **Theo dõi quỹ đạo và đo đếm dừng đỗ (ByteTrack & Dwell Time):** Tích hợp giải thuật ByteTrack siêu nhẹ, duy trì định danh (Track ID) bền bỉ khi đối tượng bị che khuất tạm thời.
 - **Hai chế độ vận hành chuyên biệt:**
-  - *Chế độ "Tàu sắp tới" (`train_approaching`):* Trạng thái nguy cấp, cảnh báo tức thì khi có người hoặc phương tiện bước vào vùng nguy hiểm ($\ge 0.5$ giây xác nhận chống nhiễu).
-  - *Chế độ "Không có tàu" (`no_train`):* Giám sát chống dừng đỗ trái phép và kẹt xe trên đường ray, chỉ cảnh báo khi phương tiện dừng đỗ vượt quá thời gian cài đặt (*Dwell Time*, mặc định `5.0` giây, tùy chỉnh `1–60` giây).
+  - *Chế độ "Tàu sắp tới" (`train_approaching`):* Trạng thái nguy cấp, cảnh báo tức thì khi có người hoặc phương tiện đi vào vùng nguy hiểm ($\ge 0.5$ giây xác nhận chống nhiễu).
+  - *Chế độ "Không có tàu" (`no_train`):* Giám sát an toàn hành lang đường sắt (phát hiện người nán lại chụp ảnh, xe dừng đỗ hoặc kẹt trên ray), chỉ cảnh báo khi đối tượng ở trong vùng nguy hiểm vượt quá thời gian cài đặt (*Dwell Time*, mặc định `5.0` giây, tùy chỉnh `1–60` giây).
 - **Hệ thống âm thanh cảnh báo tự động:** Tự động phát giọng nói cảnh báo tiếng Việt tương ứng với từng chế độ (`tausaptoi.mp3` và `khongcotau.mp3`).
 - **Hộp đen bằng chứng và lớp phủ Spotlight:** Ghi hình không phá hủy (Clean Video) kèm tệp siêu dữ liệu JSON đồng bộ từng khung hình, cho phép xem lại từng đối tượng vi phạm với hiệu ứng khoét sáng (Spotlight), làm tối nền xung quanh và tự động tua đến đúng khoảnh khắc xâm phạm.
 
@@ -37,10 +37,10 @@
 ## 2. Các tính năng trọng tâm của hệ thống
 
 ### 2.1. Nhận diện và bám vết đa đối tượng thời gian thực
-- Sử dụng mô hình **`YOLO26m` (ONNX)** huấn luyện trên tập dữ liệu đường sắt chuẩn 5 lớp (`0: car`, `1: motorcycle`, `2: person`, `3: truck-bus`, `4: train`).
-- **4 lớp chướng ngại vật xâm phạm:** `person`, `car`, `motorcycle`, `truck-bus` có thể bật/tắt linh hoạt trong mục **Cài đặt**.
+- Sử dụng mô hình **`YOLO26m` (ONNX)** huấn luyện trên tập dữ liệu đường sắt chuẩn 5 lớp (`0: car`, `1: motorcycle`, `2: person`, `3: truck-bus`, `4: train`), tự động ưu tiên GPU rời qua **ONNX Runtime (CUDA / DirectML DXGI)** và dự phòng CPU.
+- **4 lớp chướng ngại vật xâm phạm:** `person` (Người), `car` (Ô tô), `motorcycle` (Xe máy), `truck-bus` (Xe tải/Xe buýt) được theo dõi đồng thời và hiển thị nhãn tiếng Việt chuẩn hóa.
 - **Bộ lọc tàu hỏa (Train Filter):** Tàu hỏa lưu thông hợp lệ trên ray được tự động loại trừ hoàn toàn: không vẽ khung bounding box đè lên thân tàu, không kích hoạt báo động sai và tự động gỡ trạng thái/nhật ký tạm nếu đầu tàu bị nhận nhầm khi mới tiến vào khung hình.
-- **Giải thuật ByteTrack:** Liên kết hộp bao 2 giai đoạn kết hợp bộ lọc Kalman Filter, duy trì định danh bền bỉ xuyên suốt khung hình.
+- **Giải thuật ByteTrack:** Liên kết hộp bao 2 tầng tin cậy kết hợp bộ lọc Kalman Filter (tầng 1 tự đồng bộ theo ngưỡng `conf` người dùng chọn, tầng 2 hạ ngưỡng cứu vết bị che khuất tạm thời), duy trì định danh bền bỉ xuyên suốt khung hình.
 
 ### 2.2. Vùng nguy hiểm đa giác tùy biến (Custom Polygon ROI)
 - Vẽ trực quan đa giác vùng nguy hiểm trực tiếp trên khung hình giám sát (tối thiểu 3 đỉnh, hỗ trợ **Bỏ điểm cuối**).
@@ -49,18 +49,18 @@
 
 ### 2.3. Hai chế độ giám sát đường sắt chuyên biệt
 - **Chế độ 1 — Tàu sắp tới (`train_approaching`):** Cảnh báo đỏ và phát âm thanh `tausaptoi.mp3` ngay khi đối tượng ở trong vùng ROI từ `0.5` giây trở lên (lọc nhiễu chớp khung hình).
-- **Chế độ 2 — Không có tàu (`no_train`):** Phương tiện đi qua bình thường (chưa vượt ngưỡng *Dwell Time*) hiển thị khung vàng cam đếm giây và không bị tính là vi phạm. Chỉ khi dừng đỗ vượt quá thời gian cài đặt (mặc định `5.0` giây, tùy chỉnh từ `1` đến `60` giây), hệ thống mới phát âm thanh `khongcotau.mp3` và ghi nhận vi phạm.
+- **Chế độ 2 — Không có tàu (`no_train`):** Đối tượng đi qua bình thường (chưa vượt ngưỡng *Dwell Time*) hiển thị khung vàng cam đếm giây và không bị tính là vi phạm. Chỉ khi ở trong vùng nguy hiểm vượt quá thời gian cài đặt (mặc định `5.0` giây, tùy chỉnh từ `1` đến `60` giây), hệ thống mới chuyển khung đỏ, phát âm thanh `khongcotau.mp3` và ghi nhận vi phạm.
 
 ### 2.4. Cơ chế hộp đen ghi hình (Pre-roll & Post-roll Ring Buffer)
 - **Pre-roll Buffer 3 giây:** Bộ đệm xoay vòng (`deque`) liên tục lưu trữ 3 giây khung hình và metadata trước khi sự kiện vi phạm xảy ra.
 - **Post-roll Recording 3 giây:** Duy trì ghi thêm 3 giây sau khi đối tượng rời khỏi vùng nguy hiểm để đoạn bằng chứng đầy đủ ngữ cảnh.
-- **Bộ lọc sự kiện ngắn:** Tự động hủy sự kiện và xóa video tạm nếu tổng thời lượng vi phạm nhỏ hơn `1.0` giây.
-- **Chuyển đổi H.264 bất đồng bộ:** Hàng đợi FFmpeg tuần tự (`-c:v libx264 -preset ultrafast -movflags +faststart`) giúp video phát mượt trực tiếp trên mọi trình duyệt web.
+- **Dọn dẹp tệp tạm tự động:** Tự động hủy và xóa tệp video tạm nếu phiên ghi không có sự kiện vi phạm hợp lệ nào được xác nhận.
+- **Chuyển đổi H.264 bất đồng bộ:** Hàng đợi FFmpeg tuần tự (`-c:v libx264 -preset ultrafast -movflags +faststart`) kèm cân chỉnh FPS thực cho Live Camera, giúp video phát mượt và tua tức thì trên trình duyệt web.
 
 ### 2.5. Công nghệ đèn rọi Spotlight và phát lại qua siêu dữ liệu
 - **Ghi hình sạch (Non-destructive Recording):** Video `.mp4` lưu trữ giữ nguyên khung hình gốc (chỉ có vùng ROI và timestamp), không vẽ cứng khung bounding box vào video.
 - **Đồng bộ siêu dữ liệu JSON:** Từng khung hình lưu tọa độ hộp bao chuẩn hóa, Track ID và nhãn tiếng Việt ra tệp `.json` cùng tên.
-- **Thuật toán ghép nối đa tầng (Multi-Tier Matching 4 tầng):** Khớp chính xác sự kiện trong nhật ký văn bản với tệp video tương ứng theo khoảng thời gian và Track ID trong metadata JSON.
+- **Khớp nối chính xác sự kiện – video bằng chứng:** Tự động ghép mỗi dòng sự kiện trong nhật ký với tệp video tương ứng dựa trên giao cắt khoảng thời gian (sai số $\pm 2$ giây) kết hợp kiểm tra khớp đúng Track ID trong tệp metadata JSON.
 - **Trình phát lại Web Canvas:** Tự động tua đến trước thời điểm vi phạm 1 giây, làm tối nền ~52%, khoét sáng (`destination-out`) và vẽ viền đỏ phát sáng quanh mục tiêu; hỗ trợ chuyển đổi **Đánh dấu đối tượng / Video gốc**, tua `-5s/+5s`, tốc độ `0.5x–2x`, tải MP4 và hiển thị thông báo chờ nếu video đang trong quá trình nén chuẩn H.264.
 
 ---
@@ -88,7 +88,7 @@ flowchart TD
     end
 
     subgraph OUTPUT ["4. Xử lý luồng và bằng chứng hộp đen"]
-        STREAM["Luồng video trực tiếp (MJPEG Q=80 + Bounding Box)"]
+        STREAM["Luồng video trực tiếp"]
         AUDIO["Âm thanh cảnh báo tự động (.mp3)"]
         REC["Ghi video sạch (Clean MP4 + Pre/Post-roll 3s)"]
         META["Xuất tệp siêu dữ liệu đồng bộ (.json)"]
@@ -127,12 +127,12 @@ RailSafe-CV/
 │
 ├── app/                             # Mã nguồn ứng dụng Backend (Flask Application Factory)
 │   ├── __init__.py                  # Khởi tạo Flask app, giới hạn upload 2 GB và dọn dẹp khi tắt
-│   ├── config.py                    # Quản lý cấu hình runtime (ROI, conf, dwell_time, classes, obs_cam)
+│   ├── config.py                    # Quản lý cấu hình runtime (ROI, conf, dwell_time, train_mode, obs_cam)
 │   ├── routes/                      # Tầng định tuyến API (3 Blueprints)
 │   │   ├── __init__.py              # Đăng ký các Blueprint
 │   │   ├── stream.py                # Upload/xóa video, điều khiển luồng MJPEG và trạng thái AI
-│   │   ├── history.py               # API tra cứu lịch sử (ghép nối 4 tầng), xuất MP4/MJPEG và JSON
-│   │   └── settings.py              # API cập nhật ROI, conf, dwell_time, classes, quét & đổi camera
+│   │   ├── history.py               # API tra cứu lịch sử (khớp theo thời gian & Track ID), xuất MP4 và JSON
+│   │   └── settings.py              # API cập nhật ROI, conf, dwell_time, train_mode, quét & đổi camera
 │   ├── services/                    # Tầng nghiệp vụ xử lý AI và phân tích
 │   │   ├── detector.py              # Nạp YOLO26m ONNX, theo dõi ByteTrack, hộp đen Pre/Post-roll
 │   │   └── tracker.py               # Kiểm tra giao cắt mặt nạ ROI nhị phân & đánh giá dừng đỗ
@@ -154,6 +154,8 @@ RailSafe-CV/
 │       ├── model_pytorch/           # Trọng số gốc PyTorch (yolo26m.pt)
 │       ├── model_onnx/              # Trọng số ONNX chạy thực tế (yolo26m.onnx)
 │       └── export_onnx.py           # Script chuyển đổi PyTorch (.pt) -> ONNX (.onnx)
+│
+├── research/                        # Hồ sơ huấn luyện fine-tune YOLO26m (notebook, kết quả, biểu đồ đánh giá)
 │
 ├── static/                          # Tài nguyên giao diện Frontend tĩnh (Offline SPA)
 │   ├── css/                         # main.css, sidebar-topbar.css, monitor.css, modal.css, history.css
@@ -206,9 +208,9 @@ Giao diện người dùng thiết kế dạng Single Page Application (100% off
 - Hệ thống nạp trực tiếp mô hình **`YOLO26m` ONNX**, dò cổng trống (ưu tiên `5000`) và mở trình duyệt tại `http://127.0.0.1:5000/`.
 
 ### 6.3. Thiết lập nguồn dữ liệu & vùng nguy hiểm (ROI)
-1. **Tải video hoặc Live View:** Chọn tệp video (`MP4, AVI, MKV, MOV`, tối đa **2 GB**) hoặc chuyển sang **Live View** để đọc camera trực tiếp.
+1. **Tải video hoặc Live View:** Chọn tệp video (`MP4, AVI, MKV, MOV`, tối đa **2 GB**) hoặc chuyển sang **Live View** để đọc camera trực tiếp. Khi chạy video tải lên, hết video luồng sẽ tự động dừng, chốt sự kiện/clip đang ghi, đặt lại tracker và đưa giao diện về trạng thái sẵn sàng chạy lại từ đầu.
 2. **Vẽ vùng nguy hiểm (ROI):** Nhấn **Vẽ vùng**, chấm tối thiểu 3 điểm bao quanh đường ray, nhấn **Lưu** để chuẩn hóa tọa độ `(0.0 -> 1.0)` vào `configs/roi.json`.
-3. **Vận hành & Tra cứu Lịch sử:** Bấm **Bắt đầu giám sát**; vào mục **Lịch sử** để xem lại bằng chứng vi phạm với trình phát **Spotlight Canvas**.
+3. **Vận hành & Tra cứu Lịch sử:** Bấm **Bắt đầu giám sát**; có thể chuyển sang mục **Lịch sử** để xem lại bằng chứng vi phạm với trình phát **Spotlight Canvas** trong khi AI vẫn giám sát ngầm ở nền. Hệ thống hỗ trợ khóa đơn tiến trình (Windows Mutex) và khóa đơn tab trình duyệt để tránh xung đột camera.
 
 ---
 
@@ -246,7 +248,7 @@ Sau đó mở `RailwaySafety_Installer.iss` bằng **Inno Setup** và bấm **Co
 ## 9. Tác giả và bản quyền
 
 - **Người thực hiện:** Group 1 (Trần Đại Lâm - Nguyễn Nhật Minh - Quản Lan Anh - Nguyễn Thái An)
-- **Giảng viên hướng dẫn:** TS.Lê Đình Huynh
+- **Giảng viên hướng dẫn:** TS. Lê Đình Huynh
 - **Đề tài:** Ứng dụng thị giác máy tính trong giám sát an toàn và cảnh báo xâm phạm đường ngang đường sắt.
 - **Phiên bản:** `v1.4.0`
 - **Kho lưu trữ mã nguồn:** [Application-of-Computer-Vision-in-Railway-Safety-Surveillance-and-Intrusion-Detection](https://github.com/LamTDHE186036/Application-of-Computer-Vision-in-Railway-Safety-Surveillance-and-Intrusion-Detection.git)
