@@ -79,10 +79,15 @@ def get_history_events():
 
                     video_track_ids[f] = track_ids
                     video_has_meta[f] = has_v_meta
+                    v_start_sec = parse_t(m.group(1))
+                    v_end_sec = parse_t(m.group(2))
+                    if v_end_sec < v_start_sec:
+                        v_end_sec += 86400
                     videos.append({
                         'filename': f,
-                        'start_sec': parse_t(m.group(1)),
-                        'end_sec': parse_t(m.group(2))
+                        'start_sec': v_start_sec,
+                        'end_sec': v_end_sec,
+                        'duration': max(0, v_end_sec - v_start_sec)
                     })
 
     def normalize_obj_name(name):
@@ -113,10 +118,8 @@ def get_history_events():
                     if not end_t:
                         # Bỏ qua dòng tạm 'active' chưa hoàn tất (đang ghi dở hoặc bị tắt cứng tiến trình)
                         continue
-                    p_start = list(map(int, start_t.split(':')))
-                    ev_start_sec = p_start[0] * 3600 + p_start[1] * 60 + p_start[2]
-                    p_end = list(map(int, end_t.split(':')))
-                    ev_end_sec = p_end[0] * 3600 + p_end[1] * 60 + p_end[2]
+                    ev_start_sec = parse_t(start_t)
+                    ev_end_sec = parse_t(end_t)
                     if ev_end_sec < ev_start_sec:
                         ev_end_sec += 86400
                     target_tid_str = str(tid).strip() if tid else None
@@ -131,8 +134,6 @@ def get_history_events():
                         for v in videos:
                             v_start = v['start_sec']
                             v_end = v['end_sec']
-                            if v_end < v_start:
-                                v_end += 86400
                             if ev_start_sec <= v_end + 2 and ev_end_sec >= v_start - 2:
                                 if target_tid_str in video_track_ids.get(v['filename'], set()):
                                     overlap = min(ev_end_sec, v_end) - max(ev_start_sec, v_start)
@@ -142,11 +143,7 @@ def get_history_events():
 
                     fn = best_v['filename'] if best_v else None
                     v_url = f"/history_video/{date_str}/{fn}" if fn else None
-                    if best_v:
-                        v_end_adj = best_v['end_sec'] + 86400 if best_v['end_sec'] < best_v['start_sec'] else best_v['end_sec']
-                        v_dur = max(0, v_end_adj - best_v['start_sec'])
-                    else:
-                        v_dur = 0
+                    v_dur = best_v['duration'] if best_v else 0
 
                     offset_sec = max(0, ev_start_sec - best_v['start_sec']) if best_v else 0
                     has_meta = bool(fn and video_has_meta.get(fn, False))

@@ -6,12 +6,13 @@ settings_bp = Blueprint('settings', __name__)
 
 @settings_bp.route('/get_config', methods=['GET'])
 def get_config():
+    det = config.load_detection_settings()
     return jsonify({
-        "polygon": config.load_roi_from_file(), 
-        "conf": config.load_conf_from_file(),
-        "dwell_time": config.load_dwell_from_file(),
-        "train_mode": config.load_train_mode_from_file(),
-        "obs_cam": config.load_obs_cam_from_file()
+        "polygon": config.load_roi_from_file(),
+        "conf": det["conf"],
+        "dwell_time": det["dwell_time"],
+        "train_mode": det["train_mode"],
+        "obs_cam": det["obs_cam"]
     })
 
 @settings_bp.route('/get_cameras', methods=['GET'])
@@ -63,7 +64,8 @@ def set_settings():
                 from app.utils.camera_utils import live_camera
                 from app.services import detector
                 target_idx = find_obs_camera_index(cam)
-                live_camera.start(target_idx)
+                if not live_camera.start(target_idx):
+                    return jsonify({"status": "error", "message": f"Không thể mở camera cổng {target_idx}"}), 500
                 detector.reset_tracker()
             except Exception as e:
                 print(f"[!] Lỗi chuyển đổi camera: {e}")

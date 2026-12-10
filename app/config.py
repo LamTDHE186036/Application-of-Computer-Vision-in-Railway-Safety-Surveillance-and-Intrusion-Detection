@@ -105,12 +105,23 @@ def save_obs_cam_to_file(cam):
     _save_detection_json({"obs_cam": str(cam).strip()})
 
 
+def load_detection_settings():
+    det_data = _load_detection_json()
+    return {
+        "conf": float(det_data["conf"]) if "conf" in det_data else DEFAULT_CONF,
+        "dwell_time": float(det_data["dwell_time"]) if "dwell_time" in det_data else DEFAULT_DWELL_TIME,
+        "train_mode": det_data["train_mode"] if "train_mode" in det_data else DEFAULT_TRAIN_MODE,
+        "obs_cam": str(det_data["obs_cam"]).strip() if det_data.get("obs_cam") is not None else DEFAULT_OBS_CAM,
+    }
+
+
 # --- KHỞI TẠO BIẾN TOÀN CỤC (GLOBAL STATE) ---
+_initial_det = load_detection_settings()
 roi_polygon = load_roi_from_file()
-initial_conf = load_conf_from_file()
-dwell_time = load_dwell_from_file()
-train_mode = load_train_mode_from_file()
-obs_cam = load_obs_cam_from_file()
+initial_conf = _initial_det["conf"]
+dwell_time = _initial_det["dwell_time"]
+train_mode = _initial_det["train_mode"]
+obs_cam = _initial_det["obs_cam"]
 
 latest_data = {
     "obs": {"alarm": False},

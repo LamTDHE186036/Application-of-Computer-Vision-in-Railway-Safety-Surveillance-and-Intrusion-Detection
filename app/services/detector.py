@@ -211,6 +211,8 @@ def translate_class(eng_name):
 PRE_ROLL_SECONDS = 3.0  # Lưu trước sự kiện vi phạm 3 giây (Hộp đen Ring Buffer)
 TIMEOUT_SECONDS = 3.0   # Duy trì ghi thêm 3 giây sau sự kiện (Post-roll) và timeout đối tượng
 MIN_CONFIRM_SECONDS = 0.5  # Lọc nhiễu: Phải ở trong ROI >= 0.5s mới xác nhận vi phạm (chống nháy bbox 1-2 frame)
+TRAIN_CANCEL_CLASSES = {"truck-bus", "car"}  # Chỉ các lớp dễ nhầm với đầu tàu mới được hủy khi xác nhận là train
+TRAIN_CANCEL_MIN_FRAMES = 5  # Số khung hình liên tiếp nhận là train (đủ ngưỡng conf) trước khi hủy sự kiện đang có
 
 # --- BIẾN TOÀN CỤC QUẢN LÝ TRẠNG THÁI ---
 active_objects = {}   
@@ -229,6 +231,7 @@ temp_video_filename = ""
 last_activity_time = 0.0
 has_valid_event_in_recording = False
 roi_dwell_tracker = {}  # {track_id: {"enter_time": float, "last_seen": float}}
+train_confirm_counts = {}  # {track_id: int} đếm số frame liên tiếp nhận diện là train đủ ngưỡng conf
 pre_roll_buffer = deque() # Bộ đệm xoay vòng lưu trước sự kiện
 pre_roll_meta = deque()   # Bộ đệm xoay vòng lưu metadata trước sự kiện
 pre_roll_times = deque()  # Mốc thời gian thực của từng khung hình trong pre_roll_buffer
@@ -375,13 +378,13 @@ def draw_roi(frame, pts=None):
         _, pts = _get_roi_geometry(w, h)
     return util_draw_roi(frame, pts=pts)
 
-def _finalize_violation_event(tid, data, date_str, default_stream_type, default_base_dt):
+def _finalize_violation_event(tid, data, date_str):
     """Chốt một sự kiện vi phạm và ghi vào lịch sử."""
     entry_d = data.get("entry_date", date_str)
     total_duration = max(0.0, data["last_seen"] - data.get("enter_time", data["last_seen"]))
 
-    stype = data.get("stream_type", default_stream_type)
-    bdt = data.get("base_dt", default_base_dt)
+    stype = data.get("stream_type", "obs")
+    bdt = data.get("base_dt")
     end_time_str = format_time_str(data["last_seen"], stype, bdt)
     mode = data.get("mode", "train_approaching")
     name_vn = translate_class(data["name"])
@@ -396,7 +399,6 @@ def _finalize_violation_event(tid, data, date_str, default_stream_type, default_
         update_txt_file(entry_d, tid, data["start_time_str"], end_time_str, data["name"], "done", mode="train_approaching")
 
     completed_events.insert(0, {"name": name_vn, "start": data["start_time_str"], "end": end_time_str, "desc": desc})
-    return True
 
 def _finalize_recording_file(rec_date, end_time_str, save_fps):
     """Xóa video tạm nếu không có sự kiện hợp lệ, hoặc đổi tên, lưu metadata và nén H.264."""
@@ -434,7 +436,7 @@ def _finalize_recording_file(rec_date, end_time_str, save_fps):
 
 def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, current_dt=None, base_video_datetime=None):
     global is_recording, video_writer, temp_video_filename, recording_start_time_str, last_activity_time
-    global current_recording_meta, has_valid_event_in_recording, recording_start_date_str
+    global has_valid_event_in_recording, recording_start_date_str
     global recording_start_t, recording_last_frame_t, recording_writer_fps, recording_stream_type
 
     if current_dt is None:
@@ -471,13 +473,28 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
 
             # Nếu là Tàu hỏa: Tàu lưu thông hợp lệ trên ray, KHÔNG vẽ bbox, KHÔNG lưu sự kiện, KHÔNG cảnh báo vi phạm
             if obj_name == "train":
-                if track_id in active_objects:
-                    data = active_objects[track_id]
-                    remove_active_txt_entry(date_str, track_id, data.get("start_time_str", ""), data.get("name", "train"))
-                    del active_objects[track_id]
-                if track_id in roi_dwell_tracker:
-                    del roi_dwell_tracker[track_id]
+                in_active = track_id in active_objects
+                in_dwell = track_id in roi_dwell_tracker
+                if in_active or in_dwell:
+                    # Chỉ hủy sự kiện đang vi phạm nếu lớp ban đầu là truck-bus/car (không hủy person/motorcycle)
+                    can_cancel = (not in_active) or (active_objects[track_id].get("name", "").lower() in TRAIN_CANCEL_CLASSES)
+                    box_conf = float(box.conf[0]) if box.conf is not None else 0.0
+                    conf_thresh = float(config.current_conf.get(stream_type, config.DEFAULT_CONF))
+                    if can_cancel and box_conf >= conf_thresh:
+                        train_confirm_counts[track_id] = train_confirm_counts.get(track_id, 0) + 1
+                        if train_confirm_counts[track_id] >= TRAIN_CANCEL_MIN_FRAMES:
+                            if in_active:
+                                data = active_objects[track_id]
+                                entry_d = data.get("entry_date", date_str)
+                                remove_active_txt_entry(entry_d, track_id, data.get("start_time_str", ""), data.get("name", "train"))
+                                del active_objects[track_id]
+                            roi_dwell_tracker.pop(track_id, None)
+                            train_confirm_counts.pop(track_id, None)
+                    else:
+                        train_confirm_counts.pop(track_id, None)
                 continue
+
+            train_confirm_counts.pop(track_id, None)
 
             x1, y1, x2, y2 = map(int, box.xyxy[0].cpu().numpy())
             obj_name_vn = translate_class(obj_name)
@@ -551,12 +568,13 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
     for tid, data in active_objects.items():
         if tid not in current_ids_in_roi:
             if current_time - data["last_seen"] > TIMEOUT_SECONDS:
-                if _finalize_violation_event(tid, data, date_str, stream_type, base_video_datetime):
-                    has_valid_event_in_recording = True
+                _finalize_violation_event(tid, data, date_str)
+                has_valid_event_in_recording = True
                 ids_to_remove.append(tid)
 
     for tid in ids_to_remove:
         del active_objects[tid]
+        train_confirm_counts.pop(tid, None)
 
     # In ngày giờ theo timeline video / đồng hồ thực lên cả live frame và recording frame
     cv2.putText(frame, f"{date_str} {time_str}", (15, 35), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2, cv2.LINE_AA)
@@ -573,7 +591,7 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
             recording_stream_type = stream_type
             recording_writer_fps = rec_fps
             has_valid_event_in_recording = False
-            current_recording_meta = []
+            current_recording_meta.clear()
 
             rec_start_t = pre_roll_times[0] if len(pre_roll_times) > 0 else current_time
             recording_start_t = rec_start_t
@@ -636,18 +654,19 @@ def process_and_draw(frame, results, fps, stream_type="obs", current_time=None, 
 
     return frame, has_danger
 
-def cleanup_recording(stream_type="obs", current_dt=None, base_dt=None, fps=None):
+def cleanup_recording(current_dt=None, fps=None):
     global is_recording, video_writer, has_valid_event_in_recording
 
     now = datetime.datetime.now() if current_dt is None else current_dt
     date_str = now.strftime("%d-%m-%Y")
 
     for tid, data in list(active_objects.items()):
-        if _finalize_violation_event(tid, data, date_str, stream_type, base_dt):
-            has_valid_event_in_recording = True
+        _finalize_violation_event(tid, data, date_str)
+        has_valid_event_in_recording = True
 
     active_objects.clear()
     roi_dwell_tracker.clear()
+    train_confirm_counts.clear()
     pre_roll_buffer.clear()
     pre_roll_meta.clear()
     pre_roll_times.clear()
@@ -680,7 +699,12 @@ def generate_frames(stream_type):
         if stream_type == "obs":
             obs_idx = find_obs_camera_index(config.obs_cam)
             print(f"[*] Đang khởi động camera Live Stream (Index {obs_idx})...")
-            live_camera.start(obs_idx)
+            if not live_camera.start(obs_idx):
+                if config.stream_gen_id.get(stream_type) == my_gen_id:
+                    config.stream_active[stream_type] = False
+                    config.ai_active[stream_type] = False
+                    config.latest_data[stream_type]["alarm"] = False
+                return
             fps = live_camera.fps
         else:
             cap = cv2.VideoCapture(config.TEMP_VIDEO_PATH)
@@ -739,7 +763,7 @@ def generate_frames(stream_type):
                         config.ai_active[stream_type] = False
                         if is_recording:
                             try:
-                                cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
+                                cleanup_recording(current_dt, fps=fps)
                             except Exception:
                                 pass
                         res_img = frame
@@ -771,7 +795,7 @@ def generate_frames(stream_type):
                 else:
                     if is_recording:
                         try:
-                            cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
+                            cleanup_recording(current_dt, fps=fps)
                         except Exception:
                             pass
                     res_img = draw_roi(frame.copy())
@@ -797,7 +821,7 @@ def generate_frames(stream_type):
                     live_camera.stop()
             elif cap:
                 cap.release()
-            cleanup_recording(stream_type, current_dt, base_video_datetime, fps=fps)
+            cleanup_recording(current_dt, fps=fps)
             reset_tracker()
             if config.stream_gen_id.get(stream_type) == my_gen_id:
                 config.stream_active[stream_type] = False

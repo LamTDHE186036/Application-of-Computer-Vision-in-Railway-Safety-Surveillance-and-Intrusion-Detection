@@ -63,7 +63,8 @@ def start_stream(stream_type):
             config.stream_active[k] = False
     config.stream_active[stream_type] = True
     config.ai_active[stream_type] = request.args.get('ai', '1') == '1'
-    config.current_conf[stream_type] = float(request.args.get('conf', config.load_conf_from_file()))
+    raw_conf = request.args.get('conf')
+    config.current_conf[stream_type] = float(raw_conf) if raw_conf is not None else config.load_conf_from_file()
     return "Started"
 
 @stream_bp.route('/set_ai/<stream_type>')

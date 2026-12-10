@@ -116,14 +116,6 @@ def build():
     src_ffmpeg = os.path.join(base_dir, "ffmpeg.exe")
     dst_ffmpeg = os.path.join(target_dir, "ffmpeg.exe")
     if not os.path.exists(src_ffmpeg):
-        try:
-            import imageio_ffmpeg
-            cand = imageio_ffmpeg.get_ffmpeg_exe()
-            if cand and os.path.exists(cand):
-                src_ffmpeg = cand
-        except Exception:
-            pass
-    if not os.path.exists(src_ffmpeg):
         cand = shutil.which("ffmpeg")
         if cand and os.path.exists(cand):
             src_ffmpeg = cand

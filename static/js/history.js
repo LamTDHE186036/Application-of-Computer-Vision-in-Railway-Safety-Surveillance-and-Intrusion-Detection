@@ -107,6 +107,7 @@ function filterHistoryClass(cls) {
 }
 
 function applyHistoryFilter() {
+    selectedEventIndex = -1;
     if (currentClassFilter === 'all') {
         filteredHistoryEvents = [...historyEventsData];
     } else {
@@ -204,7 +205,13 @@ function setSpotlightMode(mode) {
     if (btnOff) btnOff.classList.toggle('active', mode === 'off');
 
     updateSpotlightHud();
-    renderSpotlightFrame();
+    if (mode === 'off') {
+        pauseSpotlightLoop();
+        renderSpotlightFrame();
+    } else {
+        renderSpotlightFrame();
+        startSpotlightLoop();
+    }
 }
 
 function showSpotlightControls(show) {
@@ -241,8 +248,9 @@ async function fetchMetadataAndInitSpotlight(metaUrl, trackId, objName) {
 
     if (currentMetadataUrl === metaUrl && currentVideoMetadata) {
         showSpotlightControls(true);
-        startSpotlightLoop();
         updateSpotlightHud();
+        renderSpotlightFrame();
+        startSpotlightLoop();
         return;
     }
 
@@ -252,8 +260,9 @@ async function fetchMetadataAndInitSpotlight(metaUrl, trackId, objName) {
             currentVideoMetadata = await res.json();
             currentMetadataUrl = metaUrl;
             showSpotlightControls(true);
-            startSpotlightLoop();
             updateSpotlightHud();
+            renderSpotlightFrame();
+            startSpotlightLoop();
         } else {
             console.warn("Không tải được file metadata:", res.status);
             stopSpotlight();
@@ -406,9 +415,28 @@ function renderSpotlightFrame() {
     }
 }
 
+function pauseSpotlightLoop() {
+    if (spotlightAnimId) {
+        cancelAnimationFrame(spotlightAnimId);
+        spotlightAnimId = null;
+    }
+}
+
 function startSpotlightLoop() {
+    if (!currentVideoMetadata || currentSpotlightMode === 'off') return;
+    const video = document.getElementById('history_video_element');
+    if (!video || video.paused || video.ended) {
+        renderSpotlightFrame();
+        return;
+    }
     if (spotlightAnimId) return;
     function loop() {
+        const v = document.getElementById('history_video_element');
+        if (!v || v.paused || v.ended || !currentVideoMetadata || currentSpotlightMode === 'off') {
+            spotlightAnimId = null;
+            renderSpotlightFrame();
+            return;
+        }
         renderSpotlightFrame();
         spotlightAnimId = requestAnimationFrame(loop);
     }
@@ -416,10 +444,7 @@ function startSpotlightLoop() {
 }
 
 function stopSpotlight() {
-    if (spotlightAnimId) {
-        cancelAnimationFrame(spotlightAnimId);
-        spotlightAnimId = null;
-    }
+    pauseSpotlightLoop();
     const canvas = document.getElementById('history_spotlight_canvas');
     if (canvas) {
         const ctx = canvas.getContext('2d');
@@ -674,6 +699,16 @@ function initTimelineListeners() {
         // Nếu file vẫn đang ở dạng mp4v thô chưa nén xong sang H.264 (videoWidth=0), hiện thông báo chờ
         if (videoEl.videoWidth === 0 && videoEl.videoHeight === 0 && videoEl.duration > 0) {
             showVideoProcessingNotice();
+            return;
+        }
+        if (currentVideoMetadata) {
+            renderSpotlightFrame();
+        }
+    });
+
+    videoEl.addEventListener('seeked', () => {
+        if (currentVideoMetadata) {
+            renderSpotlightFrame();
         }
     });
 
@@ -701,6 +736,7 @@ function initTimelineListeners() {
         if (icon) {
             icon.innerHTML = '<rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect>';
         }
+        startSpotlightLoop();
     });
 
     videoEl.addEventListener('pause', () => {
@@ -708,6 +744,8 @@ function initTimelineListeners() {
         if (icon) {
             icon.innerHTML = '<polygon points="5 3 19 12 5 21 5 3"></polygon>';
         }
+        pauseSpotlightLoop();
+        renderSpotlightFrame();
     });
 
     videoEl.addEventListener('ended', () => {
@@ -715,6 +753,8 @@ function initTimelineListeners() {
         if (icon) {
             icon.innerHTML = '<polygon points="5 3 19 12 5 21 5 3"></polygon>';
         }
+        pauseSpotlightLoop();
+        renderSpotlightFrame();
     });
 }
 
@@ -723,33 +763,4 @@ if (document.readyState === 'loading') {
 } else {
     initTimelineListeners();
 }
-
-// Tự động phát hiện và loại bỏ các nút tua của tiện ích mở rộng trình duyệt (như Video Speed Controller)
-function removeExtensionOverlays() {
-    try {
-        const vscEls = document.querySelectorAll('.vsc-controller, [class*="vsc-"], [id*="vsc-"]');
-        vscEls.forEach(el => {
-            el.style.setProperty('display', 'none', 'important');
-            el.remove();
-        });
-    } catch (_) {}
-}
-
-const vscObserver = new MutationObserver((mutations) => {
-    let shouldClean = false;
-    for (const m of mutations) {
-        if (m.addedNodes.length > 0) {
-            shouldClean = true;
-            break;
-        }
-    }
-    if (shouldClean) {
-        removeExtensionOverlays();
-    }
-});
-
-try {
-    vscObserver.observe(document.documentElement || document.body, { childList: true, subtree: true });
-    removeExtensionOverlays();
-} catch (_) {}
 

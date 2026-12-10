@@ -705,21 +705,7 @@
     100% { transform: scale(0.9); opacity: 0.8; }
 }
 
-/* Ẩn triệt để extension Video Speed Controller và các lớp tua ngầm của trình duyệt */
-.vsc-controller *,
-[class*="vsc-"],
-[id*="vsc-"] {
+/* Ẩn overlay của extension Video Speed Controller nếu người dùng cài trên trình duyệt */
+.vsc-controller {
     display: none !important;
-    visibility: hidden !important;
-    opacity: 0 !important;
-    pointer-events: none !important;
-    width: 0 !important;
-    height: 0 !important;
-    max-width: 0 !important;
-    max-height: 0 !important;
-    overflow: hidden !important;
-    position: absolute !important;
-    left: -9999px !important;
-    top: -9999px !important;
-    z-index: -9999 !important;
 }

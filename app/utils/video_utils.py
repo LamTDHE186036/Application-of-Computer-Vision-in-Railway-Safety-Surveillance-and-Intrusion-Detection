@@ -20,9 +20,8 @@ _stop_worker_signal = False
 def get_ffmpeg_path():
     """
     Tự động dò tìm đường dẫn ffmpeg khả dụng theo thứ tự ưu tiên:
-    1. Trong thư mục ứng dụng (ngang hàng với .exe hoặc main.py), kể cả thư mục con bin/
-    2. Từ thư viện imageio_ffmpeg
-    3. Từ biến môi trường PATH hệ thống
+    1. Trong thư mục ứng dụng (ngang hàng với .exe hoặc main.py)
+    2. Từ biến môi trường PATH hệ thống
     """
     global _cached_ffmpeg_cmd
     if _cached_ffmpeg_cmd and os.path.isfile(_cached_ffmpeg_cmd):
@@ -30,20 +29,10 @@ def get_ffmpeg_path():
 
     from app import config  # import tại chỗ để tránh vòng lặp import (app -> routes -> detector -> video_utils)
     for fname in ("ffmpeg.exe", "ffmpeg"):
-        for candidate in (os.path.join(config.BASE_DIR, fname), os.path.join(config.BASE_DIR, "bin", fname)):
-            if os.path.isfile(candidate):
-                _cached_ffmpeg_cmd = candidate
-                return candidate
-
-    # Dò từ imageio_ffmpeg nếu có
-    try:
-        import imageio_ffmpeg
-        p = imageio_ffmpeg.get_ffmpeg_exe()
-        if p and os.path.isfile(p):
-            _cached_ffmpeg_cmd = p
-            return p
-    except Exception:
-        pass
+        candidate = os.path.join(config.BASE_DIR, fname)
+        if os.path.isfile(candidate):
+            _cached_ffmpeg_cmd = candidate
+            return candidate
 
     # Dò từ PATH hệ thống
     sys_path = shutil.which("ffmpeg")
@@ -156,10 +145,7 @@ def _video_worker_loop():
 
         _is_converting = True
         try:
-            if isinstance(job, tuple):
-                video_path, source_fps, target_fps = job
-            else:
-                video_path, source_fps, target_fps = job, None, None
+            video_path, source_fps, target_fps = job
             _process_single_video(video_path, source_fps=source_fps, target_fps=target_fps)
         finally:
             _is_converting = False
