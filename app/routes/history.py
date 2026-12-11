@@ -90,20 +90,6 @@ def get_history_events():
                         'duration': max(0, v_end_sec - v_start_sec)
                     })
 
-    def normalize_obj_name(name):
-        if not name:
-            return name
-        n = name.strip()
-        if n in ["Xe máy", "motorcycle"]:
-            return "Xe máy"
-        if n in ["Ô tô", "car"]:
-            return "Ô tô"
-        if n in ["Xe tải/Xe buýt", "truck-bus"]:
-            return "Xe tải/Xe buýt"
-        if n in ["Người", "person"]:
-            return "Người"
-        return n
-
     txt_path = os.path.join(TXT_DIR, f"Lich_su_{date_str}.txt")
     events = []
     if os.path.exists(txt_path):
@@ -154,7 +140,7 @@ def get_history_events():
                         'date': date_str,
                         'start_time': start_t,
                         'end_time': end_t,
-                        'object_name': normalize_obj_name(obj_name),
+                        'object_name': obj_name.strip(),
                         'track_id': tid,
                         'desc': desc.strip(),
                         'video_file': fn,
